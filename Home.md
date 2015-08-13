@@ -65,7 +65,7 @@ The chart object returned by <code>webCharts.chart()</code> can then be initiali
 
 Behold! The code above will produce a chart like this:
 
-![Example](example.png)
+![Example](https://github.com/RhoInc/Webcharts/wiki/example.png)
 
 To see the real thing and look more closely at the code, [check out this gist](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa). There are plenty more examples below.
 
