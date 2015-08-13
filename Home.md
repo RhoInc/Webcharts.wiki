@@ -6,31 +6,39 @@ Webcharts is a charting library built on top of <a href="https://github.com/mbos
 # How to Use
 Like D3, Webcharts can be used modern browsers (IE9+, Chrome, Firefox, etc.) either in the global namespace:
 
-    <!--include d3 first-->
-    <script type='text/javascript' src='http://d3js.org/d3.v3.min.js'></script>
-    <script type='text/javascript' src='webcharts.js'></script>
+```html
+<!--include d3 first-->
+<script type='text/javascript' src='http://d3js.org/d3.v3.min.js'></script>
+<script type='text/javascript' src='webcharts.js'></script>
+```
 
 or with an AMD module loader like [Require.js](http://requirejs.org/):
 
-    require.config({paths: {webCharts: "webcharts"}});
+```javascript
+require.config({paths: {webCharts: "webcharts"}});
 
-	require(["webCharts"], function(webCharts) {
-	  console.log(webCharts.version);
-	});
+require(["webCharts"], function(webCharts) {
+  console.log(webCharts.version);
+});
+```
 
 Webcharts also exports itself as a CommonJS module for compatibility with Node. First, install Webcharts with npm:
 
-	npm install webCharts
+```bash
+npm install webCharts
+```
 	
 Then, use it in your modules:
 
-	var webCharts = require('webCharts');
+```javascript
+var webCharts = require('webCharts');
+```
 
 # Making a Chart
 Let's get right to it. A chart is created with a call to [webCharts.chart](Webcharts#webCharts.chart), a function that, passed a few arguments, returns an object that represents a chart:
 
-	
-	var settings = {
+```javascript	
+var settings = {
       "max_width":"500",
       "x":{
         "label":"Protein (g)",
@@ -53,7 +61,8 @@ Let's get right to it. A chart is created with a call to [webCharts.chart](Webch
       "gridlines":"xy"
     };
     
-	webCharts.chart('body', 'calories.csv', settings, null).init();
+webCharts.chart('body', 'calories.csv', settings, null).init();
+```
 
 The first argument, <code>"body"</code>, tells the function where to draw the chart. This is a simple CSS selector, so it may reference a DOM element name (like in this example) or target and id or class attribute, like <code>".chart-wrapper"</code>.
 
