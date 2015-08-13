@@ -1,0 +1,24 @@
+{
+  "name": "Webcharts-Wiki",
+  "description": "Wiki pages for Webcharts",
+  "version": "0.0.0",
+  "homepage": "https://github.com/RhoInc/Webcharts/wiki",
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhoinc/webcharts.wiki.git"
+  },
+  "author": "Nathan Bryant",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rhoinc/webcharts/issues"
+  },
+  "devDependencies": {
+    "gulp": "~3.9.0",
+    "gulp-jsdoc-to-markdown": "^1.1.1",
+    "gulp-load-plugins": "^0.10.0",
+    "gulp-rename": "^1.2.2",
+    "gulp-replace": "^0.5.4",
+    "gulp-shell": "^0.4.2"
+  }
+}
