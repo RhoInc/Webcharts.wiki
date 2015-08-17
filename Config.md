@@ -108,7 +108,7 @@ The number of bins into which to divide the values along the axis. Useful for cr
 ### x.domain
 `array`
 
-A manually-defined domain that overwrites the domain derived from the extent of the data supplied by [x.column](#config.x.column). Defined as a two-member array where domain[0] is the lower extent of the domain and domain[1] is the upper extent. Either one or both values can be provided.
+A manually-defined domain that overwrites the domain derived from the extent of the data supplied by [x.column](#xcolumn). Defined as a two-member array where domain[0] is the lower extent of the domain and domain[1] is the upper extent. Either one or both values can be provided.
 
 
 
@@ -130,7 +130,7 @@ Describes how the values in an ordinal scale should be sorted. Can be 'alphabeti
 ### x.order
 `array`
 
-An explicit ordering of values in an ordinal scale, defined as an array of all possible axis values whose members are in the exact desired order. Takes precedence over [x.sort](#config.x.sort).
+An explicit ordering of values in an ordinal scale, defined as an array of all possible axis values whose members are in the exact desired order. Takes precedence over [x.sort](#xsort).
 
 
 
@@ -143,7 +143,7 @@ Determines how the axis should behave when the chart's data is filtered. Possibl
 
 `"flex"` the axis represents only those values found in the current (filtered) dataset
 
-`"firstfilter"` given the possible values in the first member of the chart's [filters]() array, the axis will fit itself to the maximum extent of any possible value for that filter
+`"firstfilter"` given the possible values in the first member of the chart's [filters](Chart#chart.filters) array, the axis will fit itself to the maximum extent of any possible value for that filter
 
 
 
@@ -157,14 +157,14 @@ Text that labels the axis, appearing between the tick marks and the outer margin
 ### x.format
 `string`
 
-A string specifier for [d3.format]() that determines how numeric tick values on the axis should be formatted.
+A string specifier for [d3.format](https://github.com/mbostock/d3/wiki/Formatting) that determines how numeric tick values on the axis should be formatted.
 
 
 
 ## config.y
 `object`
 
-An object whose properties describe the chart's y-axis. See [config.x](#config.x) above.
+An object whose properties describe the chart's y-axis. See [config.x](#x) above.
 
 
 
@@ -211,14 +211,14 @@ A string defining text that should appear in the tooltip that appears when a use
 ### mark.attributes
 `object`
 
-A set of attributes that will be assigned to each mark using standard [d3.attr]() functionality. Useful for tweaking specific element attributes like `"fill-opacity"`, `"stroke-width"`, etc.
+A set of attributes that will be assigned to each mark using standard [d3.attr](https://github.com/mbostock/d3/wiki/Selections#attr) functionality. Useful for tweaking specific element attributes like `"fill-opacity"`, `"stroke-width"`, etc.
 
 
 
 ### mark.split
 `string`
 
-**Applies only when mark.type is set to** `"bar"`. A column in the chart's dataset which splits a set of marks into chunks, opposite to the way data is grouped by [per](#config.marks.per). In conjunction with [mark.arrange](#config.marks.arrange) this allows for more complex bar charts.
+**Applies only when mark.type is set to** `"bar"`. A column in the chart's dataset which splits a set of marks into chunks, opposite to the way data is grouped by [per](#markper). In conjunction with [mark.arrange](#markarrange) this allows for more complex bar charts.
 
 
 
@@ -238,14 +238,14 @@ A set of attributes that will be assigned to each mark using standard [d3.attr](
 ## config.resizable
 `boolean`
 
-An boolean that determines whether the chart should adjust its dimensions based on its container. The **default** is `true`, but, if set to `false`, the chart will conform to a rigid rectangle based on its [width](#config.width) and [aspect ratio](#config.aspect) or, if height is set, its [width](#config.width) and [height](#config.height).
+An boolean that determines whether the chart should adjust its dimensions based on its container. The **default** is `true`, but, if set to `false`, the chart will conform to a rigid rectangle based on its [width](#width) and [aspect ratio](#aspect) or, if height is set, its [width](#width) and [height](#height).
 
 
 
 ## config.max_width
 `number`
 
-A number that defines the maximum width of the chart, in pixels. Works in conjunction with [resizable](#config.resizable) so that, no matter how wide the chart's container element gets, the chart itself will not grow wider than this value.
+A number that defines the maximum width of the chart, in pixels. Works in conjunction with [resizable](#resizable) so that, no matter how wide the chart's container element gets, the chart itself will not grow wider than this value.
 
 
 
@@ -259,28 +259,28 @@ This option is `undefined` by **default** and margins are automatically determin
 ## config.width
 `number`
 
-A number that, if [resizable](#config.resizable) is `false`, defines the absolute width of the chart.
+A number that, if [resizable](#resizable) is `false`, defines the absolute width of the chart.
 
 
 
 ## config.height
 `number`
 
-A number that, if [resizable](#config.resizable) is `false`, defines the absolute height of the chart.
+A number that, if [resizable](#resizable) is `false`, defines the absolute height of the chart.
 
 
 
 ## config.aspect
 `number`
 
-A number that defines the aspect ratio of the chart. Works in conjunction with [max_width](#config.max_width) or [width](#config.width) to automatically decide the height of the chart. Is ignored if [height](#config.height) is set explicitly.
+A number that defines the aspect ratio of the chart. Works in conjunction with [max_width](#max_width) or [width](#width) to automatically decide the height of the chart. Is ignored if [height](#height) is set explicitly.
 
 
 
 ## config.range_band
 `number`
 
-Yet another way of determining a chart's dimensions. Manually sets the [rangeBand]() of an ordinal scale used in an x- or y-axis so that the chart's width or height (depending on which axis is ordinal) is adjusted to accommodate the necessary number of ordinal values.
+Yet another way of determining a chart's dimensions. Manually sets the [rangeBand](https://github.com/mbostock/d3/wiki/Ordinal-Scales#ordinal_rangeBands) of an ordinal scale used in an x- or y-axis so that the chart's width or height (depending on which axis is ordinal) is adjusted to accommodate the necessary number of ordinal values.
 
 
 
@@ -302,16 +302,16 @@ A column from the chart's dataset whose unique values are used to define a color
 `array`
 
 An array listing the color values used to color marks in the chart (i.e. these values are used in the output range of an ordinal scale used to assign colors). A [Color Brewer](http://colorbrewer2.org/) palette is used by default: 
-
-    ['rgb(102,194,165)','rgb(252,141,98)','rgb(141,160,203)','rgb(231,138,195)','rgb(166,216,84)',
+```javascript
+['rgb(102,194,165)','rgb(252,141,98)','rgb(141,160,203)','rgb(231,138,195)','rgb(166,216,84)',
     'rgb(255,217,47)','rgb(229,196,148)','rgb(179,179,179)']
-
+```
 
 
 ## config.legend
 `object`
 
-An object whose properties describe the chart's legend. This set of options is entirely optional, as a legend will automatically be generated using information about the chart's marks and colors. If no value is provided to [color_by](#config.color_by), no legend is necessary and so a legend will not be rendered.
+An object whose properties describe the chart's legend. This set of options is entirely optional, as a legend will automatically be generated using information about the chart's marks and colors. If no value is provided to [color_by](#color_by), no legend is necessary and so a legend will not be rendered.
 
 
 
@@ -325,11 +325,11 @@ Determines what type of mark should be used in the legend. Defaults to whatever 
 ### legend.label
 `string`
 
-A label for the legend. The **default** is the dataset column provided to [color_by](#config.color_by), which is overridden by any value set here, including an empty string `""` (if no label is desired).
+A label for the legend. The **default** is the dataset column provided to [color_by](#color_by), which is overridden by any value set here, including an empty string `""` (if no label is desired).
 
 
 
 ### legend.order
 `array`
 
-An array of [color_by](#config.color_by) values whose members are in the exact desired order. This order determines the assignments of its values to the colors in the [colors](#config.colors) array.
+An array of [color_by](#color_by) values whose members are in the exact desired order. This order determines the assignments of its values to the colors in the [colors](#colors) array.
