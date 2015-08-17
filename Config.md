@@ -182,9 +182,9 @@ Determines what type of mark should be drawn. Possible values are:
 
 `"circle"` you guessed it! these marks will be circles, typically used to plot points in scatter plots
 
-`"line"` marks are lines (rendered as `&lt;path>` elements), used for line charts of all types
+`"line"` marks are lines (rendered as `<path>` elements), used for line charts of all types
 
-`"bar"` marks are bars (rendered as `&lt;rect>` elements), used for bar charts and histograms
+`"bar"` marks are bars (rendered as `<rect>` elements), used for bar charts and histograms
 
 
 
