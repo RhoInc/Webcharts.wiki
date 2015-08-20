@@ -1,127 +1,134 @@
-<a name="webCharts"></a>
-## webCharts : <code>object</code>
 Everything in this library is scoped under the webCharts namespace:
 
+# webCharts
+`object`
 
-  * [.objects](#webCharts.objects) : <code>object</code>
-  * [.dataOps](#webCharts.dataOps) : <code>object</code>
-    * [.getValType(data, variable)](#webCharts.dataOps.getValType) ⇒ <code>string</code>
-    * [.lengthenRaw(data, columns)](#webCharts.dataOps.lengthenRaw) ⇒ <code>array</code>
-    * [.naturalSorter(a, b)](#webCharts.dataOps.naturalSorter)
-    * [.summarize(vals, operation)](#webCharts.dataOps.summarize) ⇒ <code>number</code>
-  * [.multiply(chart, split_by, order)](#webCharts.multiply)
-  * [.chart(element, filepath, config, controls)](#webCharts.chart) ⇒ <code>chart</code>
-  * [.controls(element, data, config)](#webCharts.controls) ⇒ <code>controls</code>
-  * [.table(element, filepath, config, controls)](#webCharts.table) ⇒ <code>table</code>
+The webCharts namespace represented as an object whose properties and methods provide access to the functions needed to create and modify [charts](Chart), [tables](Table), and [controls](Controls).
 
-<a name="webCharts.objects"></a>
-### webCharts.objects : <code>object</code>
+
+## webCharts.objects
+`object`
+
 An object containing references to the three main objects that Webcharts can create.
 
-**Properties**
 
-| Name | Type | Description |
-| --- | --- | --- |
-| chart | <code>object</code> | points to the base [chart](Chart) object |
-| table | <code>object</code> | points to the base [table](Table) object |
-| controls | <code>object</code> | points to the base [controls](Controls) object |
+### objects.chart
 
-<a name="webCharts.dataOps"></a>
-### webCharts.dataOps : <code>object</code>
-An object containing several utility functions for working with data
+Points to the base [chart](Chart) object. Allows access to the object for extending it with new methods, such as:
+
+```javascript
+Object.defineProperties(webCharts.objects.chart, {
+  'myFunction': {
+    value: function(){
+      console.log("hello!");
+    }
+  }
+  //more properties
+});
+```
 
 
-  * [.getValType(data, variable)](#webCharts.dataOps.getValType) ⇒ <code>string</code>
-  * [.lengthenRaw(data, columns)](#webCharts.dataOps.lengthenRaw) ⇒ <code>array</code>
-  * [.naturalSorter(a, b)](#webCharts.dataOps.naturalSorter)
-  * [.summarize(vals, operation)](#webCharts.dataOps.summarize) ⇒ <code>number</code>
+### objects.table
 
-<a name="webCharts.dataOps.getValType"></a>
-#### dataOps.getValType(data, variable) ⇒ <code>string</code>
+Points to the base [table](Table) object.
+
+
+### objects.controls
+
+Points to the base [controls](Controls) object.
+
+
+## webCharts.dataOps
+`object`
+
+An object containing several utility functions for working with data.
+
+
+### dataOps.getValType(data, variable)
 Determines what type of data is contained in a given column from a given dataset
 
-**Returns**: <code>string</code> - <code>'continuous'</code> or <code>'categorical'</code>  
+**returns:** `string` - `"continuous"` or `"categorical"`  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| data | <code>array</code> | a dataset to evaluate |
-| variable | <code>string</code> | a column from the dataset |
+| data | `array` | a dataset to evaluate |
+| variable | `string` | a column from the dataset |
 
-<a name="webCharts.dataOps.lengthenRaw"></a>
-#### dataOps.lengthenRaw(data, columns) ⇒ <code>array</code>
+
+### dataOps.lengthenRaw(data, columns)
 expands a dataset to include one record per each column in the given array of columns
 
-**Returns**: <code>array</code> - a new, "longer" dataset  
+**returns:** `array` - a new, "longer" dataset
 
 | Param | Type | Description |
 | --- | --- | --- |
-| data | <code>array</code> | the dataset to be transformed, in the form of an array of object, such as the one returned by d3.csv |
-| columns | <code>array</code> | an array of column names |
+| data | `array` | the dataset to be transformed, in the form of an array of object, such as the one returned by d3.csv |
+| columns | `array` | an array of column names |
 
-<a name="webCharts.dataOps.naturalSorter"></a>
-#### dataOps.naturalSorter(a, b)
+
+### dataOps.naturalSorter(a, b)
 an alphanumeric sort function that can be passed to the native Array.sort() method
 http://www.davekoelle.com/files/alphanum.js
 
-
 | Param | Type | Description |
 | --- | --- | --- |
-| a | <code>String</code> &#124; <code>Number</code> | the first of a couplet of items to compare |
-| b | <code>String</code> &#124; <code>Number</code> | the second of a couplet of items to compare |
+| a | `String` &#124; `Number` | the first of a couplet of items to compare |
+| b | `String` &#124; `Number` | the second of a couplet of items to compare |
 
-<a name="webCharts.dataOps.summarize"></a>
-#### dataOps.summarize(vals, operation) ⇒ <code>number</code>
+
+### dataOps.summarize(vals, operation)
 performs a mathematic operation on a set of values
 
-
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| vals | <code>array</code> |  | the values to be evaluated |
-| operation | <code>string</code> | <code>&quot;mean&quot;</code> | the type of evaluation to perform |
-
-<a name="webCharts.multiply"></a>
-### webCharts.multiply(chart, split_by, order)
-A shortcut for creating many charts at once. Given a [chart](webCharts~chart) object and a variable from its dataset, a new chart is created for each unique value of that variable. Each new chart rendered using a filtered version of the original dataset.
-
+**returns:** `number`
 
 | Param | Type | Description |
 | --- | --- | --- |
-| chart | <code>chart</code> | the [chart](chart.md) object used as a template |
-| split_by | <code>string</code> | a header from the chart's dataset, the values of which are used to panel the resulting charts |
-| order | <code>array</code> | an array of the values defined by split_by, the order of which defines the order of the charts |
-
-<a name="webCharts.chart"></a>
-### webCharts.chart(element, filepath, config, controls) ⇒ <code>chart</code>
-A factory to create [chart](Chart) objects
+| vals | `array` | the values to be evaluated |
+| operation | `string` | the type of evaluation to perform |
 
 
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| element | <code>string</code> | <code>&quot;body&quot;</code> | CSS selector identifying the element in which to create the chart |
-| filepath | <code>string</code> |  | path to the file containing data for the chart. Expected to be a text file of comma-separated values |
-| config | <code>object</code> |  | [config](Config) object specifying all options for how the chart is to appear and behave |
-| controls | <code>controls</code> |  | [controls](Controls) instance that will be linked to this chart instance |
+## webCharts.multiply(chart, data, split_by, order)
+A shortcut for creating many charts at once. Given a [chart](Chart) object and a variable from its dataset, a new chart is created for each unique value of that variable. Each new chart rendered using a filtered version of the original dataset.
 
-<a name="webCharts.controls"></a>
-### webCharts.controls(element, data, config) ⇒ <code>controls</code>
+| Param | Type | Description |
+| --- | --- | --- |
+| chart | `chart` | the [chart](Chart) object used as a template |
+| data | `array` | dataset used to draw the charts |
+| split_by | `string` | a header from the chart's dataset, the values of which are used to panel the resulting charts |
+| order | `array` | an array of the values defined by split_by, the order of which defines the order of the charts |
+
+
+## webCharts.chart(element, config, controls)
+A factory to create [chart](Chart) objects.
+
+**returns:** [`chart`](Chart)
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `string` | CSS selector identifying the element in which to create the chart. Defaults to `"body"` |
+| config | `object` | [config](Config) object specifying all options for how the chart is to appear and behave. See [Chart Configuration](Chart-Configuration). |
+| controls | `controls` | [controls](Controls) instance that will be linked to this chart instance |
+
+
+## webCharts.controls(element, config)
 A factory to create [controls](Controls) objects
 
+**returns:** [`controls`](Controls)
 
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| element | <code>string</code> | <code>&quot;body&quot;</code> | CSS selector identifying the element in which to create the controls |
-| data | <code>array</code> |  | path to the file containing data for the chart. Expected to be a text file of comma-separated values |
-| config | <code>object</code> |  | configuration object describing the inputs to be rendered |
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `string` | CSS selector identifying the element in which to create the controls. Defaults to `"body"` |
+| config | `object` |  configuration object describing the inputs to be rendered |
 
-<a name="webCharts.table"></a>
-### webCharts.table(element, filepath, config, controls) ⇒ <code>table</code>
+
+## webCharts.table(element, config, controls)
 A factory to create [table](Table) objects
 
+**returns:** [`table`](Table)
 
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| element | <code>string</code> | <code>&quot;body&quot;</code> | CSS selector identifying the element in which to create the table |
-| filepath | <code>string</code> |  | path to the file containing data for the table. Expected to be a text file of comma-separated values |
-| config | <code>object</code> |  | simple configuration object specifying all options for how the table is to appear and behave |
-| controls | <code>controls</code> |  | [controls](Controls) instance that will be linked to this chart instance |
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `string` | CSS selector identifying the element in which to create the table |
+| config | `object` | simple configuration object specifying all options for how the table is to appear and behave |
+| controls | `controls` |  [controls](Controls) instance that will be linked to this chart instance |
 
