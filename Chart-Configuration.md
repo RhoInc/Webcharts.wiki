@@ -1,7 +1,4 @@
-# config
-`object`
-
-An object whose properties describe the chart's behavior and appearance. The object is passed to the [Webcharts.chart()](Webcharts#webCharts.chart) factory function and is attached to the returned chart object. A medium-complexity config object might look like this:
+The most straightforward way to customize a chart is by using a configuration object whose properties describe the chart's behavior and appearance. The object is passed to the [Webcharts.chart()](Webcharts#webCharts.chart) factory function and is attached to the returned chart object. A medium-complexity config object might look like this:
 
 ```javascript
 var config = {
@@ -44,6 +41,13 @@ var config = {
   }
 };
 ```
+
+The object's properties are explained below.
+
+# config
+`object`
+
+An object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
 
 
 ## config.x
