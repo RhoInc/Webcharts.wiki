@@ -78,7 +78,7 @@ A field from the chart's dataset whose values are used to define the x-scale.
 ### x.summary
 `string`
 
-An operation that summarizes any values plotted on the axis. Possible values are:
+**Applies only when** [`x.type`](#xtype) **is set to** `"linear"` **or** `"log"`. An operation that summarizes any values plotted on the axis. Possible values are:
 
 `"mean"` **(default)**
 
@@ -101,7 +101,7 @@ An operation that summarizes any values plotted on the axis. Possible values are
 ### x.bins
 `number`
 
-The number of bins into which to divide the values along the axis. Useful for creating histograms or otherwise breaking continuous data into regular categories.
+**Applies only when** [`x.type`](#xtype) **is set to** `"linear"`.The number of bins into which to divide the values along the axis. Useful for creating histograms or otherwise breaking continuous data into regular categories.
 
 
 
@@ -115,7 +115,7 @@ A manually-defined domain that overwrites the domain derived from the extent of 
 ### x.sort
 `string`
 
-Describes how the values in an ordinal scale should be sorted. Can be 'alphabetical-ascending', 'alphabetical-descending', 'total-ascending', or 'total-descending'.
+**Applies only when** [`x.type`](#xtype) **is set to** `"ordinal"`. Describes how the values in an ordinal scale should be sorted. Can be 'alphabetical-ascending', 'alphabetical-descending', 'total-ascending', or 'total-descending'.
 
 `"alphabetical-ascending"` **(default)** values are sorted alphanumerically
 
@@ -130,7 +130,7 @@ Describes how the values in an ordinal scale should be sorted. Can be 'alphabeti
 ### x.order
 `array`
 
-An explicit ordering of values in an ordinal scale, defined as an array of all possible axis values whose members are in the exact desired order. Takes precedence over [x.sort](#xsort).
+**Applies only when** [`x.type`](#xtype) **is set to** `"ordinal"`**. Takes precedence over** [`x.sort`](#xsort). An explicit ordering of values in an ordinal scale, defined as an array of all possible axis values whose members are in the exact desired order. 
 
 
 
@@ -204,7 +204,7 @@ A string defining text that should appear in the tooltip that appears when a use
 
 `$y` will insert the mark's y-value
 
-`[COLUMN]` will insert the value of that dataset field associated with the current mark
+`[COLUMN]` will insert the value of that dataset field associated with the current mark. If the mark represents grouped data, the value of `[COLUMN]` is the first value encountered in that group (and may therefore may be misleading if the value differs within the grouped data).
 
 
 
