@@ -32,17 +32,17 @@ A list of objects describing the state of any data filters currently associated 
 
 ## chart.marks
 `array`
-A list of objects describing each set of marks rendered by the chart. Maps to the 'marks' property of the configuration object, but with the mark-specfic transformed data attached
+A list of objects describing each set of marks rendered by the chart. Essentially a copy of the [marks](Chart-Configuration#configmarks) property of the configuration object, but with the mark-specfic transformed data attached.
 
 
 ## chart.wrap
 `d3.selection`
-A d3 selection of a \<div\> appended within the DOM element specified by [div](webCharts~chart.div)
+A d3 selection of a `<div>` appended within the DOM element specified by [chart.div](#chartdiv)
 
 
 ## chart.id
 `number`
-A unique identifier for this chart instance
+A unique identifier for this chart instance; assigned automatically.
 
 
 ## chart.on(event, callback)
@@ -62,50 +62,6 @@ this.svg.selectAll('.bar');
 Checks raw dataset against the configuration object for the chart and throws errors if the configuration references values that are not present. Called once upon initialization of chart.
 
 
-## chart.consolidateData(raw)
-Pools data for each set of marks and determines comprehensive domains for x- and y-axes.
-
-| Param | Type | Description |
-| --- | --- | --- |
-| raw | `array` | raw dataset to be transformed and then consolidated |
-
-
-## chart.draw([raw_data])
-Parses config object, triggers data transformation and chart rendering methods. If `raw_data` is provided, it will be used when rendering the chart instead of the chart's current raw data.
-
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| [raw_data] | `array` | [chart.raw_data](#chartraw_data) | raw data to be consumed by later chart functions |
-
-
-## chart.drawBars(marks)
-Function that handles drawing bars (`<rect>` elements) as defined by marks with `type: "bar"`
-
-| Param | Type | Description |
-| --- | --- | --- |
-| marks | `array` | the members of [chart.marks](#chartmarks) with `type: "bar"` |
-
-
-## chart.drawGridlines()
-Draws gridlines at x and or y tick mark locations, as defined by the `gridlines` property in the [configuration object](Chart-Configuration)
-
-
-## chart.drawLines(marks)
-Function that handles drawing lines (`<path>` elements) as defined by marks with `type: "line"`
-
-| Param | Type | Description |
-| --- | --- | --- |
-| marks | `array` | the members of [chart.marks](#chartmarks) with `type: "line"` |
-
-
-## chart.drawPoints(marks)
-Function that handles drawing points (`<circle>` elements) as defined by marks with `type: "circle"`
-
-| Param | Type | Description |
-| --- | --- | --- |
-| marks | `array` | the members of [chart.marks](#chartmarks) with `type: "circle"` |
-
-
 ## chart.init(data)
 Kicks off the lifecycle of the chart.
 
@@ -114,8 +70,16 @@ Kicks off the lifecycle of the chart.
 | [data] | `array` | raw data to be used in the initial rendering of the chart |
 
 
+## chart.setDefaults()
+Fills in default values for [config](Chart-Configuration) object
+
+
 ## chart.layout()
 Sets up the SVG that serves as the chart "canvas" and its static child elements. Happens once immediately after [chart.init](#chartinit)
+
+
+## chart.setColorScale()
+Sets up the color scale for the chart, which is an ordinal d3.scale with a domain based on unique values determined by config.color_by and a range determined by config.colors
 
 
 ## chart.makeLegend([scale], [label])
@@ -127,28 +91,12 @@ Draws legend for the chart.
 | [label] | `string` |  | label for the legend |
 
 
-## chart.resize()
-Handles final arrangement of all chart components. Determines final chart dimensions and triggers rendering of axes and marks
+## chart.draw([raw_data])
+Parses config object, triggers data transformation and chart rendering methods. If `raw_data` is provided, it will be used when rendering the chart instead of the chart's current raw data.
 
-
-## chart.setColorScale()
-Sets up the color scale for the chart, which is an ordinal d3.scale with a domain based on unique values determined by config.color_by and a range determined by config.colors
-
-
-## chart.setDefaults()
-Fills in default values for [config](Chart-Configuration) object
-
-
-## chart.setMargins()
-Automatically determines margins for the chart based on axis ticks, labels, etc.
-
-
-## chart.textSize(width)
-Automatically determines text size for the chart based on certain breakpoints
-
-| Param | Type | Description |
-| --- | --- | --- |
-| width | `number` | width of the chart container |
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| [raw_data] | `array` | [chart.raw_data](#chartraw_data) | raw data to be consumed by later chart functions |
 
 
 ## chart.transformData(raw, mark)
@@ -160,8 +108,12 @@ Transforms raw data into an appropriately nested format for each mark
 | mark | `mark` | object describing the set of marks |
 
 
-## chart.updateDataMarks()
-Triages rendering functions for the chart's currently-defined marks
+## chart.consolidateData(raw)
+Pools data for each set of marks and determines comprehensive domains for x- and y-axes.
+
+| Param | Type | Description |
+| --- | --- | --- |
+| raw | `array` | raw dataset to be transformed and then consolidated |
 
 
 ## chart.xScaleAxis(max_range, [domain], [type])
@@ -182,4 +134,54 @@ Sets up y-scale and y-axis functions
 | max_range | `number` |  | Maximum SVG x-coordinate that can be used. Typically set to the height of the chart's plotting area. |
 | [domain] | `array` | [chart.y_dom](#chartydom) | Domain passed to the scale function |
 | [type] | `string` | [config.y.type](Chart-Configuration#ytype) | Type of scale to define |
+
+
+## chart.drawBars(marks)
+Function that handles drawing bars (`<rect>` elements) as defined by marks with `type: "bar"`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| marks | `array` | the members of [chart.marks](#chartmarks) with `type: "bar"` |
+
+
+## chart.drawLines(marks)
+Function that handles drawing lines (`<path>` elements) as defined by marks with `type: "line"`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| marks | `array` | the members of [chart.marks](#chartmarks) with `type: "line"` |
+
+
+## chart.drawPoints(marks)
+Function that handles drawing points (`<circle>` elements) as defined by marks with `type: "circle"`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| marks | `array` | the members of [chart.marks](#chartmarks) with `type: "circle"` |
+
+
+## chart.resize()
+Handles final arrangement of all chart components. Determines final chart dimensions and triggers rendering of axes and marks
+
+
+## chart.updateDataMarks()
+Triages rendering functions for the chart's currently-defined marks
+
+
+## chart.drawGridlines()
+Draws gridlines at x and or y tick mark locations, as defined by the `gridlines` property in the [configuration object](Chart-Configuration)
+
+
+## chart.setMargins()
+Automatically determines margins for the chart based on axis ticks, labels, etc.
+
+
+## chart.textSize(width)
+Automatically determines text size for the chart based on certain breakpoints
+
+| Param | Type | Description |
+| --- | --- | --- |
+| width | `number` | width of the chart container |
+
+
 
