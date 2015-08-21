@@ -79,29 +79,6 @@ A field from the chart's dataset whose values are used to define the x-scale.
 
 **default:** none
 
-### x.summary
-`string`
-
-**Applies only when** [x.type](#xtype) **is set to** `"linear"` **or** `"log"`. An operation that summarizes any values plotted on the axis. Possible values are:
-
-`"mean"`
-
-`"median"`
-
-`"min"`
-
-`"max"`
-
-`"sum"`
-
-`"count"`
-
-`"cumulative"`
-
-`"percent"`
-
-**default:** `"mean"`
-
 
 ### x.bins
 `number`
@@ -207,6 +184,36 @@ Determines what type of mark should be drawn. Possible values are:
 An array of strings that map to columns in the chart's dataset, which determines how data should be grouped to be represented by the set of marks.
 
 **default:** none
+
+
+### mark.summarizeX
+`string`
+
+**Applies only when** [x.type](#xtype) **is set to** `"linear"` **or** `"log"`. An operation that summarizes the values plotted on the x-axis. Possible values are:
+
+`"mean"`
+
+`"median"`
+
+`"min"`
+
+`"max"`
+
+`"sum"`
+
+`"count"`
+
+`"cumulative"`
+
+`"percent"`
+
+**default:** `"mean"`
+
+
+### mark.summarizeY
+`string`
+
+**Applies only when** [y.type](#xtype) **is set to** `"linear"` **or** `"log"`. An operation that summarizes the values plotted on the y-axis. See [mark.summarizeX](#marksummarizex) for possible values.
 
 
 ### mark.tooltip

@@ -1,13 +1,18 @@
-<a name="table"></a>
-## table : <code>object</code>
-The chart object represents a chart with conventional x- and y-axes that is rendered with SVG. Customizable configuration options determine the appearance and behavior of the chart, and these options can be manipulated indirectly through a set of [controls](webCharts~controls). The chart has several lifecycle methods used to instantiate the object, render necessary elements, and adjust the rendered elements as needed. The chart can therefore be updated dynamically by changing some [config](webCharts~chart.config) options (or operating directly on the chart object's properties) or by feeding it new data and then calling its [draw](webCharts~chart.draw) method to trigger an animated re-render.
 
-<a name="table.draw"></a>
-### table.draw([raw_data])
-does some stuff
+# table
+`object`
 
+The table object represents a simple table rendered as, you guessed it, a `<table>` element with a `<thead>` and `<tbody>`. Such a table is useful for creating listings of raw data associated with a [chart](Chart) or certain of its marks (for instance, clicking a bar in a bar chart renders a table of those values represented in that bar).
+
+
+## table.layout
+Sets up an empty `<table>` element with an empty `<thead>` element that will house the appropriate `<tbody>` and `<tr>`s when data is provided to the table.
+
+
+## table.draw([data])
+Renders the table. If no arguments are passed, the table is drawn using the same data it was initialized with. If `data` is provided, this data is put through the appropriate transformations and then used to render the table. 
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| [raw_data] | <code>Array</code> | <code>{@link webCharts~chart.raw_data}</code> | raw data to be consumed by later chart functions |
+| [raw_data] | `Array` | [table.raw_data](#raw_data) | raw data to be consumed by later table functions |
 

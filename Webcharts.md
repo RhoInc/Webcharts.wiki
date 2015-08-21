@@ -98,7 +98,7 @@ A shortcut for creating many charts at once. Given a [chart](Chart) object and a
 | order | `array` | an array of the values defined by split_by, the order of which defines the order of the charts |
 
 
-## webCharts.chart(element, config, controls)
+## webCharts.createChart(element, config, controls)
 A factory to create [chart](Chart) objects.
 
 **returns:** [`chart`](Chart)
@@ -110,7 +110,7 @@ A factory to create [chart](Chart) objects.
 | controls | `controls` | [controls](Controls) instance that will be linked to this chart instance |
 
 
-## webCharts.controls(element, config)
+## webCharts.createControls(element, config)
 A factory to create [controls](Controls) objects
 
 **returns:** [`controls`](Controls)
@@ -121,7 +121,7 @@ A factory to create [controls](Controls) objects
 | config | `object` |  configuration object describing the inputs to be rendered |
 
 
-## webCharts.table(element, config, controls)
+## webCharts.createTable(element, config, controls)
 A factory to create [table](Table) objects
 
 **returns:** [`table`](Table)

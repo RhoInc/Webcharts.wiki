@@ -39,38 +39,42 @@ Let's get right to it. A chart is created with a call to [webCharts.chart](Webch
 
 ```javascript	
 var settings = {
-      "max_width":"500",
-      "x":{
-        "label":"Protein (g)",
-        "type":"linear",
-        "column":"Protein (g)"
-      },
-      "y":{
-        "label":"Carbs (g)",
-        "type":"linear",
-        "column":"Carbo(g)"
-      },
-      "marks":[
-        {
-          "type":"circle",
-          "per":["Food"],
-          "tooltip":"[Food]"
-        }
-      ],
-      "aspect":"1",
-      "gridlines":"xy"
-    };
+  "max_width":"500",
+  "x":{
+    "label":"Protein (g)",
+    "type":"linear",
+    "column":"Protein (g)"
+  },
+  "y":{
+    "label":"Carbs (g)",
+    "type":"linear",
+    "column":"Carbo(g)"
+  },
+  "marks":[
+    {
+      "type":"circle",
+      "per":["Food"],
+      "tooltip":"[Food]"
+    }
+  ],
+  "aspect":"1",
+  "gridlines":"xy"
+};
     
-webCharts.chart('body', 'calories.csv', settings, null).init();
+var calChart = webCharts.createChart('body', settings);
+
+d3.csv('calories.csv', function(error, data){
+  calChart.init(data);
+});
 ```
 
-The first argument, <code>"body"</code>, tells the function where to draw the chart. This is a simple CSS selector, so it may reference a DOM element name (like in this example) or target and id or class attribute, like <code>".chart-wrapper"</code>.
+The first argument, `"body"`, tells the function where to draw the chart. This is a simple CSS selector, so it may reference a DOM element name (like in this example) or target and id or class attribute, like `".chart-wrapper"`.
 
-The second argument, <code>"calories.csv"</code> is a path to a file containing some data. The file should contain comma-delimited values (and is therefore typically a .csv).
+The second argument is a JavaScript object that sets a number of options for the chart. All of these possible options are described [here](Chart-Configuration). The config object in this example sets some basic options like what dataset fields should be mapped to the `x` and `y` axes, what type of `marks` should be drawn, how wide the chart can get (`max_width`, its `aspect` ratio, and where `gridlines` should be drawn.
 
-The third argument is a JavaScript object that sets a number of options for the chart. All of these possible options are described [here](Config). The config object in this example sets some basic options like what dataset fields should be mapped to the <code>x</code> and <code>y</code> axes, what type of <code>marks</code> should be drawn, how wide the chart can get (<code>max_width</code>, its <code>aspect</code> ratio, and where <code>gridlines</code> should be drawn.
+The chart object returned by `webCharts.createChart()` can then be initialized by calling its `init()` method, which is passed some data and triggers a set of other methods which set up the components of the chart, transform the data, and render the chart as an SVG based on the given data and settings from the `config` object.
 
-The chart object returned by <code>webCharts.chart()</code> can then be initialized by calling its <code>init()</code> method, which triggers a set of other methods which parse the data from the data file, set up the components of the chart, and then render the chart as an SVG based on the given data and settings from the <code>config</code> object.
+The data passed to `webCharts.createChart()` in this case is pulled from a .csv file using [d3.csv](https://github.com/mbostock/d3/wiki/CSV). The source of the data doesn't matter, as long as it is represented as an array of JavaScript objects (d3.csv conveniently does this for us!).
 
 Behold! The code above will produce a chart like this:
 
