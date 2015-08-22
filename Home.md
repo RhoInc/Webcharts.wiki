@@ -67,15 +67,15 @@ The chart object returned by [webCharts.createChart](Webcharts#webchartscreatech
 
 Behold! The code above will produce a chart like this:
 
-![Example](example.png)
+![Example](https://github.com/RhoInc/Webcharts/wiki/example.png)
 
-To see the real thing and look more closely at the code, [check out this gist](). There are plenty more examples below.
+To see the real thing and look more closely at the code, [check out this gist](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa). There are plenty more examples below.
 
 # Documentation
 API documentation can be found right over <a href="https://github.com/RhoInc/Webcharts/wiki/Webcharts">here</a>.
 
 ## Basic Examples
-Coming soon
+[Simple Scatter Plot](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa)
 
 ## Advanced Examples
 [Lab Results Over Time with Interactive Normal Ranges](http://graphics.rhoworld.com/tools/labnormals)
