@@ -74,10 +74,20 @@ To see the real thing and look more closely at the code, [check out this gist](h
 # Documentation
 API documentation can be found right over <a href="https://github.com/RhoInc/Webcharts/wiki/Webcharts">here</a>.
 
-## Basic Examples
-[Simple Scatter Plot](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa)
+#Examples
+## Basic
+* [Simple Scatter Plot](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa)
+* [Simple Bar Chart]() - _Coming Soon_
+* [Stacked Bar Chart]() - _Coming Soon_
+* [Grouped Bar Chart]() - _Coming Soon_
+* [Simple Line Chart]() - _Coming Soon_
+* [Simple Data Table]() - _Coming Soon_
 
-## Advanced Examples
-[Lab Results Over Time with Interactive Normal Ranges](http://graphics.rhoworld.com/tools/labnormals)
+## Intermediate
+* [Chart with Multiple Marks]() - Lines, Bars and Points in one chart. _Coming Soon_
+* [Chart with Linked Table]() - Bar Chart with linked table. Uses callbacks via chart.on() and tables via Webcharts.table(). _Coming Soon_
+* [Chart with Controls]() - Adjust chart settings and filter data with controls. _Coming Soon_
 
-[Immunologic Outcomes Explorer](http://graphics.rhoworld.com/studies/leap/figure3)
+## Advanced
+* [Lab Results Over Time with Interactive Normal Ranges](http://graphics.rhoworld.com/tools/labnormals)
+* [Immunologic Outcomes Explorer](http://graphics.rhoworld.com/studies/leap/figure3)
