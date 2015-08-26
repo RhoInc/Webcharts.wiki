@@ -77,7 +77,7 @@ API documentation can be found right over <a href="https://github.com/RhoInc/Web
 #Examples
 ## Basic
 * [Simple Scatter Plot](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa)
-* [Simple Bar Chart]() - _Coming Soon_
+* [Simple Bar Chart](http://bl.ocks.org/nbryant/3e41a7bed4b921e3ba2c)
 * [Stacked Bar Chart]() - _Coming Soon_
 * [Grouped Bar Chart]() - _Coming Soon_
 * [Simple Line Chart]() - _Coming Soon_
