@@ -257,7 +257,7 @@ A set of attributes that will be assigned to each mark using standard [d3.attr](
 
 `"nested"` chunks share the same baseline and their width is scaled progressively so that each chunk appears "inside" another chunk. This is only sensible for certain types of data where certain categories are always inclusive of others.
 
-**default:** `"stacked"`
+**default:** `"grouped"`
 
 
 ## config.resizable
