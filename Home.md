@@ -81,7 +81,7 @@ API documentation can be found right over <a href="https://github.com/RhoInc/Web
 * [Stacked Bar Chart](http://bl.ocks.org/nbryant/2fc1ddbbcc2810925403)
 * [Grouped Bar Chart](http://bl.ocks.org/nbryant/6666920f02bade11fe05)
 * [Simple Line Chart](http://bl.ocks.org/nbryant/3727725a11938c1e3944)
-* [Simple Data Table]() - _Coming Soon_
+* [Simple Table](http://bl.ocks.org/nbryant/3cb37460f05f15b4fe8d)
 
 ## Intermediate
 * [Chart with Multiple Marks]() - Lines, Bars and Points in one chart. _Coming Soon_
