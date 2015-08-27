@@ -135,9 +135,9 @@ Determines how the axis should behave when the chart's data is filtered. Possibl
 
 
 ### x.label
-`string`
+`string` or `function`
 
-Text that labels the axis, appearing between the tick marks and the outer margin of the chart.
+Text that labels the axis, appearing between the tick marks and the outer margin of the chart. If a function is passed here, the `this` context is set to the current chart object. Using a function is useful when controls are used to dynamically change the axis column (see [this](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) example).
 
 **default:** none
 
