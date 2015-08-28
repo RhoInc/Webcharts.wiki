@@ -72,7 +72,7 @@ Behold! The code above will produce a chart like this:
 To see the real thing and look more closely at the code, [check out this gist](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa). There are plenty more examples below.
 
 # Documentation
-API documentation can be found right over <a href="https://github.com/RhoInc/Webcharts/wiki/Webcharts">here</a>.
+API documentation can be found right over <a href="https://github.com/RhoInc/Webcharts/wiki/Webcharts-API">here</a>.
 
 #Examples
 ## Basic
