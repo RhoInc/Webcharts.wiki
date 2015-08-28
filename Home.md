@@ -76,12 +76,12 @@ API documentation can be found right over <a href="https://github.com/RhoInc/Web
 
 #Examples
 ## Basic
-* [Simple Scatter Plot](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa)
-* [Simple Bar Chart](http://bl.ocks.org/nbryant/3e41a7bed4b921e3ba2c)
-* [Stacked Bar Chart](http://bl.ocks.org/nbryant/2fc1ddbbcc2810925403)
-* [Grouped Bar Chart](http://bl.ocks.org/nbryant/6666920f02bade11fe05)
-* [Simple Line Chart](http://bl.ocks.org/nbryant/3727725a11938c1e3944)
-* [Simple Table](http://bl.ocks.org/nbryant/3cb37460f05f15b4fe8d)
+* [Simple Scatter Plot](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa) - Protein vs. carbs: who ya got!?
+* [Simple Bar Chart](http://bl.ocks.org/nbryant/3e41a7bed4b921e3ba2c) - Medal counts from the 2012 Olympics. USA! USA! USA!
+* [Stacked Bar Chart](http://bl.ocks.org/nbryant/2fc1ddbbcc2810925403) - Same as above, but with bars sectioned by medal type.
+* [Grouped Bar Chart](http://bl.ocks.org/nbryant/6666920f02bade11fe05) - Same as above, but with bars grouped instead of stacked (and given pretty colors!).
+* [Simple Line Chart](http://bl.ocks.org/nbryant/3727725a11938c1e3944) - Melting and boiling points for elements in the periodic table.
+* [Simple Table](http://bl.ocks.org/nbryant/3cb37460f05f15b4fe8d) - Basic "printout" of the same element data as above.
 
 ## Intermediate
 * [Scatter Plot with Controls](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) - Adjust x- and y-values and filter data using dropdowns.
