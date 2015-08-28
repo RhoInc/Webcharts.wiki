@@ -83,7 +83,7 @@ a field from the chart's dataset whose values are used to define the x-scale
 ### x.bins
 `number`
 
-**Applies only when** [x.type](#xtype) **is set to** `"linear"`  
+**applies only when** [x.type](#xtype) **is set to** `"linear"`  
 the number of bins into which to divide the values along the axis; useful for creating histograms or otherwise breaking continuous data into regular categories
 
 **default:** none
@@ -100,7 +100,7 @@ a manually-defined domain that overwrites the domain derived from the extent of 
 ### x.sort
 `string`
 
-**Applies only when** [x.type](#xtype) **is set to** `"ordinal"`  
+**applies only when** [x.type](#xtype) **is set to** `"ordinal"`  
 describes how the values in an ordinal scale should be sorted; can be 'alphabetical-ascending', 'alphabetical-descending', 'total-ascending', or 'total-descending'
 
 `"alphabetical-ascending"` values are sorted alphanumerically
@@ -117,7 +117,7 @@ describes how the values in an ordinal scale should be sorted; can be 'alphabeti
 ### x.order
 `array`
 
-**Applies only when** [x.type](#xtype) **is set to** `"ordinal"`**  
+**applies only when** [x.type](#xtype) **is set to** `"ordinal"`**  
 takes precedence over** [x.sort](#xsort); an explicit ordering of values in an ordinal scale, defined as an array of all possible axis values whose members are in the exact desired order 
 
 **default:** none
@@ -156,21 +156,21 @@ a string specifier for [d3.format](https://github.com/mbostock/d3/wiki/Formattin
 ## config.y
 `object`
 
-an object whose properties describe the chart's y-axis. See [config.x](#configx) above
+an object whose properties describe the chart's y-axis; the same options apply to the y-axis as to the x-axis; see [config.x](#configx) above for specifics
 
 
 
 ## config.marks
 `array`
 
-An array of objects, each of which defines a set of marks to be plotted on the chart. Many charts will only need one object in this array, but more complicated charts may have many objects here; there is no limit!
+an array of objects, each of which defines a set of marks to be plotted on the chart; many charts will only need one object in this array, but more complicated charts may have many objects here - there is no limit!
 
 
 
 ### mark.type
 `string` _required_
 
-Determines what type of mark should be drawn. Possible values are:
+determines what type of mark should be drawn; possible values are:
 
 `"circle"` you guessed it! these marks will be circles, typically used to plot points in scatter plots
 
@@ -184,7 +184,7 @@ Determines what type of mark should be drawn. Possible values are:
 ### mark.per
 `array` _required_
 
-An array of strings that map to columns in the chart's dataset, which determines how data should be grouped to be represented by the set of marks.
+an array of strings that map to columns in the chart's dataset, which determines how data should be grouped to be represented by the set of marks
 
 **default:** none
 
@@ -192,7 +192,8 @@ An array of strings that map to columns in the chart's dataset, which determines
 ### mark.summarizeX
 `string`
 
-**Applies only when** [x.type](#xtype) **is set to** `"linear"` **or** `"log"`. An operation that summarizes the values plotted on the x-axis. Possible values are:
+**applies only when** [x.type](#xtype) **is set to** `"linear"` **or** `"log"`  
+An operation that summarizes the values plotted on the x-axis; possible values are:
 
 `"mean"`
 
@@ -216,13 +217,14 @@ An array of strings that map to columns in the chart's dataset, which determines
 ### mark.summarizeY
 `string`
 
-**Applies only when** [y.type](#xtype) **is set to** `"linear"` **or** `"log"`. An operation that summarizes the values plotted on the y-axis. See [mark.summarizeX](#marksummarizex) for possible values.
+**applies only when** [y.type](#xtype) **is set to** `"linear"` **or** `"log"`  
+an operation that summarizes the values plotted on the y-axis; see [mark.summarizeX](#marksummarizex) for possible values
 
 
 ### mark.tooltip
 `string`
 
-A string defining text that should appear in the tooltip that appears when a user hovers their mouse over a mark. Any text can be combined with some special identifiers that serve as placeholders for data tied to the mark:
+a string defining text that should appear in the tooltip that appears when a user hovers their mouse over a mark; any text can be combined with some special identifiers that serve as placeholders for data tied to the mark:
 
 `$x` will insert the mark's x-value
 
@@ -236,7 +238,7 @@ A string defining text that should appear in the tooltip that appears when a use
 ### mark.attributes
 `object`
 
-A set of attributes that will be assigned to each mark using standard [d3.attr](https://github.com/mbostock/d3/wiki/Selections#attr) functionality. Useful for tweaking specific element attributes like `"fill-opacity"`, `"stroke-width"`, etc.
+a set of attributes that will be assigned to each mark using standard [d3.attr](https://github.com/mbostock/d3/wiki/Selections#attr) functionality; useful for tweaking specific element attributes like `"fill-opacity"`, `"stroke-width"`, etc.
 
 **default:** none
 
@@ -244,7 +246,8 @@ A set of attributes that will be assigned to each mark using standard [d3.attr](
 ### mark.split
 `string`
 
-**Applies only when mark.type is set to** `"bar"`. A column in the chart's dataset which splits a set of marks into chunks, opposite to the way data is grouped by [per](#markper). In conjunction with [mark.arrange](#markarrange) this allows for more complex bar charts.
+**applies only when mark.type is set to** `"bar"`
+a column in the chart's dataset which splits a set of marks into chunks, opposite to the way data is grouped by [per](#markper). In conjunction with [mark.arrange](#markarrange) this allows for more complex bar charts
 
 **default:** none
 
@@ -252,13 +255,14 @@ A set of attributes that will be assigned to each mark using standard [d3.attr](
 ### mark.arrange
 `string`
 
-**Applies only when mark.type is set to** `"bar"`. Determines how the chunks of a bar should appear. Possible values are:
+**applies only when mark.type is set to** `"bar"`
+determines how the chunks of a bar should appear; possible values are:
 
 `"stacked"` chunks are stacked one on top of the other to create a stacked bar chart
 
 `"grouped"` chunks share the same baseline and their width is scaled to fit into the space occupied by a single, unsplit bar
 
-`"nested"` chunks share the same baseline and their width is scaled progressively so that each chunk appears "inside" another chunk. This is only sensible for certain types of data where certain categories are always inclusive of others.
+`"nested"` chunks share the same baseline and their width is scaled progressively so that each chunk appears "inside" another chunk; this is only sensible for certain types of data where certain categories are always inclusive of others
 
 **default:** `"grouped"`
 
@@ -266,7 +270,7 @@ A set of attributes that will be assigned to each mark using standard [d3.attr](
 ## config.resizable
 `boolean`
 
-An boolean that determines whether the chart should adjust its dimensions based on its container. If set to `false`, the chart will conform to a rigid rectangle based on its [width](#configwidth) and [aspect ratio](#configaspect) or, if height is set, its [width](#configwidth) and [height](#configheight).
+a boolean value that determines whether the chart should adjust its dimensions based on its container; if set to `false`, the chart will conform to a rigid rectangle based on its [width](#configwidth) and [aspect ratio](#configaspect) or, if height is set, its [width](#configwidth) and [height](#configheight)
 
 **default:** `true`
 
@@ -274,7 +278,7 @@ An boolean that determines whether the chart should adjust its dimensions based 
 ## config.max_width
 `number`
 
-A number that defines the maximum width of the chart, in pixels. Works in conjunction with [resizable](#configresizable) so that, no matter how wide the chart's container element gets, the chart itself will not grow wider than this value. By default, this is set to the width of the chart's container element whenever the chart is initialized.
+a number that defines the maximum width of the chart, in pixels; works in conjunction with [resizable](#configresizable) so that, no matter how wide the chart's container element gets, the chart itself will not grow wider than this value; by default, this is set to the width of the chart's container element whenever the chart is initialized
 
 **default:** automatic
 
@@ -282,7 +286,7 @@ A number that defines the maximum width of the chart, in pixels. Works in conjun
 ## config.margin
 `object`
 
-Following the d3 convention, this is an object with `top`, `bottom`, `left`, and `right` properties that represent the padding around the outside of the chart's plotting area. That is, these values represent the space (in pixels) between a chart's y-axis and the left side of the SVG canvas, a chart's x-axis and the bottom of the SVG canvas, etc. By default, margins are automatically determined based on axis tick values, labels, text size, etc. 
+following the d3 convention, this is an object with `top`, `bottom`, `left`, and `right` properties that represent the padding around the outside of the chart's plotting area; these values represent the space (in pixels) between a chart's y-axis and the left side of the SVG canvas, a chart's x-axis and the bottom of the SVG canvas, etc.; by default, margins are automatically determined based on axis tick values, labels, text size, etc. 
 
 **default:** automatic
 
@@ -290,7 +294,8 @@ Following the d3 convention, this is an object with `top`, `bottom`, `left`, and
 ## config.width
 `number`
 
-**Applies only when** [resizable](#configresizable) **is set to** `false`. Defines the absolute width of the chart (in pixels).
+**applies only when** [resizable](#configresizable) **is set to** `false`  
+defines the absolute width of the chart (in pixels)
 
 **default:** none
 
@@ -298,7 +303,8 @@ Following the d3 convention, this is an object with `top`, `bottom`, `left`, and
 ## config.height
 `number`
 
-**Applies only when** [resizable](#configresizable) **is set to** `false`. Defines the absolute height of the chart (in pixels).
+**applies only when** [resizable](#configresizable) **is set to** `false`  
+defines the absolute height of the chart (in pixels)
 
 **default:** none
 
@@ -306,7 +312,8 @@ Following the d3 convention, this is an object with `top`, `bottom`, `left`, and
 ## config.aspect
 `number`
 
-A number that defines the aspect ratio of the chart. Works in conjunction with [max_width](#configmax_width) or [width](#configwidth) to automatically decide the height of the chart. **Is ignored if [height](#configheight) is set explicitly.**
+a number that defines the aspect ratio of the chart; works in conjunction with [max_width](#configmax_width) or [width](#configwidth) to automatically decide the height of the chart  
+**Is ignored if [height](#configheight) is set explicitly**
 
 **default:** `1.33`
 
@@ -314,7 +321,7 @@ A number that defines the aspect ratio of the chart. Works in conjunction with [
 ## config.range_band
 `number`
 
-Yet another way of determining a chart's dimensions. Manually sets the [rangeBand](https://github.com/mbostock/d3/wiki/Ordinal-Scales#ordinal_rangeBands) of an ordinal scale used in an x- or y-axis so that the chart's width or height (depending on which axis is ordinal) is adjusted to accommodate the necessary number of ordinal values.
+yet another way of determining a chart's dimensions; manually sets the [rangeBand](https://github.com/mbostock/d3/wiki/Ordinal-Scales#ordinal_rangeBands) of an ordinal scale used in an x- or y-axis so that the chart's width or height (depending on which axis is ordinal) is adjusted to accommodate the necessary number of ordinal values
 
 **default:** automatic
 
@@ -322,7 +329,7 @@ Yet another way of determining a chart's dimensions. Manually sets the [rangeBan
 ## config.scale_text
 `boolean` 
 
-A boolean value that determines whether the text in the chart should automatically scale according to the chart's dimension. If `true`, text in the chart will be smaller in smaller charts and bigger in bigger charts. If `false`, the text will be a static size based on whatever style rules are applied to parent elements.
+a boolean value that determines whether the text in the chart should automatically scale according to the chart's dimension; if `true`, text in the chart will be smaller in smaller charts and bigger in bigger charts; if `false`, the text will be a static size based on whatever style rules are applied to parent elements
 
 **default:** `true`
 
@@ -330,7 +337,7 @@ A boolean value that determines whether the text in the chart should automatical
 ## config.color_by
 `string`
 
-A column from the chart's dataset whose unique values are used to define a color scale for the marks in the chart (i.e. these values are used in the input domain of an ordinal scale used to assign colors).
+a column from the chart's dataset whose unique values are used to define a color scale for the marks in the chart (i.e., these values are used in the input domain of an ordinal scale used to assign colors)
 
 **default:** none
 
@@ -338,7 +345,7 @@ A column from the chart's dataset whose unique values are used to define a color
 ## config.colors
 `array`
 
-An array listing the color values used to color marks in the chart (i.e. these values are used in the output range of an ordinal scale used to assign colors). The default palette comes from [Color Brewer](http://colorbrewer2.org/).
+an array listing the color values used to color marks in the chart (i.e., these values are used in the output range of an ordinal scale used to assign colors); the default palette comes from [Color Brewer](http://colorbrewer2.org/)
 
 **default:** 
 ```javascript
@@ -350,13 +357,14 @@ An array listing the color values used to color marks in the chart (i.e. these v
 ## config.legend
 `object`
 
-An object whose properties describe the chart's legend. This set of options is entirely optional, as a legend will automatically be generated using information about the chart's marks and colors. **If no value is provided to [color_by](#configcolor_by), no legend is necessary and a legend will not be rendered.**
+an object whose properties describe the chart's legend; this set of options is entirely optional, as a legend will automatically be generated using information about the chart's marks and colors  
+**if no value is provided to [color_by](#configcolor_by), no legend is necessary and a legend will not be rendered**
 
 
 ### legend.mark
 `string`
 
-Determines what type of mark should be used in the legend. Defaults to whatever type of mark is plotted in the chart itself, but can be overridden by setting this option to `"square"`, `"circle"`, or `"line"`.
+determines what type of mark should be used in the legend; defaults to whatever type of mark is plotted in the chart itself, but can be overridden by setting this option to `"square"`, `"circle"`, or `"line"`
 
 **default:** automatic
 
@@ -364,7 +372,7 @@ Determines what type of mark should be used in the legend. Defaults to whatever 
 ### legend.label
 `string`
 
-A label for the legend. Defaults to the dataset column provided to [color_by](#configcolor_by), which is overridden by any value set here, including an empty string `""` (if no label is desired).
+a label for the legend; defaults to the dataset column provided to [color_by](#configcolor_by), which is overridden by any value set here, including an empty string `""` (if no label is desired)
 
 **default:** automatic
 
@@ -372,6 +380,6 @@ A label for the legend. Defaults to the dataset column provided to [color_by](#c
 ### legend.order
 `array`
 
-An array of [color_by](#configcolor_by) values whose members are in the exact desired order. This order determines the assignments of its values to the colors in the [colors](#configcolors) array.
+an array of [color_by](#configcolor_by) values whose members are in the exact desired order; this order determines the assignments of its values to the colors in the [colors](#configcolors) array
 
 **default:** none
