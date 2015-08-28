@@ -89,5 +89,5 @@ API documentation can be found right over <a href="https://github.com/RhoInc/Web
 * [Chart with Linked Table]() - Bar Chart with linked table. Uses callbacks via chart.on() and tables via Webcharts.table(). _Coming Soon_
 
 ## Advanced
-* [Lab Results Over Time with Interactive Normal Ranges](http://graphics.rhoworld.com/tools/labnormals)
-* [Immunologic Outcomes Explorer](http://graphics.rhoworld.com/studies/leap/figure3)
+* [Lab Results Over Time with Interactive Normal Ranges](http://graphics.rhoworld.com/tools/labnormals) made with Webcharts [v0.1.3](https://github.com/RhoInc/Webcharts/releases/tag/v0.1.3)
+* [Immunologic Outcomes Explorer](http://graphics.rhoworld.com/studies/leap/figure3) made with Webcharts [v0.1.1](https://github.com/RhoInc/Webcharts/releases/tag/v0.1.1)
