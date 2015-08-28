@@ -53,6 +53,18 @@ a d3 selection of a `<div>` appended within the DOM element specified by [chart.
 a unique identifier for this chart instance; assigned automatically
 
 
+## chart.x_dom
+`array`  
+
+domain for the x-axis; computed automatically based on the provided dataset, [config.x](Chart-Configuration#configx), and [config.marks](Chart-Configuration#configmarks).
+
+
+## chart.y_dom
+`array`  
+
+domain for the y-axis; computed automatically based on the provided dataset, [config.y](Chart-Configuration#configy), and [config.marks](Chart-Configuration#configmarks).
+
+
 ## chart.on(event, callback)
 a method for attaching a callback function to be called at a given point in the chart's lifecycle; the `this` context of the callback is automatically assigned to the current chart object, so that its properties can be accessed like so:
 ```javascript
