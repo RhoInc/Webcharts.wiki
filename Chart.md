@@ -68,8 +68,10 @@ domain for the y-axis; computed automatically based on the provided dataset, [co
 ## chart.on(event, callback)
 a method for attaching a callback function to be called at a given point in the chart's lifecycle; the `this` context of the callback is automatically assigned to the current chart object, so that its properties can be accessed like so:
 ```javascript
-this.svg.selectAll('.bar');
-\\maniuplate bars
+myChart.on('draw', function(){
+  this.svg.selectAll('.bar');
+  \\maniuplate bars
+});
 ```
 
 | Param | Type | Description |
