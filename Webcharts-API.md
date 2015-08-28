@@ -90,7 +90,7 @@ performs a mathematic operation on a set of values
 
 ## webCharts.multiply(chart, data, split_by, order)
 a shortcut for creating many charts at once  
-Given a [chart](Chart) object and a variable from its dataset, a new chart is created for each unique value of that variable. Each new chart is rendered using a filtered version of the original dataset.
+given a [chart](Chart) object and a variable from its dataset, a new chart is created for each unique value of that variable; each new chart is rendered using a filtered version of the original dataset
 
 | Param | Type | Description |
 | --- | --- | --- |
