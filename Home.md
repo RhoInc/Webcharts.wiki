@@ -85,7 +85,7 @@ API documentation can be found right over <a href="https://github.com/RhoInc/Web
 
 ## Intermediate
 * [Scatter Plot with Controls](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) - Adjust x- and y-values and filter data using dropdowns.
-* [Chart with Multiple Marks]() - Lines, Bars and Points in one chart. _Coming Soon_
+* [Chart with Multiple Marks](http://bl.ocks.org/nbryant/2dc50b892378a6dc2813) - Points and lines on the same chart! And a control!
 * [Chart with Linked Table]() - Bar Chart with linked table. Uses callbacks via chart.on() and tables via Webcharts.table(). _Coming Soon_
 
 ## Advanced
