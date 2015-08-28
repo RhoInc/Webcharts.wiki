@@ -14,7 +14,7 @@ an object containing references to the three main objects that Webcharts can cre
 
 ### objects.chart
 
-points to the base [chart](Chart) object
+points to the base [chart](Chart) object  
 allows access to the object for extending it with new methods, such as:
 
 ```javascript
@@ -89,7 +89,7 @@ performs a mathematic operation on a set of values
 
 
 ## webCharts.multiply(chart, data, split_by, order)
-a shortcut for creating many charts at once
+a shortcut for creating many charts at once  
 Given a [chart](Chart) object and a variable from its dataset, a new chart is created for each unique value of that variable. Each new chart is rendered using a filtered version of the original dataset.
 
 | Param | Type | Description |
@@ -107,8 +107,8 @@ a factory to create [chart](Chart) objects.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `string` | CSS selector identifying the element in which to create the chart. Defaults to `"body"` |
-| config | `object` | [config](Config) object specifying all options for how the chart is to appear and behave. See [Chart Configuration](Chart-Configuration). |
+| element | `string` | CSS selector identifying the element in which to create the chart; defaults to `"body"` |
+| config | `object` | config object specifying all options for how the chart is to appear and behave; see [Chart Configuration](Chart-Configuration) |
 | controls | `controls` | [controls](Controls) instance that will be linked to this chart instance |
 
 
@@ -119,7 +119,7 @@ a factory to create [controls](Controls) objects
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `string` | CSS selector identifying the element in which to create the controls. Defaults to `"body"` |
+| element | `string` | CSS selector identifying the element in which to create the controls; defaults to `"body"` |
 | config | `object` |  configuration object describing the inputs to be rendered |
 
 
