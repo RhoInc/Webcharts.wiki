@@ -7,41 +7,49 @@ The chart object represents a chart with conventional x- and y-axes that is rend
 
 ## chart.div
 `string`  
+
 CSS selector identifying the DOM element housing the rendered chart
 
 
 ## chart.config
 `object`  
+
 a reference to the [config](Chart-Configuration) object that specifies chart settings
 
 
 ## chart.controls
 `controls`  
+
 a [controls](Controls) object associated with this chart
 
 
 ## chart.raw_data
 `array`  
+
 raw (unfiltered, untransformed) dataset stored by the chart; this dataset is provided directly as an argument to [chart.init](#chartinitdata)
 
 
 ## chart.filters
 `array`  
+
 a list of objects describing the state of any data filters currently associated with the chart; this property is manipulated by controls with type='subsetter'
 
 
 ## chart.marks
 `array`  
+
 a list of objects describing each set of marks rendered by the chart; essentially a copy of the [marks](Chart-Configuration#configmarks) property of the configuration object, but with the mark-specfic transformed data attached
 
 
 ## chart.wrap
 `d3.selection`  
+
 a d3 selection of a `<div>` appended within the DOM element specified by [chart.div](#chartdiv)
 
 
 ## chart.id
 `number`  
+
 a unique identifier for this chart instance; assigned automatically
 
 
