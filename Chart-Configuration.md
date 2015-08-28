@@ -230,7 +230,7 @@ a string defining text that should appear in the tooltip that appears when a use
 
 `$y` will insert the mark's y-value
 
-`[COLUMN]` will insert the value of that dataset field associated with the current mark. If the mark represents grouped data, the value of `[COLUMN]` is the first value encountered in that group (and may therefore may be misleading if the value differs within the grouped data).
+`[COLUMN]` will insert the value of that dataset field associated with the current mark; if the mark represents grouped data, the value of `[COLUMN]` is the first value encountered in that group (and may therefore may be misleading if the value differs within the grouped data)
 
 **default**: none
 
@@ -247,7 +247,7 @@ a set of attributes that will be assigned to each mark using standard [d3.attr](
 `string`
 
 **applies only when mark.type is set to** `"bar"`
-a column in the chart's dataset which splits a set of marks into chunks, opposite to the way data is grouped by [per](#markper). In conjunction with [mark.arrange](#markarrange) this allows for more complex bar charts
+a column in the chart's dataset which splits a set of marks into chunks, opposite to the way data is grouped by [per](#markper); in conjunction with [mark.arrange](#markarrange) this allows for more complex bar charts
 
 **default:** none
 
