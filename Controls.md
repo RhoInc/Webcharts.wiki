@@ -7,7 +7,7 @@ The controls object represents a set of inputs that are rendered with standard H
 ## controls.div
 `string`
 
-CSS selector identifying the DOM element housing the rendered controls.
+CSS selector identifying the DOM element housing the rendered controls
 
 
 ## controls.data
