@@ -14,5 +14,5 @@ Renders the table. If no arguments are passed, the table is drawn using the same
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| [raw_data] | `Array` | [table.raw_data](#raw_data) | raw data to be consumed by later table functions |
+| [raw_data] | `Array` | table.raw_data | raw data to be consumed by later table functions |
 
