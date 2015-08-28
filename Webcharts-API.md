@@ -3,18 +3,19 @@ Everything in this library is scoped under the webCharts namespace:
 # webCharts
 `object`
 
-The webCharts namespace represented as an object whose properties and methods provide access to the functions needed to create and modify [charts](Chart), [tables](Table), and [controls](Controls).
+the webCharts namespace represented as an object whose properties and methods provide access to the functions needed to create and modify [charts](Chart), [tables](Table), and [controls](Controls)
 
 
 ## webCharts.objects
 `object`
 
-An object containing references to the three main objects that Webcharts can create.
+an object containing references to the three main objects that Webcharts can create
 
 
 ### objects.chart
 
-Points to the base [chart](Chart) object. Allows access to the object for extending it with new methods, such as:
+points to the base [chart](Chart) object
+allows access to the object for extending it with new methods, such as:
 
 ```javascript
 Object.defineProperties(webCharts.objects.chart, {
@@ -30,22 +31,22 @@ Object.defineProperties(webCharts.objects.chart, {
 
 ### objects.table
 
-Points to the base [table](Table) object.
+points to the base [table](Table) object
 
 
 ### objects.controls
 
-Points to the base [controls](Controls) object.
+points to the base [controls](Controls) object
 
 
 ## webCharts.dataOps
 `object`
 
-An object containing several utility functions for working with data.
+an object containing several utility functions for working with data
 
 
 ### dataOps.getValType(data, variable)
-Determines what type of data is contained in a given column from a given dataset
+determines what type of data is contained in a given column from a given dataset
 
 **returns:** `string` - `"continuous"` or `"categorical"`  
 
@@ -88,7 +89,8 @@ performs a mathematic operation on a set of values
 
 
 ## webCharts.multiply(chart, data, split_by, order)
-A shortcut for creating many charts at once. Given a [chart](Chart) object and a variable from its dataset, a new chart is created for each unique value of that variable. Each new chart rendered using a filtered version of the original dataset.
+a shortcut for creating many charts at once
+Given a [chart](Chart) object and a variable from its dataset, a new chart is created for each unique value of that variable. Each new chart is rendered using a filtered version of the original dataset.
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -99,7 +101,7 @@ A shortcut for creating many charts at once. Given a [chart](Chart) object and a
 
 
 ## webCharts.createChart(element, config, controls)
-A factory to create [chart](Chart) objects.
+a factory to create [chart](Chart) objects.
 
 **returns:** [`chart`](Chart)
 
@@ -111,7 +113,7 @@ A factory to create [chart](Chart) objects.
 
 
 ## webCharts.createControls(element, config)
-A factory to create [controls](Controls) objects
+a factory to create [controls](Controls) objects
 
 **returns:** [`controls`](Controls)
 
@@ -122,7 +124,7 @@ A factory to create [controls](Controls) objects
 
 
 ## webCharts.createTable(element, config, controls)
-A factory to create [table](Table) objects
+a factory to create [table](Table) objects
 
 **returns:** [`table`](Table)
 
