@@ -144,7 +144,7 @@ sets up x-scale and x-axis functions
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | max_range | `number` |  | maximum SVG x-coordinate that can be used; typically set to the width of the chart's plotting area |
-| [domain] | `array` | [chart.x_dom](#chartxdom) | Domain passed to the scale function |
+| [domain] | `array` | [chart.x_dom](##chartx_dom) | Domain passed to the scale function |
 | [type] | `string` | [config.x.type](Chart-Configuration#xtype) | Type of scale to define |
 
 
@@ -154,7 +154,7 @@ sets up y-scale and y-axis functions
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | max_range | `number` |  | maximum SVG x-coordinate that can be used; typically set to the height of the chart's plotting area |
-| [domain] | `array` | [chart.y_dom](#chartydom) | domain passed to the scale function |
+| [domain] | `array` | [chart.y_dom](#charty_dom) | domain passed to the scale function |
 | [type] | `string` | [config.y.type](Chart-Configuration#ytype) | type of scale to define |
 
 
