@@ -1,4 +1,4 @@
-The most straightforward way to customize a chart is by using a configuration object whose properties describe the chart's behavior and appearance. The object is passed to the [Webcharts.chart()](Webcharts#webCharts.chart) factory function and is attached to the returned chart object. A medium-complexity config object might look like this:
+The most straightforward way to customize a chart is by using a configuration object whose properties describe the chart's behavior and appearance. The object is passed to the [Webcharts.createChart()](Webcharts-API#webchartscreatechartelement-config-controls) factory function and is attached to the returned chart object. A medium-complexity config object might look like this:
 
 ```javascript
 var config = {
@@ -47,27 +47,27 @@ The object's properties are explained below.
 # config
 `object`
 
-An object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
+an object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
 
 
 ## config.x
 `object`
 
-An object whose properties describe the chart's x-axis: what type of scale it should represent, what values inform that scale, and the general appearance of the resulting axis.
+an object whose properties describe the chart's x-axis: what type of scale it should represent, what values inform that scale, and the general appearance of the resulting axis
 
 
 ### x.type
 `string`
 
-The type of scale to use. Possible values are:
+the type of scale to use; possible values are:
 
-`"linear"` defines a straightforward numeric scale.
+`"linear"` defines a straightforward numeric scale
 
-`"log"` defines a logarithmic numeric scale.
+`"log"` defines a logarithmic numeric scale
 
-`"ordinal"` defines a non-numeric scale, such as the one used for the x-axis on traditional bar charts.
+`"ordinal"` defines a non-numeric scale, such as the one used for the x-axis on traditional bar charts
 
-`"time"` defines a scale based on dates that are treated similarly to a linear numeric scale.
+`"time"` defines a scale based on dates that are treated similarly to a linear numeric scale
 
 **default:** `"linear"`
 
@@ -75,7 +75,7 @@ The type of scale to use. Possible values are:
 ### x.column
 `string` _required_
 
-A field from the chart's dataset whose values are used to define the x-scale.
+a field from the chart's dataset whose values are used to define the x-scale
 
 **default:** none
 
@@ -83,7 +83,8 @@ A field from the chart's dataset whose values are used to define the x-scale.
 ### x.bins
 `number`
 
-**Applies only when** [x.type](#xtype) **is set to** `"linear"`.The number of bins into which to divide the values along the axis. Useful for creating histograms or otherwise breaking continuous data into regular categories.
+**Applies only when** [x.type](#xtype) **is set to** `"linear"`  
+the number of bins into which to divide the values along the axis; useful for creating histograms or otherwise breaking continuous data into regular categories
 
 **default:** none
 
@@ -91,7 +92,7 @@ A field from the chart's dataset whose values are used to define the x-scale.
 ### x.domain
 `array`
 
-A manually-defined domain that overwrites the domain derived from the extent of the data supplied by [x.column](#xcolumn). Defined as a two-member array where domain[0] is the lower extent of the domain and domain[1] is the upper extent. Either one or both values can be provided.
+a manually-defined domain that overwrites the domain derived from the extent of the data supplied by [x.column](#xcolumn); defined as a two-member array where domain[0] is the lower extent of the domain and domain[1] is the upper extent; either one or both values can be provided
 
 **default:** automatic
 
@@ -99,7 +100,8 @@ A manually-defined domain that overwrites the domain derived from the extent of 
 ### x.sort
 `string`
 
-**Applies only when** [x.type](#xtype) **is set to** `"ordinal"`. Describes how the values in an ordinal scale should be sorted. Can be 'alphabetical-ascending', 'alphabetical-descending', 'total-ascending', or 'total-descending'.
+**Applies only when** [x.type](#xtype) **is set to** `"ordinal"`  
+describes how the values in an ordinal scale should be sorted; can be 'alphabetical-ascending', 'alphabetical-descending', 'total-ascending', or 'total-descending'
 
 `"alphabetical-ascending"` values are sorted alphanumerically
 
@@ -115,7 +117,8 @@ A manually-defined domain that overwrites the domain derived from the extent of 
 ### x.order
 `array`
 
-**Applies only when** [x.type](#xtype) **is set to** `"ordinal"`**. Takes precedence over** [x.sort](#xsort). An explicit ordering of values in an ordinal scale, defined as an array of all possible axis values whose members are in the exact desired order. 
+**Applies only when** [x.type](#xtype) **is set to** `"ordinal"`**  
+takes precedence over** [x.sort](#xsort); an explicit ordering of values in an ordinal scale, defined as an array of all possible axis values whose members are in the exact desired order 
 
 **default:** none
 
@@ -123,13 +126,13 @@ A manually-defined domain that overwrites the domain derived from the extent of 
 ### x.behavior
 `string`
 
-Determines how the axis should behave when the chart's data is filtered. Possible values are:
+determines how the axis should behave when the chart's data is filtered; possible values are:
 
 `"raw"` the axis represents the full range of values in the raw dataset
 
 `"flex"` the axis represents only those values found in the current (filtered) dataset
 
-`"firstfilter"` given the possible values in the first member of the chart's [filters](Chart#chart.filters) array, the axis will fit itself to the maximum extent of any possible value for that filter
+`"firstfilter"` given the possible values in the first member of the chart's [filters](Chart#chartfilters) array, the axis will fit itself to the maximum extent of any possible value for that filter
 
 **default:** `"raw"`
 
@@ -137,7 +140,7 @@ Determines how the axis should behave when the chart's data is filtered. Possibl
 ### x.label
 `string` or `function`
 
-Text that labels the axis, appearing between the tick marks and the outer margin of the chart. If a function is passed here, the `this` context is set to the current chart object. Using a function is useful when controls are used to dynamically change the axis column (see [this](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) example).
+text that labels the axis, appearing between the tick marks and the outer margin of the chart; if a function is passed here, the `this` context is set to the current chart object; using a function is useful when controls are used to dynamically change the axis column (see [this](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) example)
 
 **default:** none
 
@@ -145,7 +148,7 @@ Text that labels the axis, appearing between the tick marks and the outer margin
 ### x.format
 `string`
 
-A string specifier for [d3.format](https://github.com/mbostock/d3/wiki/Formatting) that determines how numeric tick values on the axis should be formatted.
+a string specifier for [d3.format](https://github.com/mbostock/d3/wiki/Formatting) that determines how numeric tick values on the axis should be formatted
 
 **default:** `".1f"`
 
@@ -153,7 +156,7 @@ A string specifier for [d3.format](https://github.com/mbostock/d3/wiki/Formattin
 ## config.y
 `object`
 
-An object whose properties describe the chart's y-axis. See [config.x](#configx) above.
+an object whose properties describe the chart's y-axis. See [config.x](#configx) above
 
 
 
