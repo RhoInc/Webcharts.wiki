@@ -2,51 +2,51 @@
 # chart
 `object`
 
-The chart object represents a chart with conventional x- and y-axes that is rendered with SVG. Customizable configuration options determine the appearance and behavior of the chart, and these options can be manipulated indirectly through a set of [controls](Controld). The chart has several lifecycle methods used to instantiate the object, render necessary elements, and adjust the rendered elements as needed. The chart can therefore be updated dynamically by changing some [config](Chart-Configuratoin) options (or operating directly on the chart object's properties) or by feeding it new data and then calling its [draw](#chartdraw) method to trigger an animated re-render.
+The chart object represents a chart with conventional x- and y-axes that is rendered with SVG. Customizable configuration options determine the appearance and behavior of the chart, and these options can be manipulated indirectly through a set of [controls](Controls). The chart has several lifecycle methods used to instantiate the object, render necessary elements, and adjust the rendered elements as needed. The chart can therefore be updated dynamically by changing some [config](Chart-Configuration) options (or operating directly on the chart object's properties) or by feeding it new data and then calling its [draw](#chartdrawraw_data) method to trigger an animated re-render.
 
 
 ## chart.div
-`string`
+`string`  
 CSS selector identifying the DOM element housing the rendered chart
 
 
 ## chart.config
-`object`
-A reference to the [config](Chart-Configuration) object that specifies chart settings
+`object`  
+a reference to the [config](Chart-Configuration) object that specifies chart settings
 
 
 ## chart.controls
-`controls`
-A [controls](Controls) object associated with this chart
+`controls`  
+a [controls](Controls) object associated with this chart
 
 
 ## chart.raw_data
-`array`
-Raw (unfiltered, untransformed) dataset stored by the chart. This dataset is either parsed from the file retreived from the provided [filepath](webCharts~chart.filepath) or provided directly as an argument to [chart.init](webCharts~chart.init).
+`array`  
+raw (unfiltered, untransformed) dataset stored by the chart; this dataset is provided directly as an argument to [chart.init](#chartinitdata)
 
 
 ## chart.filters
-`array`
-A list of objects describing the state of any data filters currently associated with the chart. This property is manipulated by controls with type='subsetter'.
+`array`  
+a list of objects describing the state of any data filters currently associated with the chart; this property is manipulated by controls with type='subsetter'
 
 
 ## chart.marks
-`array`
-A list of objects describing each set of marks rendered by the chart. Essentially a copy of the [marks](Chart-Configuration#configmarks) property of the configuration object, but with the mark-specfic transformed data attached.
+`array`  
+a list of objects describing each set of marks rendered by the chart; essentially a copy of the [marks](Chart-Configuration#configmarks) property of the configuration object, but with the mark-specfic transformed data attached
 
 
 ## chart.wrap
-`d3.selection`
-A d3 selection of a `<div>` appended within the DOM element specified by [chart.div](#chartdiv)
+`d3.selection`  
+a d3 selection of a `<div>` appended within the DOM element specified by [chart.div](#chartdiv)
 
 
 ## chart.id
-`number`
-A unique identifier for this chart instance; assigned automatically.
+`number`  
+a unique identifier for this chart instance; assigned automatically
 
 
 ## chart.on(event, callback)
-A method for attaching a callback function to be called at a given point in the chart's lifecycle. The `this` context of the callback is automatically assigned to the current chart object, so that its properties can be accessed like so:
+a method for attaching a callback function to be called at a given point in the chart's lifecycle; the `this` context of the callback is automatically assigned to the current chart object, so that its properties can be accessed like so:
 ```javascript
 this.svg.selectAll('.bar');
 \\maniuplate bars
@@ -54,16 +54,16 @@ this.svg.selectAll('.bar');
 
 | Param | Type | Description |
 | --- | --- | --- |
-| event | `string` | Point in the chart lifecycle at which to fire the associated callback. Can be `"layout"`, `"datatransform"`, `"draw"`, or `"resize"` |
-| callback | `function` | Function to run at the specified point in the chart lifecycle. |
+| event | `string` | point in the chart lifecycle at which to fire the associated callback; can be `"layout"`, `"datatransform"`, `"draw"`, or `"resize"` |
+| callback | `function` | function to run at the specified point in the chart lifecycle |
 
 
 ## chart.checkRequired()
-Checks raw dataset against the configuration object for the chart and throws errors if the configuration references values that are not present. Called once upon initialization of chart.
+checks raw dataset against the configuration object for the chart and throws errors if the configuration references values that are not present; called once upon initialization of chart
 
 
 ## chart.init(data)
-Kicks off the lifecycle of the chart.
+kicks off the lifecycle of the chart
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -71,19 +71,19 @@ Kicks off the lifecycle of the chart.
 
 
 ## chart.setDefaults()
-Fills in default values for [config](Chart-Configuration) object
+fills in default values for [config](Chart-Configuration) object
 
 
 ## chart.layout()
-Sets up the SVG that serves as the chart "canvas" and its static child elements. Happens once immediately after [chart.init](#chartinit)
+sets up the SVG that serves as the chart "canvas" and its static child elements; happens once immediately after [chart.init](#chartinit)
 
 
 ## chart.setColorScale()
-Sets up the color scale for the chart, which is an ordinal d3.scale with a domain based on unique values determined by config.color_by and a range determined by config.colors
+sets up the color scale for the chart, which is an ordinal d3.scale with a domain based on unique values determined by config.color_by and a range determined by config.colors
 
 
 ## chart.makeLegend([scale], [label])
-Draws legend for the chart.
+draws legend for the chart
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ Draws legend for the chart.
 
 
 ## chart.draw([raw_data])
-Parses config object, triggers data transformation and chart rendering methods. If `raw_data` is provided, it will be used when rendering the chart instead of the chart's current raw data.
+parses config object, triggers data transformation and chart rendering methods; if `raw_data` is provided, it will be used when rendering the chart instead of the chart's current raw data
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ Parses config object, triggers data transformation and chart rendering methods. 
 
 
 ## chart.transformData(raw, mark)
-Transforms raw data into an appropriately nested format for each mark
+transforms raw data into an appropriately nested format for each mark
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -109,7 +109,7 @@ Transforms raw data into an appropriately nested format for each mark
 
 
 ## chart.consolidateData(raw)
-Pools data for each set of marks and determines comprehensive domains for x- and y-axes.
+pools data for each set of marks and determines comprehensive domains for x- and y-axes
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -117,27 +117,27 @@ Pools data for each set of marks and determines comprehensive domains for x- and
 
 
 ## chart.xScaleAxis(max_range, [domain], [type])
-Sets up x-scale and x-axis functions
+sets up x-scale and x-axis functions
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| max_range | `number` |  | Maximum SVG x-coordinate that can be used. Typically set to the width of the chart's plotting area. |
+| max_range | `number` |  | maximum SVG x-coordinate that can be used; typically set to the width of the chart's plotting area |
 | [domain] | `array` | [chart.x_dom](#chartxdom) | Domain passed to the scale function |
 | [type] | `string` | [config.x.type](Chart-Configuration#xtype) | Type of scale to define |
 
 
 ## chart.yScaleAxis(max_range, [domain], [type])
-Sets up y-scale and y-axis functions
+sets up y-scale and y-axis functions
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| max_range | `number` |  | Maximum SVG x-coordinate that can be used. Typically set to the height of the chart's plotting area. |
-| [domain] | `array` | [chart.y_dom](#chartydom) | Domain passed to the scale function |
-| [type] | `string` | [config.y.type](Chart-Configuration#ytype) | Type of scale to define |
+| max_range | `number` |  | maximum SVG x-coordinate that can be used; typically set to the height of the chart's plotting area |
+| [domain] | `array` | [chart.y_dom](#chartydom) | domain passed to the scale function |
+| [type] | `string` | [config.y.type](Chart-Configuration#ytype) | type of scale to define |
 
 
 ## chart.drawBars(marks)
-Function that handles drawing bars (`<rect>` elements) as defined by marks with `type: "bar"`
+draws bars (`<rect>` elements) as defined by marks with `type: "bar"`
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -145,7 +145,7 @@ Function that handles drawing bars (`<rect>` elements) as defined by marks with 
 
 
 ## chart.drawLines(marks)
-Function that handles drawing lines (`<path>` elements) as defined by marks with `type: "line"`
+draws lines (`<path>` elements) as defined by marks with `type: "line"`
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -153,7 +153,7 @@ Function that handles drawing lines (`<path>` elements) as defined by marks with
 
 
 ## chart.drawPoints(marks)
-Function that handles drawing points (`<circle>` elements) as defined by marks with `type: "circle"`
+draws points (`<circle>` elements) as defined by marks with `type: "circle"`
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -161,23 +161,23 @@ Function that handles drawing points (`<circle>` elements) as defined by marks w
 
 
 ## chart.resize()
-Handles final arrangement of all chart components. Determines final chart dimensions and triggers rendering of axes and marks
+arranges all chart components; determines final chart dimensions and triggers rendering of axes and marks
 
 
 ## chart.updateDataMarks()
-Triages rendering functions for the chart's currently-defined marks
+triages rendering functions for the chart's currently-defined marks
 
 
 ## chart.drawGridlines()
-Draws gridlines at x and or y tick mark locations, as defined by the `gridlines` property in the [configuration object](Chart-Configuration)
+draws gridlines at x and or y tick mark locations, as defined by the `gridlines` property in the [configuration object](Chart-Configuration)
 
 
 ## chart.setMargins()
-Automatically determines margins for the chart based on axis ticks, labels, etc.
+determines margins for the chart automatically based on axis ticks, labels, etc.
 
 
 ## chart.textSize(width)
-Automatically determines text size for the chart based on certain breakpoints
+determines text size for the chart automatically based on certain breakpoints
 
 | Param | Type | Description |
 | --- | --- | --- |
