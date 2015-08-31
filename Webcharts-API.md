@@ -5,6 +5,51 @@ Everything in this library is scoped under the webCharts namespace:
 
 the webCharts namespace represented as an object whose properties and methods provide access to the functions needed to create and modify [charts](Chart), [tables](Table), and [controls](Controls)
 
+## webCharts.createChart(element, config, controls)
+a factory to create [chart](Chart) objects.
+
+**returns:** [`chart`](Chart)
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `string` | CSS selector identifying the element in which to create the chart; defaults to `"body"` |
+| config | `object` | config object specifying all options for how the chart is to appear and behave; see [Chart Configuration](Chart-Configuration) |
+| controls | `controls` | [controls](Controls) instance that will be linked to this chart instance |
+
+
+## webCharts.createControls(element, config)
+a factory to create [controls](Controls) objects
+
+**returns:** [`controls`](Controls)
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `string` | CSS selector identifying the element in which to create the controls; defaults to `"body"` |
+| config | `object` |  configuration object describing the inputs to be rendered |
+
+
+## webCharts.createTable(element, config, controls)
+a factory to create [table](Table) objects
+
+**returns:** [`table`](Table)
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `string` | CSS selector identifying the element in which to create the table |
+| config | `object` | simple configuration object specifying all options for how the table is to appear and behave |
+| controls | `controls` |  [controls](Controls) instance that will be linked to this chart instance |
+
+
+## webCharts.multiply(chart, data, split_by, order)
+a shortcut for creating many charts at once  
+given a [chart](Chart) object and a variable from its dataset, a new chart is created for each unique value of that variable; each new chart is rendered using a filtered version of the original dataset
+
+| Param | Type | Description |
+| --- | --- | --- |
+| chart | `chart` | the [chart](Chart) object used as a template |
+| data | `array` | dataset used to draw the charts |
+| split_by | `string` | a header from the chart's dataset, the values of which are used to panel the resulting charts |
+| order | `array` | an array of the values defined by split_by, the order of which defines the order of the charts |
 
 ## webCharts.objects
 `object`
@@ -86,51 +131,3 @@ performs a mathematic operation on a set of values
 | --- | --- | --- |
 | vals | `array` | the values to be evaluated |
 | operation | `string` | the type of evaluation to perform |
-
-
-## webCharts.multiply(chart, data, split_by, order)
-a shortcut for creating many charts at once  
-given a [chart](Chart) object and a variable from its dataset, a new chart is created for each unique value of that variable; each new chart is rendered using a filtered version of the original dataset
-
-| Param | Type | Description |
-| --- | --- | --- |
-| chart | `chart` | the [chart](Chart) object used as a template |
-| data | `array` | dataset used to draw the charts |
-| split_by | `string` | a header from the chart's dataset, the values of which are used to panel the resulting charts |
-| order | `array` | an array of the values defined by split_by, the order of which defines the order of the charts |
-
-
-## webCharts.createChart(element, config, controls)
-a factory to create [chart](Chart) objects.
-
-**returns:** [`chart`](Chart)
-
-| Param | Type | Description |
-| --- | --- | --- |
-| element | `string` | CSS selector identifying the element in which to create the chart; defaults to `"body"` |
-| config | `object` | config object specifying all options for how the chart is to appear and behave; see [Chart Configuration](Chart-Configuration) |
-| controls | `controls` | [controls](Controls) instance that will be linked to this chart instance |
-
-
-## webCharts.createControls(element, config)
-a factory to create [controls](Controls) objects
-
-**returns:** [`controls`](Controls)
-
-| Param | Type | Description |
-| --- | --- | --- |
-| element | `string` | CSS selector identifying the element in which to create the controls; defaults to `"body"` |
-| config | `object` |  configuration object describing the inputs to be rendered |
-
-
-## webCharts.createTable(element, config, controls)
-a factory to create [table](Table) objects
-
-**returns:** [`table`](Table)
-
-| Param | Type | Description |
-| --- | --- | --- |
-| element | `string` | CSS selector identifying the element in which to create the table |
-| config | `object` | simple configuration object specifying all options for how the table is to appear and behave |
-| controls | `controls` |  [controls](Controls) instance that will be linked to this chart instance |
-
