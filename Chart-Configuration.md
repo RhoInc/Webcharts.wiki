@@ -80,7 +80,7 @@ a field from the chart's dataset whose values are used to define the x-scale
 **default:** none
 
 
-### x.bins
+### x.bin
 `number`
 
 **applies only when** [x.type](#xtype) **is set to** `"linear"`  
