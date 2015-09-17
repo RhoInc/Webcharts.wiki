@@ -74,6 +74,10 @@ To see the real thing and look more closely at the code, [check out this gist](h
 # Documentation
 API documentation can be found right over <a href="https://github.com/RhoInc/Webcharts/wiki/Webcharts-API">here</a>.
 
+# Related Projects
+* [webcharts-templates](https://github.com/RhoInc/Webcharts-templates) - webcharts-templates extends webcharts library to include webcharts.createTemplatedChart(), a convenience function used facilitate re-use of common charts.
+* webcharts-helpers - reusable helper functions used to customize charts created with webcharts. _coming soon_
+
 #Examples
 ## Basic
 * [Simple Scatter Plot](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa) - Protein vs. carbs: who ya got!?
@@ -86,9 +90,11 @@ API documentation can be found right over <a href="https://github.com/RhoInc/Web
 ## Intermediate
 * [Scatter Plot with Controls](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) - Adjust x- and y-values and filter data using dropdowns.
 * [Chart with Multiple Marks](http://bl.ocks.org/nbryant/2dc50b892378a6dc2813) - Points and lines on the same chart! And a control!
-* [Chart with Linked Table]() - Bar Chart with linked table. Uses callbacks via chart.on() and tables via Webcharts.table(). _Coming Soon_
-* [Small Multiples]() - _Coming Soon_
+* [Simple Histogram](http://bl.ocks.org/jwildfire/5316a6fe925c022fff14) - Simple Histogram created with [webcharts-tempalates](https://github.com/RhoInc/Webcharts-templates)
+* [Histogram with Linked Table](http://bl.ocks.org/jwildfire/449b369b3a1f12cd696f) - Histogram with linked table. Uses callbacks via chart.on() and tables via Webcharts.table(). Packaged together with [webcharts-tempalates](https://github.com/RhoInc/Webcharts-templates)
+* Small Multiples - _Coming Soon_
 
 ## Advanced
 * [Lab Results Over Time with Interactive Normal Ranges](http://graphics.rhoworld.com/tools/labnormals) made with Webcharts [v0.1.3](https://github.com/RhoInc/Webcharts/releases/tag/v0.1.3)
 * [Immunologic Outcomes Explorer](http://graphics.rhoworld.com/studies/leap/figure3) made with Webcharts [v0.1.1](https://github.com/RhoInc/Webcharts/releases/tag/v0.1.1)
+* Dashboard - _Coming Soon_
