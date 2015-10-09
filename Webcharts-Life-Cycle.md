@@ -81,5 +81,7 @@ After the draw callback, this.draw() calls this.resize() as described below.
 **Callback Tip**: The chart is fully rendered when the "resize" callback is run. If you want to change the appearance or attach custom event listeners to any marks, do it in the "resize" callback. 
 
 # Controls
+When a `control` object is modified, the chart data and config options are changed as described in the [controls API](), and then chart.draw() is called and Phases [4]() and [5]() are re-run as described above. 
 
-# Tables
+# Table
+A `table` life cycle has parallels with `chart`, but is considerably less complicated ... 
