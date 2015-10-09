@@ -67,6 +67,7 @@ After the draw callback, this.draw() calls this.resize() as described below.
 
 ## Phase 5 - Resize
 [chart.resize()]() does the following: 
+
 1. Sets text size via chart.textSize()
 2. Sets margins via chart.setMargins()
 3. Recalculates plot and svg height and width and applies them to the svg and overlay. 
