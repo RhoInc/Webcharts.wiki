@@ -49,11 +49,42 @@ After initializing the controls, chart.init() calls `chart.layout()` which is de
  - axes
  - overlay
  - legend
+3. **The "layout" callback is called.** 
+
+**Tip** : Now there is an SVG and basic infrastucture for the chart, so now is a good time to tweak the appearance of those elements.
 
 After chart.layout(), chart.init() calls `chart.draw()` which is described below. 
 
 ##Draw
-[chart.layout(data)]() does the following: 
+[chart.draw(data)]() does the following: 
 
-1. 
+1. The raw data is processed using chart.consolidateData().
+ - more
+ - stuff
+ - here
+2. Colors for the chart are established using this.setColorScale()
+ - more 
+ - stuff
+ - here
+3.  Height and width for the chart are calculated based on user settings and applied to the svg and overlay as appropriate
+4. Scales and Axes are intialized via xScaleAxis and yScaleAxis.
+ - more
+ - stuff
+ - here
+5. Smart resize behaviour is applied to the chart if the [resizable]() option is set to `true`.
+6.  The "draw" callback is called.
+
+After the draw callback, this.draw() calls this.resize() as described below. 
+
+##Resize
+[chart.resize()]() does the following: 
+1. Sets text size via chart.textSize()
+2. Sets margins via chart.setMargins()
+3. Recalculates plot and svg height and width and applies them to the svg and overlay. 
+4. Scales and Axes settings are updated via xScaleAxis and yScaleAxis.
+5. The axes are draw/updated using chart.xAxis and chart.yAxis
+6. Gridlines are drawn via this.drawGridlines()
+7. The legend is drawn via this.makeLegend()
+8. The charts' marks are drawn via chart.updateDataMarks()
+9. The "resize" callback is called.
 
