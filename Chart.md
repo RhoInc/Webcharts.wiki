@@ -76,7 +76,7 @@ myChart.on('draw', function(){
 
 | Param | Type | Description |
 | --- | --- | --- |
-| event | `string` | point in the chart lifecycle at which to fire the associated callback; can be `"layout"`, `"datatransform"`, `"draw"`, or `"resize"` |
+| event | `string` | point in the chart lifecycle at which to fire the associated callback; can be `"init"`, `"layout"`, `"datatransform"`, `"draw"`, or `"resize"` |
 | callback | `function` | function to run at the specified point in the chart lifecycle |
 
 
