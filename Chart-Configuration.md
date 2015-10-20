@@ -221,6 +221,16 @@ An operation that summarizes the values plotted on the x-axis; possible values a
 an operation that summarizes the values plotted on the y-axis; see [mark.summarizeX](#marksummarizex) for possible values
 
 
+### mark.values
+`object`
+
+an object that limits the data represented by the given set of marks; keys in the object point to dataset columns and are paired with arrays of possible values in that column. For instance:
+```javascript
+{type: 'circle', per: ['subjectId'], values: {site: ['Boston', 'Chicago'] } }
+```
+will yield circles for each individual person, but only those in the Boston and Chicago sites.
+
+
 ### mark.tooltip
 `string`
 
