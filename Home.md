@@ -77,3 +77,7 @@ To see the real thing and look more closely at the code, [check out this gist](h
 API documentation can be found <a href="https://github.com/RhoInc/Webcharts/wiki/Webcharts-API">here</a>.  
 
 Related libraries and a gallery of examples are [here](https://github.com/RhoInc/Webcharts/wiki/Examples). 
+
+# Related Libraries
+* [webcharts-templates](https://github.com/RhoInc/Webcharts-templates) - webcharts-templates extends webcharts library to include webcharts.createTemplatedChart(), a convenience function used facilitate re-use of common charts.
+* webcharts-helpers - _Coming Soon_
