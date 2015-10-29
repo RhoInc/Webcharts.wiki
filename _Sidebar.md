@@ -1,7 +1,7 @@
 [**Home**](Home)
-***
+
 [**Examples**](Examples)
-***
+
 **Documentation**
 
 [Webcharts API](Webcharts-API)
