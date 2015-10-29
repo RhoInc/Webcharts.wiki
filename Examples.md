@@ -1,9 +1,4 @@
-#Overview
-Welcome to the Webcharts gallery! Most examples are hosted using [Gists](http://gist.github.com) and [bl.ocks.org](http://bl.ocks.org). 
-
-# Related Libraries
-* [webcharts-templates](https://github.com/RhoInc/Webcharts-templates) - webcharts-templates extends webcharts library to include webcharts.createTemplatedChart(), a convenience function used facilitate re-use of common charts.
-* webcharts-helpers - _Coming Soon_
+Welcome to the Webcharts example gallery! Most examples are hosted using [Gists](http://gist.github.com) and [bl.ocks.org](http://bl.ocks.org). 
 
 # Basic Examples
 * [Simple Scatter Plot](http://bl.ocks.org/nbryant/aeaf8d734d7600ca3afa) - Protein vs. carbs: who ya got!?
