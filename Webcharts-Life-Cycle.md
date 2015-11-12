@@ -58,7 +58,7 @@ After chart.layout(), chart.init() calls `chart.draw()`, which is described belo
 2. Colors for the chart are established using this.setColorScale().
 3.  Height and width for the chart are calculated based on user settings and applied to the svg and overlay as appropriate.
 4. Scales and Axes are initialized via xScaleAxis and yScaleAxis.
-5. Smart resize behavior is applied to the chart if the [resizable]() option is set to `true`.
+5. Smart resize behavior is applied to the chart if the [resizable](Chart-Configuration#configresizable) option is set to `true`.
 6.  **The "draw" callback is called.**
 
 **Callback Tip**: All data manipulation is complete when the "draw" callback is run. If you want to modify any of the "processed" data before marks are drawn, do it in the "draw" callback.
