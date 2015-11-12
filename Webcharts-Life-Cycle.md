@@ -38,7 +38,7 @@ More detail about each part of this process is given below.
 After initializing the controls, chart.init() calls `chart.layout()` which is described below. 
 
 ## Phase 3 - Layout
-[chart.layout()]() does the following: 
+[chart.layout()](Chart#chartlayout) does the following: 
 
 1. Append an svg for the chart to the DOM.
 2. Add 'shell' chart components to the DOM including: 
@@ -52,7 +52,7 @@ After initializing the controls, chart.init() calls `chart.layout()` which is de
 After chart.layout(), chart.init() calls `chart.draw()`, which is described below. 
 
 ## Phase 4 - Draw
-[chart.draw(data)]() does the following: 
+[chart.draw(data)](Chart#chartdrawraw_data) does the following: 
 
 1. The raw data is processed for charting using chart.consolidateData().
 2. Colors for the chart are established using this.setColorScale().
@@ -66,7 +66,7 @@ After chart.layout(), chart.init() calls `chart.draw()`, which is described belo
 After the draw callback, this.draw() calls this.resize() as described below. 
 
 ## Phase 5 - Resize
-[chart.resize()]() does the following: 
+[chart.resize()](Chart#chartresize) does the following: 
 
 1. Sets text size via chart.textSize().
 2. Sets margins via chart.setMargins().
@@ -81,7 +81,7 @@ After the draw callback, this.draw() calls this.resize() as described below.
 **Callback Tip**: The chart is fully rendered when the "resize" callback is run. If you want to change the appearance or attach custom event listeners to any marks, do it in the "resize" callback. 
 
 # Controls
-When a `control` object is modified, the chart data and config options are changed as described in the [controls API](), and then chart.draw() is called and Phases [4]() and [5]() are re-run as described above. 
+When a `control` object is modified, the chart data and config options are changed as described in the [controls API](Controls), and then chart.draw() is called and Phases [4]() and [5]() are re-run as described above. 
 
 # Table
 A `table` life cycle has parallels with `chart`, but is considerably less complicated... 
