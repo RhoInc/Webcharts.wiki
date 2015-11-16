@@ -1,43 +1,34 @@
-The most straightforward way to customize a chart is by using a configuration object whose properties describe the chart's behavior and appearance. The object is passed to the [Webcharts.createChart()](Webcharts-API#webchartscreatechartelement-config-controls) factory function and is attached to the returned chart object. A medium-complexity config object might look like this:
+The most straightforward way to customize a chart is by using a configuration object whose properties describe the chart's behavior and appearance. The object is passed to the [Webcharts.createChart()](Webcharts-API#webchartscreatechartelement-config-controls) factory function and is attached to the returned chart object. A fairly simple config object might look like this one for [a grouped bar chart](http://bl.ocks.org/nbryant/6666920f02bade11fe05):
 
 ```javascript
 var config = {
-  x: {
-    label: "Sites",
-    sort: "alphabetical-ascending",
-    type: "ordinal",
-    column: "SITE", 
-    behavior: "raw"
+  "max_width":"500",
+  "x":{
+    "label":"Medal Count",
+    "type":"linear",
+    "column":"count",
+    domain: [0]
   },
-  y: {
-    sort: "alphabetical-descending",
-    type: "linear",
-    summary: "percent",
-    domain: [0,null],
-    behavior: "firstfilter", 
-    label: "cheese"
+  "y":{
+    "type":"ordinal",
+    "column":"Country",
+    "sort":"total-descending"
   },
-  marks: [
+  "marks":[
     {
-      arrange: "stacked",
-      split: "FORM_STATUS",
-      type: "bar",
-      per: ["SITE"],
-      attributes: {"fill-opacity": 0.8},
-      tooltip: "x: $x\ny: $y\nevery day my form status be [FORM_STATUS]"
+       "arrange":"grouped",
+      "split":"type",
+      "type":"bar",
+      "per":["Country"],
+      "attributes": {"fill-opacity": 0.8}
     }
   ],
-  resizable: true, 
-  max_width: 600, 
-  margin: {top: 30, bottom: 10},
-  range_band: 22, 
-  scale_text: false,
-  color_by: "FORM_STATUS",
-  colors: ["#fc8d59","#ffffbf","#91cf60"],
+  "gridlines":"x",
+  "color_by":"type",
+  colors: ["#8c7853", "#c0c0c0", "#e5c100"],
   legend: {
-    label: "FORM_STATUS",
-    mark: "square", 
-    order: ["Received", "Outstanding < 60 days", "Outstanding >= 60 days"]
+    label: 'Medal Type',
+    order: ['Bronze', 'Silver', 'Gold']
   }
 };
 ```
