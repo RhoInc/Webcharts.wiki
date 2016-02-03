@@ -78,6 +78,12 @@ an array of values to populate the input; these values are typically strings tha
 a column from the dataset that will be used to filter any target charts
 
 
+#### input.callback
+`function`
+ 
+a callback function that will be called immediately before the target charts are redrawn; can be useful to changing multiple chart configuration options or otherwise triggering multiple changes at once
+
+
 ## controls.targets
 `array`
 

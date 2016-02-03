@@ -61,7 +61,7 @@ After chart.layout(), chart.init() calls `chart.draw()`, which is described belo
 5. Smart resize behavior is applied to the chart if the [resizable](Chart-Configuration#configresizable) option is set to `true`.
 6.  **The "draw" callback is called.**
 
-**Callback Tip**: All data manipulation is complete when the "draw" callback is run. If you want to modify any of the "processed" data before marks are drawn, do it in the "draw" callback.
+**Callback Tip**: All data manipulation is complete when the "draw" callback is run. If you want to modify any of the "processed" data before marks are drawn, do it in the "draw" callback. If you want to modify the chart's raw data _before_ the data is processed, do it in the "preprocess" callback.
 
 After the draw callback, this.draw() calls this.resize() as described below. 
 

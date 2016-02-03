@@ -268,6 +268,14 @@ determines how the chunks of a bar should appear; possible values are:
 **default:** `"grouped"`
 
 
+## config.transitions
+`boolean`
+
+a boolean value that determines whether the chart should animate changes, such as when marks or axes are adjusted by a configuration option or a browser window resize; useful to set to `false` when rendering charts on the server
+
+**default:** `true`
+
+
 ## config.resizable
 `boolean`
 
