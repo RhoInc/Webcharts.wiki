@@ -16,6 +16,6 @@ Welcome to the Webcharts example gallery! Most examples are hosted using [Gists]
 * Small Multiples - _Coming Soon_
 
 ## Advanced Examples
+* Dashboard - [Full Screen](http://bl.ocks.org/jwildfire/raw/80890e1ff7bdc7f43079/) - [With Code](http://bl.ocks.org/jwildfire/80890e1ff7bdc7f43079/) 6 panel study dashboard with customization.
 * [Lab Results Over Time with Interactive Normal Ranges](http://graphics.rhoworld.com/tools/labnormals) made with Webcharts [v0.1.3](https://github.com/RhoInc/Webcharts/releases/tag/v0.1.3)
 * [Immunologic Outcomes Explorer](http://graphics.rhoworld.com/studies/leap/figure3) made with Webcharts [v0.1.1](https://github.com/RhoInc/Webcharts/releases/tag/v0.1.1)
-* Dashboard - _Coming Soon_
