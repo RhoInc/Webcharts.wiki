@@ -18,4 +18,4 @@ Welcome to the Webcharts example gallery! Most examples are hosted using [Gists]
 ## Advanced Examples
 * Dashboard ([Full Screen](http://bl.ocks.org/jwildfire/raw/80890e1ff7bdc7f43079/) or [With Code](http://bl.ocks.org/jwildfire/80890e1ff7bdc7f43079/)) - 6 panel study dashboard with customization.
 * [Lab Results Over Time with Interactive Normal Ranges](http://graphics.rhoworld.com/tools/labnormals) made with Webcharts [v0.1.3](https://github.com/RhoInc/Webcharts/releases/tag/v0.1.3)
-* [Immunologic Outcomes Explorer](http://graphics.rhoworld.com/studies/leap/figure3) made with Webcharts [v0.1.1](https://github.com/RhoInc/Webcharts/releases/tag/v0.1.1)
+* [Immunologic Outcomes Explorer](http://bl.ocks.org/jwildfire/raw/893681c8f49470ee027a/) - Adapted from Figure 3 in the New England Journal of Medicine Article, [Randomized Trial of Peanut Consumption in Infants at Risk for Peanut Allergy](http://www.nejm.org/doi/pdf/10.1056/NEJMoa1414850). 
