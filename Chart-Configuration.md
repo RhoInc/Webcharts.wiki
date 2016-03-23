@@ -392,3 +392,18 @@ a label for the legend; defaults to the dataset column provided to [color_by](#c
 an array of [color_by](#configcolor_by) values whose members are in the exact desired order; this order determines the assignments of its values to the colors in the [colors](#configcolors) array
 
 **default:** none
+
+### legend.location
+`string`
+
+a string that determines where the legend will be draw in relation to the chart; possible values are:
+
+`"top"` legend will appear above the chart; legend items are listed horizontally
+
+`"bottom"` legend will appear below the chart; legend items are listed horizontally
+
+`"right"` legend will appear to the right of the chart, if there is sufficient room; legend items are stacked vertically
+
+`"left"` legend will appear to the left of the chart, if there is sufficient room; legend items are stacked vertically
+
+**default:** `"bottom"`
