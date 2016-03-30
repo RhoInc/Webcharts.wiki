@@ -1,0 +1,1411 @@
+<svg class="wc-svg" xmlns="http://www.w3.org/2000/svg" version="1.1" xlink="http://www.w3.org/1999/xlink" width="500" height="427"><g style="display: inline-block;" transform="translate(57,8)"><defs><pattern id="diagonal-stripes" x="0" y="0" width="3" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect x="0" y="0" width="2" height="8" style="stroke:none; fill:black"></rect></pattern><clippath id="1"><rect class="plotting-area" width="427" height="379" transform="translate(0, -1)"></rect></clippath></defs><g class="y axis linear"><text class="axis-title" transform="rotate(-90)" dy=".75em" text-anchor="middle" x="-189" y="-57">Carbs (g)</text><g class="tick" style="opacity: 1;" transform="translate(0,378)"><line x2="-6" y2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" x1="427"></line><text dy=".32em" style="text-anchor: end;" x="-9" y="0">0</text></g><g class="tick" style="opacity: 1;" transform="translate(0,262.7560975609756)"><line x2="-6" y2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" x1="427"></line><text dy=".32em" style="text-anchor: end;" x="-9" y="0">1000</text></g><g class="tick" style="opacity: 1;" transform="translate(0,147.51219512195124)"><line x2="-6" y2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" x1="427"></line><text dy=".32em" style="text-anchor: end;" x="-9" y="0">2000</text></g><g class="tick" style="opacity: 1;" transform="translate(0,32.26829268292681)"><line x2="-6" y2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" x1="427"></line><text dy=".32em" style="text-anchor: end;" x="-9" y="0">3000</text></g><path class="domain" d="M-3,0H0V378H-3" fill="none" stroke="#ccc" stroke-width="1" shape-rendering="crispEdges"></path></g><g class="x axis linear" transform="translate(0,378)"><text class="axis-title" dy="-.35em" text-anchor="middle" transform="translate(213.5,39)">Protein (g)</text><g class="tick" style="opacity: 1;" transform="translate(0,0)"><line y2="6" x2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" y1="-378"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">0</text></g><g class="tick" style="opacity: 1;" transform="translate(61,0)"><line y2="6" x2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" y1="-378"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">100</text></g><g class="tick" style="opacity: 1;" transform="translate(122,0)"><line y2="6" x2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" y1="-378"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">200</text></g><g class="tick" style="opacity: 1;" transform="translate(183,0)"><line y2="6" x2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" y1="-378"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">300</text></g><g class="tick" style="opacity: 1;" transform="translate(244,0)"><line y2="6" x2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" y1="-378"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">400</text></g><g class="tick" style="opacity: 1;" transform="translate(305,0)"><line y2="6" x2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" y1="-378"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">500</text></g><g class="tick" style="opacity: 1;" transform="translate(366,0)"><line y2="6" x2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" y1="-378"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">600</text></g><g class="tick" style="opacity: 1;" transform="translate(427,0)"><line y2="6" x2="0" stroke="#eee" stroke-width="1" shape-rendering="crispEdges" y1="-378"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">700</text></g><path class="domain" d="M0,3V0H427V3" fill="none" stroke="#ccc" stroke-width="1" shape-rendering="crispEdges"></path></g><rect class="overlay" opacity="0" fill="none" style="pointer-events: all;" width="427" height="378"></rect><g class="point-supergroup"><g class="Source:USDA Nutrient Database for Standard Reference point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Source:USDA Nutrient Database for Standard Reference
+Release 12
+ grams protein
+ grams carbs</title></g><g class="1000 Island point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.44" cy="373.1021341463415"></circle><title>1000 Island
+Salad Drsng
+2 grams protein
+25 grams carbs</title></g><g class="40% Bran Flakes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.420000000000002" cy="377.9423780487805"></circle><title>40% Bran Flakes
+Kellogg's
+22 grams protein
+1 grams carbs</title></g><g class="Alfalfa Seeds point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="376.8475609756098"></circle><title>Alfalfa Seeds
+Sprouted
+0 grams protein
+10 grams carbs</title></g><g class="All-Bran Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.44" cy="375.57987804878053"></circle><title>All-Bran Cereal
+1 oz
+4 grams protein
+21 grams carbs</title></g><g class="Almonds point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.37" cy="373.1021341463415"></circle><title>Almonds
+Slivered
+28 grams protein
+70 grams carbs</title></g><g class="Angelfood Cake point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="113.155" cy="377.884756097561"></circle><title>Angelfood Cake
+From Mix
+342 grams protein
+2 grams carbs</title></g><g class="Apple Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="17.689999999999998" cy="378"></circle><title>Apple Juice
+Canned
+29 grams protein
+0 grams carbs</title></g><g class="Apple Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.32" cy="353.7987804878049"></circle><title>Apple Pie
+1 Pie
+21 grams protein
+360 grams carbs</title></g><g class="Apples point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="41.175000000000004" cy="360.28125"></circle><title>Apples
+Dried
+0 grams protein
+155 grams carbs</title></g><g class="Applesauce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="360.7134146341463"></circle><title>Applesauce
+Canned
+0 grams protein
+195 grams carbs</title></g><g class="Apricot Nectar point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="21.96" cy="378"></circle><title>Apricot Nectar
+No Added Vit C
+36 grams protein
+0 grams carbs</title></g><g class="Apricot point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="361.577743902439"></circle><title>Apricot
+Canned
+0 grams protein
+215 grams carbs</title></g><g class="Apricots point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="27.206" cy="361.40487804878046"></circle><title>Apricots
+Canned
+0 grams protein
+120 grams carbs</title></g><g class="Artichokes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="33.55" cy="364.1707317073171"></circle><title>Artichokes
+Globe
+55 grams protein
+120 grams carbs</title></g><g class="Asparagus point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="14.741666666666667" cy="365.70731707317077"></circle><title>Asparagus
+Ckd Frm Frz
+15 grams protein
+60 grams carbs</title></g><g class="Avocados point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="11.895" cy="374.71554878048784"></circle><title>Avocados
+California
+12 grams protein
+30 grams carbs</title></g><g class="Bagels point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="23.18" cy="377.76951219512193"></circle><title>Bagels
+Egg
+38 grams protein
+2 grams carbs</title></g><g class="Baking Powder point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.305" cy="377.7118902439025"></circle><title>Baking Powder
+Low Sodium
+1 grams protein
+0 grams carbs</title></g><g class="Baking Pwdr Biscuits point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.523333333333334" cy="377.6158536585366"></circle><title>Baking Pwdr Biscuits
+From Mix
+14 grams protein
+3 grams carbs</title></g><g class="Bamboo Shoots point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="375.1189024390244"></circle><title>Bamboo Shoots
+Canned
+1 grams protein
+25 grams carbs</title></g><g class="Bananas point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.98" cy="376.38658536585365"></circle><title>Bananas
+1 Banana
+1 grams protein
+27 grams carbs</title></g><g class="Barbecue Sauce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.76951219512193"></circle><title>Barbecue Sauce
+1 Tbsp
+0 grams protein
+2 grams carbs</title></g><g class="Barley point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="427" cy="354.9512195121951"></circle><title>Barley
+Pearled
+700 grams protein
+200 grams carbs</title></g><g class="Bean Sprouts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.625" cy="369.1262195121951"></circle><title>Bean Sprouts
+Mung
+25 grams protein
+124 grams carbs</title></g><g class="Bean With Bacon Soup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="14.03" cy="377.30853658536586"></circle><title>Bean With Bacon Soup
+Canned
+23 grams protein
+6 grams carbs</title></g><g class="Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="215.53333333333333" cy="348.6128048780488"></circle><title>Beans
+Dry
+365 grams protein
+255 grams carbs</title></g><g class="Beef And Vegetable Stew point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.15" cy="376.73231707317075"></circle><title>Beef And Vegetable Stew
+Hm Rcp
+15 grams protein
+11 grams carbs</title></g><g class="Beef Broth point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.15" cy="350.3414634146342"></circle><title>Beef Broth
+Boulln
+15 grams protein
+240 grams carbs</title></g><g class="Beef Gravy point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.710000000000001" cy="377.4237804878049"></circle><title>Beef Gravy
+Canned
+11 grams protein
+5 grams carbs</title></g><g class="Beef Heart point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.4237804878049"></circle><title>Beef Heart
+Braised
+0 grams protein
+5 grams carbs</title></g><g class="Beef Liver point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="377.1932926829268"></circle><title>Beef Liver
+Fried
+7 grams protein
+7 grams carbs</title></g><g class="Beef Noodle Soup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.49" cy="377.65426829268296"></circle><title>Beef Noodle Soup
+Canned
+9 grams protein
+3 grams carbs</title></g><g class="Beef Potpie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="23.79" cy="374.5426829268293"></circle><title>Beef Potpie
+Home Recipe
+39 grams protein
+30 grams carbs</title></g><g class="Beef Roast point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.930000000000001" cy="354.8071646341463"></circle><title>Beef Roast
+Eye O Rnd
+5 grams protein
+135 grams carbs</title></g><g class="Beef Steak point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="118.95" cy="368.95335365853657"></circle><title>Beef Steak
+Sirloin
+150 grams protein
+72 grams carbs</title></g><g class="Beef point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="91.90666666666667" cy="365.70731707317077"></circle><title>Beef
+Canned
+10 grams protein
+185 grams carbs</title></g><g class="Beer point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.49" cy="378"></circle><title>Beer
+Light
+5 grams protein
+0 grams carbs</title></g><g class="Beet Greens point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="373.390243902439"></circle><title>Beet Greens
+Cooked
+0 grams protein
+40 grams carbs</title></g><g class="Beets point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="29.7375" cy="360.4253048780488"></circle><title>Beets
+Canned
+55 grams protein
+170 grams carbs</title></g><g class="Black Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="137.25" cy="358.29329268292685"></circle><title>Black Beans
+Dry
+225 grams protein
+171 grams carbs</title></g><g class="Blackberries point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.98" cy="377.884756097561"></circle><title>Blackberries
+Raw
+18 grams protein
+1 grams carbs</title></g><g class="Blackeye Peas point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="123.525" cy="358.6966463414634"></circle><title>Blackeye Peas
+Immatr
+180 grams protein
+165 grams carbs</title></g><g class="Black-Eyed Peas point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="356.1036585365853"></circle><title>Black-Eyed Peas
+Dry
+1 grams protein
+190 grams carbs</title></g><g class="Blue Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="377.884756097561"></circle><title>Blue Cheese
+1 oz
+6 grams protein
+1 grams carbs</title></g><g class="Blue Cheese Salad Dressing point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="377.884756097561"></circle><title>Blue Cheese Salad Dressing
+1 Tbsp
+1 grams protein
+1 grams carbs</title></g><g class="Blueberries point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.066666666666667" cy="362.019512195122"></circle><title>Blueberries
+Frozen
+0 grams protein
+230 grams carbs</title></g><g class="Blueberry Muffins point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="12.809999999999999" cy="377.4237804878049"></circle><title>Blueberry Muffins
+Home Recipe
+20 grams protein
+5 grams carbs</title></g><g class="Blueberry Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="8.235" cy="355.8155487804878"></circle><title>Blueberry Pie
+1 Pie
+23 grams protein
+330 grams carbs</title></g><g class="Bologna point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="377.76951219512193"></circle><title>Bologna
+2 Slices
+7 grams protein
+2 grams carbs</title></g><g class="Boston Brown Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="12.809999999999999" cy="377.884756097561"></circle><title>Boston Brown Bread
+W/Whtecrnm
+21 grams protein
+1 grams carbs</title></g><g class="Bouillon point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="376.2713414634147"></circle><title>Bouillon
+Dehydrtd
+1 grams protein
+15 grams carbs</title></g><g class="Bran Muffins point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.115" cy="377.4237804878049"></circle><title>Bran Muffins
+From Commerl Mix
+24 grams protein
+4 grams carbs</title></g><g class="Braunschweiger point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.88" cy="377.76951219512193"></circle><title>Braunschweiger
+2 Slices
+8 grams protein
+2 grams carbs</title></g><g class="Brazil Nuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.44" cy="377.5390243902439"></circle><title>Brazil Nuts
+1 oz
+4 grams protein
+4 grams carbs</title></g><g class="Bread Stuffing point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="17.385" cy="324.9878048780488"></circle><title>Bread Stuffing
+From Mx
+31 grams protein
+500 grams carbs</title></g><g class="Breadcrumbs point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="333.0548780487805"></circle><title>Breadcrumbs
+Dry
+5 grams protein
+390 grams carbs</title></g><g class="Broccoli point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="19.886000000000003" cy="365.3001219512195"></circle><title>Broccoli
+Frzn
+10 grams protein
+30 grams carbs</title></g><g class="Brown And Serve Sausage point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.4237804878049"></circle><title>Brown And Serve Sausage
+Brwnd
+0 grams protein
+5 grams carbs</title></g><g class="Brown Gravy From Dry Mix point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="376.38658536585365"></circle><title>Brown Gravy From Dry Mix
+1 Cup
+3 grams protein
+14 grams carbs</title></g><g class="Brownies W/ Nuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.575" cy="371.89207317073175"></circle><title>Brownies W/ Nuts
+Frm Home Recp
+11 grams protein
+6 grams carbs</title></g><g class="Brussels Sprouts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="370.797256097561"></circle><title>Brussels Sprouts
+Frzn
+1 grams protein
+65 grams carbs</title></g><g class="Buckwheat Flour point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="338.8170731707317"></circle><title>Buckwheat Flour
+Light
+1 grams protein
+340 grams carbs</title></g><g class="Bulgur point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="78.69" cy="377.65426829268296"></circle><title>Bulgur
+Uncooked
+129 grams protein
+3 grams carbs</title></g><g class="Butter point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="373.88963414634145"></circle><title>Butter
+Salted
+0 grams protein
+92 grams carbs</title></g><g class="Buttermilk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="21.654999999999998" cy="377.4814024390244"></circle><title>Buttermilk
+Dried
+59 grams protein
+7 grams carbs</title></g><g class="Cabbage point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="369.3375"></circle><title>Cabbage
+Chinese
+20 grams protein
+170 grams carbs</title></g><g class="Cake Or Pastry Flour point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="46.36" cy="377.884756097561"></circle><title>Cake Or Pastry Flour
+Sifted
+76 grams protein
+1 grams carbs</title></g><g class="Camembert Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.88" cy="378"></circle><title>Camembert Cheese
+1 Wedge
+8 grams protein
+0 grams carbs</title></g><g class="Cantaloup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.420000000000002" cy="377.884756097561"></circle><title>Cantaloup
+Raw
+22 grams protein
+1 grams carbs</title></g><g class="Cap'n Crunch Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="375.34939024390246"></circle><title>Cap'n Crunch Cereal
+1 oz
+1 grams protein
+23 grams carbs</title></g><g class="Caramels point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.420000000000002" cy="377.65426829268296"></circle><title>Caramels
+Plain Or Chocolate
+22 grams protein
+3 grams carbs</title></g><g class="Carob Flour point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="363.4792682926829"></circle><title>Carob Flour
+1 Cup
+6 grams protein
+126 grams carbs</title></g><g class="Carrot Cake point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="106.445" cy="0"></circle><title>Carrot Cake
+Cremchese Frst
+328 grams protein
+6175 grams carbs</title></g><g class="Carrots point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.963333333333333" cy="370.95091463414633"></circle><title>Carrots
+Canned
+35 grams protein
+146 grams carbs</title></g><g class="Cashew Nuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="23.3325" cy="324.2675304878049"></circle><title>Cashew Nuts
+Dry Roastd
+13 grams protein
+165 grams carbs</title></g><g class="Catsup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.525" cy="373.7935975609756"></circle><title>Catsup
+1 Cup
+5 grams protein
+69 grams carbs</title></g><g class="Cauliflower point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="378"></circle><title>Cauliflower
+Cooked From Frozn
+7 grams protein
+0 grams carbs</title></g><g class="Celery Seed point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.884756097561"></circle><title>Celery Seed
+1 Tsp
+0 grams protein
+1 grams carbs</title></g><g class="Celery point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.625" cy="368.780487804878"></circle><title>Celery
+Pascal Type
+20 grams protein
+120 grams carbs</title></g><g class="Cheddar Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.3550000000000004" cy="378"></circle><title>Cheddar Cheese
+1 oz
+7 grams protein
+0 grams carbs</title></g><g class="Chedddar Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="373.7359756097561"></circle><title>Chedddar Cheese
+Shredded
+1 grams protein
+37 grams carbs</title></g><g class="Cheerios Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.44" cy="375.6951219512195"></circle><title>Cheerios Cereal
+1 oz
+4 grams protein
+20 grams carbs</title></g><g class="Cheese Crackers point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.44" cy="375.52225609756096"></circle><title>Cheese Crackers
+Plain
+6 grams protein
+3 grams carbs</title></g><g class="Cheese Sauce W/ Milk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="14.03" cy="376.0408536585366"></circle><title>Cheese Sauce W/ Milk
+Frm Mix
+23 grams protein
+17 grams carbs</title></g><g class="Cheeseburger point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="20.74" cy="375.34939024390246"></circle><title>Cheeseburger
+4oz Patty
+40 grams protein
+31 grams carbs</title></g><g class="Cheesecake point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="19.825" cy="358.23567073170733"></circle><title>Cheesecake
+1 Cake
+60 grams protein
+317 grams carbs</title></g><g class="Cherries point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="372.2378048780488"></circle><title>Cherries
+Sweet
+1 grams protein
+50 grams carbs</title></g><g class="Cherry Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="8.844999999999999" cy="353.5682926829268"></circle><title>Cherry Pie
+1 Pie
+25 grams protein
+363 grams carbs</title></g><g class="Chestnuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="337.6646341463415"></circle><title>Chestnuts
+European
+3 grams protein
+350 grams carbs</title></g><g class="Chicken A La King point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.32" cy="374.08170731707315"></circle><title>Chicken A La King
+Home Recipe
+12 grams protein
+34 grams carbs</title></g><g class="Chicken And Noodles point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.860000000000001" cy="375.9256097560976"></circle><title>Chicken And Noodles
+Home Recp
+26 grams protein
+18 grams carbs</title></g><g class="Chicken Chow Mein point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="8.540000000000001" cy="377.4237804878049"></circle><title>Chicken Chow Mein
+Canned
+18 grams protein
+0 grams carbs</title></g><g class="Chicken Frankfurter point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="377.65426829268296"></circle><title>Chicken Frankfurter
+1 Frank
+6 grams protein
+3 grams carbs</title></g><g class="Chicken Gravy From Dry Mix point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="376.38658536585365"></circle><title>Chicken Gravy From Dry Mix
+1 Cup
+3 grams protein
+14 grams carbs</title></g><g class="Chicken Gravy point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.930000000000001" cy="376.38658536585365"></circle><title>Chicken Gravy
+Canned
+13 grams protein
+14 grams carbs</title></g><g class="Chicken Liver point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.884756097561"></circle><title>Chicken Liver
+Cooked
+0 grams protein
+1 grams carbs</title></g><g class="Chicken Noodle Soup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="375.57987804878053"></circle><title>Chicken Noodle Soup
+Canned
+9 grams protein
+2 grams carbs</title></g><g class="Chicken Potpie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="25.619999999999997" cy="374.42743902439025"></circle><title>Chicken Potpie
+Home Recipe
+42 grams protein
+31 grams carbs</title></g><g class="Chicken Rice Soup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="377.76951219512193"></circle><title>Chicken Rice Soup
+Canned
+7 grams protein
+2 grams carbs</title></g><g class="Chicken Roll point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="377.5390243902439"></circle><title>Chicken Roll
+Light
+1 grams protein
+4 grams carbs</title></g><g class="Chicken point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="70.53125" cy="362.7445884146341"></circle><title>Chicken
+Canned
+11 grams protein
+235 grams carbs</title></g><g class="Chickpeas point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.44" cy="346.8841463414634"></circle><title>Chickpeas
+Cooked
+4 grams protein
+270 grams carbs</title></g><g class="Chili Con Carne W/ Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="18.91" cy="376.1560975609756"></circle><title>Chili Con Carne W/ Beans
+Cnnd
+31 grams protein
+16 grams carbs</title></g><g class="Chili Powder point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.884756097561"></circle><title>Chili Powder
+1 Tsp
+0 grams protein
+1 grams carbs</title></g><g class="Chocolate Chip Cookies point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="17.486666666666668" cy="376.8091463414634"></circle><title>Chocolate Chip Cookies
+Commrcl
+28 grams protein
+9 grams carbs</title></g><g class="Chocolate Milk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.860000000000001" cy="377.3853658536585"></circle><title>Chocolate Milk
+Lowfat 1%
+26 grams protein
+3 grams carbs</title></g><g class="Chocolate point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.88" cy="376.2713414634147"></circle><title>Chocolate
+Bitter Ot Baking
+8 grams protein
+15 grams carbs</title></g><g class="Chop Suey W/ Beef + Pork point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.930000000000001" cy="376.0408536585366"></circle><title>Chop Suey W/ Beef + Pork
+Hmrcp
+13 grams protein
+17 grams carbs</title></g><g class="Cinnamon point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.76951219512193"></circle><title>Cinnamon
+1 Tsp
+0 grams protein
+2 grams carbs</title></g><g class="Clam Chowder point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.745" cy="363.8826219512195"></circle><title>Clam Chowder
+Manhattan
+2 grams protein
+80 grams carbs</title></g><g class="Clams point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="373.04451219512197"></circle><title>Clams
+Canned
+2 grams protein
+85 grams carbs</title></g><g class="Club Soda point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Club Soda
+12 fl oz
+0 grams protein
+0 grams carbs</title></g><g class="Coca Pwdr W/O Nofat Drymlk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="18.3" cy="376.9628048780488"></circle><title>Coca Pwdr W/O Nofat Drymlk
+Prd
+30 grams protein
+9 grams carbs</title></g><g class="Coca Pwdr W/O Nonfat Dry Milk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="375.81036585365854"></circle><title>Coca Pwdr W/O Nonfat Dry Milk
+3/4 oz
+1 grams protein
+19 grams carbs</title></g><g class="Cocoa Pwdr W/ Nofat Drmlk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.420000000000002" cy="377.884756097561"></circle><title>Cocoa Pwdr W/ Nofat Drmlk
+Prpd
+22 grams protein
+1 grams carbs</title></g><g class="Cocoa Pwdr With Nonfat Drymilk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.46463414634144"></circle><title>Cocoa Pwdr With Nonfat Drymilk
+1 oz
+3 grams protein
+22 grams carbs</title></g><g class="Coconut point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="104.10666666666667" cy="357.3329268292683"></circle><title>Coconut
+Dried
+470 grams protein
+93 grams carbs</title></g><g class="Coffee point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Coffee
+Brewed
+0 grams protein
+0 grams carbs</title></g><g class="Coffeecake point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="14.64" cy="284.9405487804878"></circle><title>Coffeecake
+Crumb
+41 grams protein
+1385 grams carbs</title></g><g class="Cola point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.2525" cy="378"></circle><title>Cola
+Diet
+0 grams protein
+0 grams carbs</title></g><g class="Collards point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.185" cy="377.9423780487805"></circle><title>Collards
+Cooked From Frozen
+12 grams protein
+1 grams carbs</title></g><g class="Cooked Salad Drssing point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="377.76951219512193"></circle><title>Cooked Salad Drssing
+Home Rcp
+2 grams protein
+2 grams carbs</title></g><g class="Corn Chips point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="376.1560975609756"></circle><title>Corn Chips
+1 oz
+2 grams protein
+16 grams carbs</title></g><g class="Corn Flakes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="14.64" cy="378"></circle><title>Corn Flakes
+Kellogg's
+24 grams protein
+0 grams carbs</title></g><g class="Corn Grits point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="368.780487804878"></circle><title>Corn Grits
+Cooked
+0 grams protein
+80 grams carbs</title></g><g class="Corn Muffins point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.115" cy="377.3661585365854"></circle><title>Corn Muffins
+From Commerl Mix
+22 grams protein
+6 grams carbs</title></g><g class="Corn Oil point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Corn Oil
+1 Cup
+0 grams protein
+0 grams carbs</title></g><g class="Corn point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.20333333333333334" cy="367.2439024390244"></circle><title>Corn
+Cooked Frm Frozn
+0 grams protein
+60 grams carbs</title></g><g class="Cornmeal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="161.4975" cy="350.9176829268293"></circle><title>Cornmeal
+Bolted
+4 grams protein
+440 grams carbs</title></g><g class="Cottage Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.636" cy="361.0591463414634"></circle><title>Cottage Cheese
+Cremd
+10 grams protein
+235 grams carbs</title></g><g class="Cr Of Chicken Soup W/ H20 point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.49" cy="377.1932926829268"></circle><title>Cr Of Chicken Soup W/ H20
+Cnnd
+9 grams protein
+7 grams carbs</title></g><g class="Cr Of Chicken Soup W/ Mlk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.15" cy="376.73231707317075"></circle><title>Cr Of Chicken Soup W/ Mlk
+Cnnd
+15 grams protein
+11 grams carbs</title></g><g class="Cr Of Mushrom Soup W/ H2o point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.49" cy="376.9628048780488"></circle><title>Cr Of Mushrom Soup W/ H2o
+Cnnd
+9 grams protein
+9 grams carbs</title></g><g class="Cr Of Mushrom Soup W/ Mlk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.15" cy="376.38658536585365"></circle><title>Cr Of Mushrom Soup W/ Mlk
+Cnnd
+15 grams protein
+14 grams carbs</title></g><g class="Crabmeat point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="377.65426829268296"></circle><title>Crabmeat
+Canned
+1 grams protein
+3 grams carbs</title></g><g class="Cracked-Wheat Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="11.386666666666667" cy="368.780487804878"></circle><title>Cracked-Wheat Bread
+1 Loaf
+42 grams protein
+227 grams carbs</title></g><g class="Cranberry Juice Cocktal W/Vitc point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="373.6207317073171"></circle><title>Cranberry Juice Cocktal W/Vitc
+1 Cup
+0 grams protein
+38 grams carbs</title></g><g class="Cranberry Sauce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="329.5975609756098"></circle><title>Cranberry Sauce
+Canned
+0 grams protein
+420 grams carbs</title></g><g class="Cream Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="377.884756097561"></circle><title>Cream Cheese
+1 oz
+2 grams protein
+1 grams carbs</title></g><g class="Cream Of Wheat point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="366.4756097560975"></circle><title>Cream Of Wheat
+Ckd
+0 grams protein
+100 grams carbs</title></g><g class="Creme Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.015" cy="354.375"></circle><title>Creme Pie
+1 Pie
+20 grams protein
+351 grams carbs</title></g><g class="Crm Wheat point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="85.4" cy="349.88048780487804"></circle><title>Crm Wheat
+Ckd
+140 grams protein
+244 grams carbs</title></g><g class="Croissants point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="374.8884146341464"></circle><title>Croissants
+1 Crosst
+5 grams protein
+27 grams carbs</title></g><g class="Cucumber point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="378"></circle><title>Cucumber
+W/ Peel
+1 grams protein
+0 grams carbs</title></g><g class="Curry Powder point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.884756097561"></circle><title>Curry Powder
+1 Tsp
+0 grams protein
+1 grams carbs</title></g><g class="Custard Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="19.825" cy="363.65213414634144"></circle><title>Custard Pie
+1 Pie
+56 grams protein
+213 grams carbs</title></g><g class="Custard point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="17.689999999999998" cy="376.2713414634147"></circle><title>Custard
+Baked
+29 grams protein
+15 grams carbs</title></g><g class="Dandelion Greens point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="373.9664634146342"></circle><title>Dandelion Greens
+Cooked
+1 grams protein
+35 grams carbs</title></g><g class="Danish Pastry point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="17.8425" cy="330.51951219512193"></circle><title>Danish Pastry
+Fruit
+28 grams protein
+13 grams carbs</title></g><g class="Dates point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="40.565" cy="374.42743902439025"></circle><title>Dates
+10 Dates
+2 grams protein
+61 grams carbs</title></g><g class="Devil's Food Cake point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="30.093333333333337" cy="220.11585365853657"></circle><title>Devil's Food Cake
+Chocfrst
+136 grams protein
+3755 grams carbs</title></g><g class="Doughnuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.625" cy="352.3582317073171"></circle><title>Doughnuts
+Cake Type
+12 grams protein
+210 grams carbs</title></g><g class="Duck point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.25" cy="326.7164634146341"></circle><title>Duck
+Roasted
+25 grams protein
+445 grams carbs</title></g><g class="Eggnog point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="374.08170731707315"></circle><title>Eggnog
+1 Cup
+10 grams protein
+34 grams carbs</title></g><g class="Eggplant point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="375.1189024390244"></circle><title>Eggplant
+Cooked
+0 grams protein
+25 grams carbs</title></g><g class="Eggs point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.9628571428571426" cy="369.9329268292683"></circle><title>Eggs
+Cooked
+7 grams protein
+90 grams carbs</title></g><g class="Enchilada point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="12.2" cy="375.23414634146343"></circle><title>Enchilada
+1 Enchld
+20 grams protein
+24 grams carbs</title></g><g class="Endive point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="376.8475609756098"></circle><title>Endive
+Curly
+0 grams protein
+10 grams carbs</title></g><g class="Eng Muffin point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="219.59999999999997" cy="362.0963414634146"></circle><title>Eng Muffin
+Egg
+360 grams protein
+138 grams carbs</title></g><g class="English Muffins point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="8.540000000000001" cy="369.8753048780488"></circle><title>English Muffins
+Plain
+27 grams protein
+1 grams carbs</title></g><g class="Evaporated Milk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="346.8841463414634"></circle><title>Evaporated Milk
+Skim
+1 grams protein
+200 grams carbs</title></g><g class="Fats point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="365.43841463414634"></circle><title>Fats
+Cooking/Vegetbl Shorteng
+0 grams protein
+205 grams carbs</title></g><g class="Feta Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.44" cy="377.884756097561"></circle><title>Feta Cheese
+1 oz
+4 grams protein
+1 grams carbs</title></g><g class="Fig Bars point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="373.15975609756094"></circle><title>Fig Bars
+4 Cookie
+2 grams protein
+42 grams carbs</title></g><g class="Figs point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="74.42" cy="377.76951219512193"></circle><title>Figs
+Dried
+122 grams protein
+2 grams carbs</title></g><g class="Filberts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.710000000000001" cy="372.8140243902439"></circle><title>Filberts
+(Hazelnuts) Chopped
+18 grams protein
+72 grams carbs</title></g><g class="Fish Sandwich point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.25" cy="326.7164634146341"></circle><title>Fish Sandwich
+Lge
+27 grams protein
+470 grams carbs</title></g><g class="Fish Sticks point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="369.9329268292683"></circle><title>Fish Sticks
+Frozen
+3 grams protein
+70 grams carbs</title></g><g class="Flounder Or Sole point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.643333333333333" cy="365.70731707317077"></circle><title>Flounder Or Sole
+Baked
+6 grams protein
+120 grams carbs</title></g><g class="Fondant point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="16.47" cy="378"></circle><title>Fondant
+Uncoated
+27 grams protein
+0 grams carbs</title></g><g class="Frankfurter point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="376.5018292682927"></circle><title>Frankfurter
+Cooked
+1 grams protein
+13 grams carbs</title></g><g class="French Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.9256097560976"></circle><title>French Bread
+1 Slice
+3 grams protein
+18 grams carbs</title></g><g class="French Or Vienna Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="26.23" cy="351.4939024390244"></circle><title>French Or Vienna Bread
+1 Loaf
+43 grams protein
+230 grams carbs</title></g><g class="French Salad Dressing point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.915" cy="377.3661585365854"></circle><title>French Salad Dressing
+Localor
+2 grams protein
+2 grams carbs</title></g><g class="French Toast point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.37" cy="377.1932926829268"></circle><title>French Toast
+Home Recipe
+17 grams protein
+7 grams carbs</title></g><g class="Fried Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="19.215" cy="376.38658536585365"></circle><title>Fried Pie
+Apple
+31 grams protein
+14 grams carbs</title></g><g class="Froot Loops Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="375.1189024390244"></circle><title>Froot Loops Cereal
+1 oz
+2 grams protein
+25 grams carbs</title></g><g class="Fruit Cocktail point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="360.7134146341463"></circle><title>Fruit Cocktail
+Cnnd
+0 grams protein
+185 grams carbs</title></g><g class="Fruit Punch Drink point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.420000000000002" cy="378"></circle><title>Fruit Punch Drink
+Canned
+22 grams protein
+0 grams carbs</title></g><g class="Fruitcake point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="71.675" cy="69.72256097560975"></circle><title>Fruitcake
+Dark
+228 grams protein
+5185 grams carbs</title></g><g class="Fudge point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="364.7469512195122"></circle><title>Fudge
+Chocolate
+3 grams protein
+115 grams carbs</title></g><g class="Garlic Powder point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.76951219512193"></circle><title>Garlic Powder
+1 Tsp
+0 grams protein
+2 grams carbs</title></g><g class="Gelatin Dessert point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.37" cy="378"></circle><title>Gelatin Dessert
+Prepared
+17 grams protein
+0 grams carbs</title></g><g class="Gelatin point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Gelatin
+Dry
+0 grams protein
+0 grams carbs</title></g><g class="Gin point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="63.03333333333333" cy="373.15975609756094"></circle><title>Gin
+Rum
+95 grams protein
+42 grams carbs</title></g><g class="Ginger Ale point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="374.3121951219512"></circle><title>Ginger Ale
+12 fl oz
+0 grams protein
+32 grams carbs</title></g><g class="Gingerbread Cake point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="98.515" cy="375.52225609756096"></circle><title>Gingerbread Cake
+From Mix
+291 grams protein
+39 grams carbs</title></g><g class="Golden Grahams Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="375.23414634146343"></circle><title>Golden Grahams Cereal
+1 oz
+2 grams protein
+24 grams carbs</title></g><g class="Graham Cracker point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.710000000000001" cy="377.884756097561"></circle><title>Graham Cracker
+Plain
+11 grams protein
+1 grams carbs</title></g><g class="Grape Drink point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.860000000000001" cy="378"></circle><title>Grape Drink
+Canned
+26 grams protein
+0 grams carbs</title></g><g class="Grape Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="23.18" cy="378"></circle><title>Grape Juice
+Canned
+38 grams protein
+0 grams carbs</title></g><g class="Grape Soda point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="372.69878048780487"></circle><title>Grape Soda
+12 fl oz
+0 grams protein
+46 grams carbs</title></g><g class="Grapefrt Jce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="122" cy="351.83963414634144"></circle><title>Grapefrt Jce
+Frzn
+300 grams protein
+207 grams carbs</title></g><g class="Grapefruit Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.676666666666667" cy="369.9329268292683"></circle><title>Grapefruit Juice
+Canned
+0 grams protein
+115 grams carbs</title></g><g class="Grapefruit point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="369.1646341463414"></circle><title>Grapefruit
+Canned
+0 grams protein
+150 grams carbs</title></g><g class="Grape-Nuts Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.34939024390246"></circle><title>Grape-Nuts Cereal
+1 oz
+3 grams protein
+23 grams carbs</title></g><g class="Grapes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="22.875" cy="371.8344512195122"></circle><title>Grapes
+European
+35 grams protein
+50 grams carbs</title></g><g class="Gravy And Turkey point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="377.5390243902439"></circle><title>Gravy And Turkey
+Frozen
+7 grams protein
+4 grams carbs</title></g><g class="Great Northn Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="128.1" cy="357.2560975609756"></circle><title>Great Northn Beans
+Dry
+210 grams protein
+180 grams carbs</title></g><g class="Ground Beef point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.37" cy="350.6295731707317"></circle><title>Ground Beef
+Broiled
+16 grams protein
+230 grams carbs</title></g><g class="Gum Drops point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="375.1189024390244"></circle><title>Gum Drops
+1 oz
+0 grams protein
+25 grams carbs</title></g><g class="Haddock point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.49" cy="357.8323170731707"></circle><title>Haddock
+Breaded
+9 grams protein
+175 grams carbs</title></g><g class="Half And Half point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.3550000000000004" cy="376.2713414634147"></circle><title>Half And Half
+Cream
+10 grams protein
+28 grams carbs</title></g><g class="Halibut point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="85.4" cy="368.2042682926829"></circle><title>Halibut
+Broiled
+140 grams protein
+85 grams carbs</title></g><g class="Hamburger point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="20.130000000000003" cy="376.1560975609756"></circle><title>Hamburger
+4oz Patty
+38 grams protein
+21 grams carbs</title></g><g class="Hard Candy point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="374.7731707317073"></circle><title>Hard Candy
+1 oz
+0 grams protein
+28 grams carbs</title></g><g class="Herring point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="376.5018292682927"></circle><title>Herring
+Pickled
+0 grams protein
+13 grams carbs</title></g><g class="Hollandaise Sce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="12.2" cy="350.3414634146342"></circle><title>Hollandaise Sce
+W/ H2o
+20 grams protein
+240 grams carbs</title></g><g class="Honey point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.305" cy="360.9439024390244"></circle><title>Honey
+1 Cup
+1 grams protein
+279 grams carbs</title></g><g class="Honey Nut Cheerios Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.34939024390246"></circle><title>Honey Nut Cheerios Cereal
+1 oz
+3 grams protein
+23 grams carbs</title></g><g class="Honeydew Melon point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.32" cy="378"></circle><title>Honeydew Melon
+Raw
+12 grams protein
+0 grams carbs</title></g><g class="Ice Cream point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="37.718333333333334" cy="261.69969512195127"></circle><title>Ice Cream
+Vanlla
+115 grams protein
+2155 grams carbs</title></g><g class="Ice Milk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="11.386666666666667" cy="305.7804878048781"></circle><title>Ice Milk
+Vanilla
+45 grams protein
+1470 grams carbs</title></g><g class="Imitation Creamers point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.915" cy="377.884756097561"></circle><title>Imitation Creamers
+Liquid Frz
+2 grams protein
+1 grams carbs</title></g><g class="Imitation Whipped Topping point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.49" cy="376.8475609756098"></circle><title>Imitation Whipped Topping
+Frzn
+17 grams protein
+19 grams carbs</title></g><g class="Imitatn Sour Dressing point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.44" cy="377.30853658536586"></circle><title>Imitatn Sour Dressing
+1 Cup
+8 grams protein
+11 grams carbs</title></g><g class="Imitatn Whipd Toping point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.3550000000000004" cy="372.9004573170732"></circle><title>Imitatn Whipd Toping
+Pressrzd
+11 grams protein
+16 grams carbs</title></g><g class="Italian Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.420000000000002" cy="362.26920731707315"></circle><title>Italian Bread
+1 Loaf
+41 grams protein
+256 grams carbs</title></g><g class="Italian Salad Dressing point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.915" cy="377.4814024390244"></circle><title>Italian Salad Dressing
+Localor
+2 grams protein
+0 grams carbs</title></g><g class="Jams And Preserves point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="376.6170731707317"></circle><title>Jams And Preserves
+1 Tbsp
+0 grams protein
+14 grams carbs</title></g><g class="Jellies point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="376.67469512195123"></circle><title>Jellies
+1 Tbsp
+0 grams protein
+13 grams carbs</title></g><g class="Jelly Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="375.00365853658536"></circle><title>Jelly Beans
+1 oz
+0 grams protein
+26 grams carbs</title></g><g class="Jerusalem-Artichoke point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.860000000000001" cy="378"></circle><title>Jerusalem-Artichoke
+Raw
+26 grams protein
+0 grams carbs</title></g><g class="Kale point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="377.884756097561"></circle><title>Kale
+Cooked From Frozen
+7 grams protein
+1 grams carbs</title></g><g class="Kiwifruit point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.710000000000001" cy="378"></circle><title>Kiwifruit
+Raw
+11 grams protein
+0 grams carbs</title></g><g class="Kohlrabi point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="372.2378048780488"></circle><title>Kohlrabi
+Cooked
+0 grams protein
+50 grams carbs</title></g><g class="Lamb point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="120.475" cy="369.3567073170732"></circle><title>Lamb
+Rib
+315 grams protein
+85 grams carbs</title></g><g class="Lard point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Lard
+1 Cup
+0 grams protein
+0 grams carbs</title></g><g class="Lemon Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.9475" cy="376.38658536585365"></circle><title>Lemon Juice
+Canned
+16 grams protein
+1 grams carbs</title></g><g class="Lemon Meringue Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.98" cy="356.6798780487805"></circle><title>Lemon Meringue Pie
+1 Pie
+31 grams protein
+317 grams carbs</title></g><g class="Lemonade point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="154.025" cy="354.7207317073171"></circle><title>Lemonade
+Concen
+80 grams protein
+185 grams carbs</title></g><g class="Lemon-Lime Soda point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="373.50548780487804"></circle><title>Lemon-Lime Soda
+12 fl oz
+0 grams protein
+39 grams carbs</title></g><g class="Lemons point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="378"></circle><title>Lemons
+Raw
+5 grams protein
+0 grams carbs</title></g><g class="Lentils point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="353.2225609756098"></circle><title>Lentils
+Dry
+1 grams protein
+215 grams carbs</title></g><g class="Lettuce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="11.895" cy="360.57896341463413"></circle><title>Lettuce
+Butterhead
+20 grams protein
+163 grams carbs</title></g><g class="Light point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="375.1765243902439"></circle><title>Light
+Coffee Or Table Cream
+9 grams protein
+46 grams carbs</title></g><g class="Lima Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="131.15" cy="357.2560975609756"></circle><title>Lima Beans
+Dry
+260 grams protein
+190 grams carbs</title></g><g class="Lime Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="11.59" cy="377.9423780487805"></circle><title>Lime Juice
+Raw
+22 grams protein
+0 grams carbs</title></g><g class="Limeade point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="147.92499999999998" cy="354.7783536585366"></circle><title>Limeade
+Concen
+75 grams protein
+185 grams carbs</title></g><g class="Lucky Charms Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.34939024390246"></circle><title>Lucky Charms Cereal
+1 oz
+3 grams protein
+23 grams carbs</title></g><g class="Macadamia Nuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="38.125" cy="310.8704268292683"></circle><title>Macadamia Nuts
+Oilrstd
+103 grams protein
+960 grams carbs</title></g><g class="Macaroni And Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="20.130000000000003" cy="376.1560975609756"></circle><title>Macaroni And Cheese
+Canned
+26 grams protein
+10 grams carbs</title></g><g class="Macaroni point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="55.10333333333333" cy="361.2896341463415"></circle><title>Macaroni
+Cooked
+1 grams protein
+190 grams carbs</title></g><g class="Malted Milk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.3550000000000004" cy="359.5609756097561"></circle><title>Malted Milk
+Chocolate
+1 grams protein
+85 grams carbs</title></g><g class="Malt-O-Meal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.860000000000001" cy="378"></circle><title>Malt-O-Meal
+W/O Salt
+26 grams protein
+0 grams carbs</title></g><g class="Mangos point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="21.35" cy="377.884756097561"></circle><title>Mangos
+Raw
+35 grams protein
+1 grams carbs</title></g><g class="Margarine point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="237.95083333333332" cy="369.94253048780485"></circle><title>Margarine
+Imitation 40% Fat
+1 grams protein
+88 grams carbs</title></g><g class="Marshmallows point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="375.34939024390246"></circle><title>Marshmallows
+1 oz
+1 grams protein
+23 grams carbs</title></g><g class="Mayonnaise Type Salad Dressing point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.5390243902439"></circle><title>Mayonnaise Type Salad Dressing
+1 Tbsp
+0 grams protein
+4 grams carbs</title></g><g class="Mayonnaise point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="377.1932926829268"></circle><title>Mayonnaise
+Imitation
+2 grams protein
+3 grams carbs</title></g><g class="Melba Toast point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.44" cy="378"></circle><title>Melba Toast
+Plain
+4 grams protein
+0 grams carbs</title></g><g class="Milk Chocolate Candy point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.455" cy="376.93399390243906"></circle><title>Milk Chocolate Candy
+Plain
+16 grams protein
+9 grams carbs</title></g><g class="Milk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="39.99857142857143" cy="356.54817073170733"></circle><title>Milk
+Lofat
+105 grams protein
+245 grams carbs</title></g><g class="Minestrone Soup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.710000000000001" cy="377.65426829268296"></circle><title>Minestrone Soup
+Canned
+11 grams protein
+3 grams carbs</title></g><g class="Miso point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="17.689999999999998" cy="370.5091463414634"></circle><title>Miso
+1 Cup
+29 grams protein
+65 grams carbs</title></g><g class="Mixed Grain Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="11.996666666666668" cy="369.3567073170732"></circle><title>Mixed Grain Bread
+1 Loaf
+45 grams protein
+212 grams carbs</title></g><g class="Mixed Nuts W/ Peants point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.455" cy="358.1204268292683"></circle><title>Mixed Nuts W/ Peants
+Dry
+15 grams protein
+170 grams carbs</title></g><g class="Molasses point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="368.2042682926829"></circle><title>Molasses
+Cane
+0 grams protein
+85 grams carbs</title></g><g class="Mozzarella Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="377.30853658536586"></circle><title>Mozzarella Cheese
+Whole Milk
+1 grams protein
+6 grams carbs</title></g><g class="Mozzarella Chese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="368.780487804878"></circle><title>Mozzarella Chese
+Skim
+5 grams protein
+80 grams carbs</title></g><g class="Muenster Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="378"></circle><title>Muenster Cheese
+1 oz
+7 grams protein
+0 grams carbs</title></g><g class="Mushroom Gravy point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.930000000000001" cy="377.30853658536586"></circle><title>Mushroom Gravy
+Canned
+13 grams protein
+6 grams carbs</title></g><g class="Mushrooms point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.930000000000001" cy="370.4707317073171"></circle><title>Mushrooms
+Canned
+35 grams protein
+156 grams carbs</title></g><g class="Mustard Greens point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="375.6951219512195"></circle><title>Mustard Greens
+Cooked
+0 grams protein
+20 grams carbs</title></g><g class="Mustard point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.4237804878049"></circle><title>Mustard
+Prepared
+0 grams protein
+5 grams carbs</title></g><g class="Nature Valley Granola Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.81036585365854"></circle><title>Nature Valley Granola Cereal
+1 oz
+3 grams protein
+19 grams carbs</title></g><g class="Nectarines point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.76" cy="377.884756097561"></circle><title>Nectarines
+Raw
+16 grams protein
+1 grams carbs</title></g><g class="Nonfat Dry Milk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="25.01" cy="377.9423780487805"></circle><title>Nonfat Dry Milk
+Instantized
+47 grams protein
+1 grams carbs</title></g><g class="Noodles point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.9650000000000003" cy="353.7987804878049"></circle><title>Noodles
+Chow Mein
+11 grams protein
+220 grams carbs</title></g><g class="Oatmeal Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.573333333333332" cy="369.3567073170732"></circle><title>Oatmeal Bread
+1 Loaf
+38 grams protein
+212 grams carbs</title></g><g class="Oatmeal W/ Raisins Cookies point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="373.85121951219514"></circle><title>Oatmeal W/ Raisins Cookies
+4 Cookie
+3 grams protein
+36 grams carbs</title></g><g class="Ocean Perch point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.710000000000001" cy="356.6798780487805"></circle><title>Ocean Perch
+Breaded
+11 grams protein
+185 grams carbs</title></g><g class="Okra Pods point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="378"></circle><title>Okra Pods
+Cooked
+6 grams protein
+0 grams carbs</title></g><g class="Olive Oil point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Olive Oil
+1 Cup
+0 grams protein
+0 grams carbs</title></g><g class="Olives point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.185" cy="376.6170731707317"></circle><title>Olives
+Canned
+2 grams protein
+15 grams carbs</title></g><g class="Onion Powder point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.76951219512193"></circle><title>Onion Powder
+1 Tsp
+0 grams protein
+2 grams carbs</title></g><g class="Onion Rings point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="48.8" cy="375.6951219512195"></circle><title>Onion Rings
+Breaded
+80 grams protein
+20 grams carbs</title></g><g class="Onion Soup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="375.6951219512195"></circle><title>Onion Soup
+Dehydratd
+0 grams protein
+20 grams carbs</title></g><g class="Onions point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.15" cy="368.9245426829268"></circle><title>Onions
+Raw
+0 grams protein
+55 grams carbs</title></g><g class="Orange + Grapefruit Juce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.25" cy="378"></circle><title>Orange + Grapefruit Juce
+Cannd
+25 grams protein
+0 grams carbs</title></g><g class="Orange Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="32.574000000000005" cy="372.2378048780488"></circle><title>Orange Juice
+Canned
+25 grams protein
+0 grams carbs</title></g><g class="Orange Soda point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="372.69878048780487"></circle><title>Orange Soda
+12 fl oz
+0 grams protein
+46 grams carbs</title></g><g class="Oranges point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.575" cy="373.1021341463415"></circle><title>Oranges
+Raw
+15 grams protein
+0 grams carbs</title></g><g class="Oregano point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.884756097561"></circle><title>Oregano
+1 Tsp
+0 grams protein
+1 grams carbs</title></g><g class="Oysters point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.9650000000000003" cy="372.5835365853659"></circle><title>Oysters
+Breaded
+5 grams protein
+90 grams carbs</title></g><g class="Pancakes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="371.2774390243902"></circle><title>Pancakes
+Buckwheat
+2 grams protein
+55 grams carbs</title></g><g class="Papayas point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.37" cy="378"></circle><title>Papayas
+Raw
+17 grams protein
+0 grams carbs</title></g><g class="Paprika point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.884756097561"></circle><title>Paprika
+1 Tsp
+0 grams protein
+1 grams carbs</title></g><g class="Parmesan Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.0166666666666668" cy="376.425"></circle><title>Parmesan Cheese
+Grated
+4 grams protein
+30 grams carbs</title></g><g class="Parsley point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.305" cy="378"></circle><title>Parsley
+Freeze-Dried
+0 grams protein
+0 grams carbs</title></g><g class="Parsnips point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="363.594512195122"></circle><title>Parsnips
+Cooked
+0 grams protein
+125 grams carbs</title></g><g class="Pasterzd Proces Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.305" cy="377.0780487804878"></circle><title>Pasterzd Proces Cheese
+Swiss
+1 grams protein
+7 grams carbs</title></g><g class="Pasterzd Proces Chese Food point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="377.1932926829268"></circle><title>Pasterzd Proces Chese Food
+Amr
+2 grams protein
+7 grams carbs</title></g><g class="Pasterzd Proces Chese Spred point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="377.30853658536586"></circle><title>Pasterzd Proces Chese Spred
+Am
+2 grams protein
+6 grams carbs</title></g><g class="Pea Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="137.25" cy="356.1036585365853"></circle><title>Pea Beans
+Dry
+225 grams protein
+190 grams carbs</title></g><g class="Pea point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="100.64999999999999" cy="349.1890243902439"></circle><title>Pea
+Green
+165 grams protein
+250 grams carbs</title></g><g class="Peach Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="8.540000000000001" cy="353.7411585365854"></circle><title>Peach Pie
+1 Pie
+24 grams protein
+361 grams carbs</title></g><g class="Peaches point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="49.288" cy="363.4446951219512"></circle><title>Peaches
+Canned
+0 grams protein
+190 grams carbs</title></g><g class="Peanut Butter point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="377.65426829268296"></circle><title>Peanut Butter
+1 Tbsp
+5 grams protein
+3 grams carbs</title></g><g class="Peanut Butter Cookie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="17.080000000000002" cy="376.38658536585365"></circle><title>Peanut Butter Cookie
+Home Recp
+28 grams protein
+14 grams carbs</title></g><g class="Peanut Oil point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Peanut Oil
+1 Cup
+0 grams protein
+0 grams carbs</title></g><g class="Peanuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="25.925" cy="320.0899390243902"></circle><title>Peanuts
+Oil Roasted
+71 grams protein
+840 grams carbs</title></g><g class="Pears point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.2614285714285714" cy="366.1463414634147"></circle><title>Pears
+Canned
+0 grams protein
+190 grams carbs</title></g><g class="Peas point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="85.4" cy="358.0243902439024"></circle><title>Peas
+Edible Pod
+65 grams protein
+160 grams carbs</title></g><g class="Pecan Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="14.945000000000002" cy="349.53475609756094"></circle><title>Pecan Pie
+1 Pie
+42 grams protein
+423 grams carbs</title></g><g class="Pecans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.625" cy="372.69878048780487"></circle><title>Pecans
+Halves
+20 grams protein
+73 grams carbs</title></g><g class="Pepper point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="378"></circle><title>Pepper
+Black
+1 grams protein
+0 grams carbs</title></g><g class="Peppers point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="11.183333333333332" cy="370.62439024390244"></circle><title>Peppers
+Hot Chili
+20 grams protein
+45 grams carbs</title></g><g class="Pepper-Type Soda point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="373.27500000000003"></circle><title>Pepper-Type Soda
+12 fl oz
+0 grams protein
+41 grams carbs</title></g><g class="Pickles point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="376.6554878048781"></circle><title>Pickles
+Cucumber
+0 grams protein
+5 grams carbs</title></g><g class="Piecrust point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="67.1" cy="369.18384146341464"></circle><title>Piecrust
+From Mix
+141 grams protein
+93 grams carbs</title></g><g class="Pine Nuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="377.4237804878049"></circle><title>Pine Nuts
+1 oz
+3 grams protein
+5 grams carbs</title></g><g class="Pineapple Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="361.8658536585366"></circle><title>Pineapple Juice
+Canned
+0 grams protein
+140 grams carbs</title></g><g class="Pineapple point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.12200000000000001" cy="366.36036585365855"></circle><title>Pineapple
+Canned
+0 grams protein
+200 grams carbs</title></g><g class="Pineapple-Grapefruit Juicedrnk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="375.34939024390246"></circle><title>Pineapple-Grapefruit Juicedrnk
+6 fl oz
+0 grams protein
+23 grams carbs</title></g><g class="Pinto Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="161.65" cy="357.2560975609756"></circle><title>Pinto Beans
+Dry
+265 grams protein
+180 grams carbs</title></g><g class="Pistachio Nuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="377.1932926829268"></circle><title>Pistachio Nuts
+1 oz
+6 grams protein
+7 grams carbs</title></g><g class="Pita Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="374.1969512195122"></circle><title>Pita Bread
+1 Pita
+6 grams protein
+33 grams carbs</title></g><g class="Pizza point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="23.79" cy="376.9628048780488"></circle><title>Pizza
+Cheese
+39 grams protein
+9 grams carbs</title></g><g class="Plantains point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="32.025" cy="377.9423780487805"></circle><title>Plantains
+Cooked
+48 grams protein
+0 grams carbs</title></g><g class="Plums point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="366.4756097560975"></circle><title>Plums
+Canned
+0 grams protein
+230 grams carbs</title></g><g class="Popcorn point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="17.28333333333333" cy="376.38658536585365"></circle><title>Popcorn
+Air-Popped
+0 grams protein
+30 grams carbs</title></g><g class="Popsicle point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="375.9256097560976"></circle><title>Popsicle
+1 Popcle
+0 grams protein
+18 grams carbs</title></g><g class="Pork Chop point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="145.63750000000002" cy="368.9245426829268"></circle><title>Pork Chop
+Loin
+165 grams protein
+72 grams carbs</title></g><g class="Pork Fresh Ham point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.930000000000001" cy="354.375"></circle><title>Pork Fresh Ham
+Roastd
+8 grams protein
+160 grams carbs</title></g><g class="Pork Fresh Rib point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.15" cy="352.3582317073171"></circle><title>Pork Fresh Rib
+Roastd
+10 grams protein
+175 grams carbs</title></g><g class="Pork Shoulder point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.15" cy="351.4939024390244"></circle><title>Pork Shoulder
+Braisd
+8 grams protein
+165 grams carbs</title></g><g class="Pork point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="24.887999999999998" cy="368.80353658536586"></circle><title>Pork
+Link
+4 grams protein
+50 grams carbs</title></g><g class="Potato Chips point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="376.8475609756098"></circle><title>Potato Chips
+10 Chips
+1 grams protein
+10 grams carbs</title></g><g class="Potato Salad Made W/ Mayonnais point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="374.7731707317073"></circle><title>Potato Salad Made W/ Mayonnais
+1 Cup
+7 grams protein
+28 grams carbs</title></g><g class="Potatoes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="35.685" cy="358.8612804878049"></circle><title>Potatoes
+Au Gratin
+10 grams protein
+230 grams carbs</title></g><g class="Pound Cake point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="84.18" cy="372.29542682926825"></circle><title>Pound Cake
+Commercial
+257 grams protein
+94 grams carbs</title></g><g class="Pretzels point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.0166666666666668" cy="366.2835365853658"></circle><title>Pretzels
+Stick
+2 grams protein
+0 grams carbs</title></g><g class="Product 19 Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.23414634146343"></circle><title>Product 19 Cereal
+1 oz
+3 grams protein
+24 grams carbs</title></g><g class="Provolone Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="377.884756097561"></circle><title>Provolone Cheese
+1 oz
+7 grams protein
+1 grams carbs</title></g><g class="Prune Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="27.449999999999996" cy="378"></circle><title>Prune Juice
+Canned
+45 grams protein
+0 grams carbs</title></g><g class="Prunes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="78.08" cy="365.7841463414634"></circle><title>Prunes
+Dried
+31 grams protein
+0 grams carbs</title></g><g class="Pudding point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.623333333333331" cy="359.3048780487805"></circle><title>Pudding
+Choc
+4 grams protein
+150 grams carbs</title></g><g class="Pumpernickel Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="12.403333333333332" cy="368.9725609756097"></circle><title>Pumpernickel Bread
+1 Loaf
+42 grams protein
+218 grams carbs</title></g><g class="Pumpkin And Squash Kernels point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="377.4237804878049"></circle><title>Pumpkin And Squash Kernels
+1 oz
+7 grams protein
+5 grams carbs</title></g><g class="Pumpkin Pie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="12.809999999999999" cy="363.0182926829268"></circle><title>Pumpkin Pie
+1 Pie
+36 grams protein
+223 grams carbs</title></g><g class="Pumpkin point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.76" cy="377.9423780487805"></circle><title>Pumpkin
+Canned
+20 grams protein
+1 grams carbs</title></g><g class="Quiche Lorraine point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.930000000000001" cy="374.6579268292683"></circle><title>Quiche Lorraine
+1 Slice
+13 grams protein
+29 grams carbs</title></g><g class="Radishes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="378"></circle><title>Radishes
+Raw
+1 grams protein
+0 grams carbs</title></g><g class="Raisin Bran point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="12.809999999999999" cy="377.884756097561"></circle><title>Raisin Bran
+Kellogg's
+21 grams protein
+1 grams carbs</title></g><g class="Raisin Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.573333333333332" cy="368.2810975609756"></circle><title>Raisin Bread
+1 Loaf
+37 grams protein
+239 grams carbs</title></g><g class="Raisins point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.525" cy="370.7396341463415"></circle><title>Raisins
+1 Cup
+5 grams protein
+115 grams carbs</title></g><g class="Raspberries point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.8466666666666667" cy="356.83353658536583"></circle><title>Raspberries
+Frozen
+0 grams protein
+295 grams carbs</title></g><g class="Red Kidney Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="351.4939024390244"></circle><title>Red Kidney Beans
+Dry
+1 grams protein
+230 grams carbs</title></g><g class="Refried Beans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="31.11" cy="377.65426829268296"></circle><title>Refried Beans
+Canned
+51 grams protein
+3 grams carbs</title></g><g class="Relish point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="378"></circle><title>Relish
+Sweet
+5 grams protein
+0 grams carbs</title></g><g class="Rhubarb point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="345.7317073170732"></circle><title>Rhubarb
+Cooked
+0 grams protein
+280 grams carbs</title></g><g class="Rice Krispies Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="375.1189024390244"></circle><title>Rice Krispies Cereal
+1 oz
+2 grams protein
+25 grams carbs</title></g><g class="Rice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="106.95333333333333" cy="346.3079268292683"></circle><title>Rice
+Brown
+1 grams protein
+230 grams carbs</title></g><g class="Ricotta Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="375.0612804878049"></circle><title>Ricotta Cheese
+Part Skim Milk
+13 grams protein
+19 grams carbs</title></g><g class="Roast Beef Sandwich point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.420000000000002" cy="374.08170731707315"></circle><title>Roast Beef Sandwich
+1 Sandwh
+22 grams protein
+34 grams carbs</title></g><g class="Rolls point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.493999999999998" cy="372.99841463414634"></circle><title>Rolls
+Dinner
+2 grams protein
+85 grams carbs</title></g><g class="Root Beer point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="373.15975609756094"></circle><title>Root Beer
+12 fl oz
+0 grams protein
+42 grams carbs</title></g><g class="Rye Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="46.97" cy="374.81158536585366"></circle><title>Rye Bread
+Light
+218 grams protein
+17 grams carbs</title></g><g class="Rye Wafers point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="377.884756097561"></circle><title>Rye Wafers
+Whole-Grain
+10 grams protein
+1 grams carbs</title></g><g class="Safflower Oil point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Safflower Oil
+1 Cup
+0 grams protein
+0 grams carbs</title></g><g class="Salami point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="376.9628048780488"></circle><title>Salami
+Cooked Type
+1 grams protein
+11 grams carbs</title></g><g class="Salmon point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="25.416666666666664" cy="369.04939024390245"></circle><title>Salmon
+Baked
+5 grams protein
+140 grams carbs</title></g><g class="Salt point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Salt
+1 Tsp
+0 grams protein
+0 grams carbs</title></g><g class="Saltines point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="376.9628048780488"></circle><title>Saltines
+4 Crackr
+1 grams protein
+9 grams carbs</title></g><g class="Sandwich Spread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="373.9664634146342"></circle><title>Sandwich Spread
+Pork
+3 grams protein
+35 grams carbs</title></g><g class="Sandwich Type Cookie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="374.6579268292683"></circle><title>Sandwich Type Cookie
+4 Cookie
+2 grams protein
+29 grams carbs</title></g><g class="Sauerkraut point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="378"></circle><title>Sauerkraut
+Canned
+10 grams protein
+0 grams carbs</title></g><g class="Scallops point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="118.95" cy="367.6280487804878"></circle><title>Scallops
+Breaded
+195 grams protein
+90 grams carbs</title></g><g class="Seaweed point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="372.8140243902439"></circle><title>Seaweed
+Kelp
+0 grams protein
+10 grams carbs</title></g><g class="Self-Rising Flour point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="56.730000000000004" cy="377.884756097561"></circle><title>Self-Rising Flour
+Unsifted
+93 grams protein
+1 grams carbs</title></g><g class="Semisweet Chocolate point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="366.8213414634146"></circle><title>Semisweet Chocolate
+1 Cup
+7 grams protein
+97 grams carbs</title></g><g class="Sesame Seeds point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="377.884756097561"></circle><title>Sesame Seeds
+1 Tbsp
+2 grams protein
+1 grams carbs</title></g><g class="Shakes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.185" cy="340.5457317073171"></circle><title>Shakes
+Thick
+8 grams protein
+335 grams carbs</title></g><g class="Sheetcake W/O Frstng point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="264.74" cy="365.5536585365854"></circle><title>Sheetcake W/O Frstng
+recipe
+434 grams protein
+108 grams carbs</title></g><g class="Sheetcake point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="31.516666666666666" cy="194.37804878048783"></circle><title>Sheetcake
+W/ Whfrstng
+129 grams protein
+4020 grams carbs</title></g><g class="Sherbet point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="161.04000000000002" cy="375.9832317073171"></circle><title>Sherbet
+2% Fat
+469 grams protein
+31 grams carbs</title></g><g class="Shortbread Cookie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="11.285" cy="377.0780487804878"></circle><title>Shortbread Cookie
+Commercial
+20 grams protein
+8 grams carbs</title></g><g class="Shredded Wheat Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.34939024390246"></circle><title>Shredded Wheat Cereal
+1 oz
+3 grams protein
+23 grams carbs</title></g><g class="Shrimp point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="371.6615853658537"></circle><title>Shrimp
+Canned
+1 grams protein
+100 grams carbs</title></g><g class="Snack Cakes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="9.455" cy="371.6615853658537"></circle><title>Snack Cakes
+Devils Food
+4 grams protein
+105 grams carbs</title></g><g class="Snack Type Crackers point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.76951219512193"></circle><title>Snack Type Crackers
+1 Crackr
+0 grams protein
+2 grams carbs</title></g><g class="Sour Cream point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.1350000000000002" cy="377.3661585365854"></circle><title>Sour Cream
+1 Cup
+7 grams protein
+10 grams carbs</title></g><g class="Soy Sauce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="377.76951219512193"></circle><title>Soy Sauce
+1 Tbsp
+2 grams protein
+2 grams carbs</title></g><g class="Soybean Oil point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="364.63170731707316"></circle><title>Soybean Oil
+Hydrogenated
+0 grams protein
+218 grams carbs</title></g><g class="Soybean-Cottonseed Oil point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="364.63170731707316"></circle><title>Soybean-Cottonseed Oil
+Hydrgn
+0 grams protein
+218 grams carbs</title></g><g class="Soybeans point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="143.35" cy="357.2560975609756"></circle><title>Soybeans
+Dry
+235 grams protein
+180 grams carbs</title></g><g class="Spaghetti point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="61.305" cy="353.16493902439026"></circle><title>Spaghetti
+Cooked
+1 grams protein
+190 grams carbs</title></g><g class="Special K Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="375.57987804878053"></circle><title>Special K Cereal
+1 oz
+6 grams protein
+21 grams carbs</title></g><g class="Spinach Souffle point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.710000000000001" cy="377.65426829268296"></circle><title>Spinach Souffle
+1 Cup
+11 grams protein
+3 grams carbs</title></g><g class="Spinach point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="12.443999999999999" cy="365.94548780487804"></circle><title>Spinach
+Canned
+50 grams protein
+214 grams carbs</title></g><g class="Squash point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.98" cy="363.0182926829268"></circle><title>Squash
+Summer
+35 grams protein
+180 grams carbs</title></g><g class="Strawberries point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.0333333333333337" cy="357.9859756097561"></circle><title>Strawberries
+Frozen
+0 grams protein
+275 grams carbs</title></g><g class="Sugar Cookie point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="18.91" cy="376.6170731707317"></circle><title>Sugar Cookie
+From Refrig Dogh
+31 grams protein
+12 grams carbs</title></g><g class="Sugar Frosted Flakes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.860000000000001" cy="378"></circle><title>Sugar Frosted Flakes
+Kellogg
+26 grams protein
+0 grams carbs</title></g><g class="Sugar Smacks Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="375.1189024390244"></circle><title>Sugar Smacks Cereal
+1 oz
+2 grams protein
+25 grams carbs</title></g><g class="Sugar point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="330.865243902439"></circle><title>Sugar
+Brown
+0 grams protein
+820 grams carbs</title></g><g class="Sunflower Oil point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Sunflower Oil
+1 Cup
+0 grams protein
+0 grams carbs</title></g><g class="Sunflower Seeds point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.66" cy="377.4237804878049"></circle><title>Sunflower Seeds
+1 oz
+6 grams protein
+5 grams carbs</title></g><g class="Super Sugar Crisp Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="375.00365853658536"></circle><title>Super Sugar Crisp Cereal
+1 oz
+2 grams protein
+26 grams carbs</title></g><g class="Sweet (Dark) Chocolate point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="376.1560975609756"></circle><title>Sweet (Dark) Chocolate
+1 oz
+1 grams protein
+16 grams carbs</title></g><g class="Sweetened Condensed Milk Cnnd point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="14.64" cy="358.86951219512196"></circle><title>Sweetened Condensed Milk Cnnd
+1 Cup
+24 grams protein
+166 grams carbs</title></g><g class="Sweetpotatoes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="8.174" cy="368.4808536585366"></circle><title>Sweetpotatoes
+Baked
+0 grams protein
+115 grams carbs</title></g><g class="Swiss Cheese point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.88" cy="377.884756097561"></circle><title>Swiss Cheese
+1 oz
+8 grams protein
+1 grams carbs</title></g><g class="Syrup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="8.235" cy="370.797256097561"></circle><title>Syrup
+Chocolate Flavored Thin
+22 grams protein
+0 grams carbs</title></g><g class="Table Syrup (Corn And Maple) point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="374.3121951219512"></circle><title>Table Syrup (Corn And Maple)
+2 Tbsp
+0 grams protein
+32 grams carbs</title></g><g class="Taco point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.49" cy="376.2713414634147"></circle><title>Taco
+1 Taco
+9 grams protein
+15 grams carbs</title></g><g class="Tahini point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="377.65426829268296"></circle><title>Tahini
+1 Tbsp
+3 grams protein
+3 grams carbs</title></g><g class="Tangerine Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="363.594512195122"></circle><title>Tangerine Juice
+Canned
+0 grams protein
+125 grams carbs</title></g><g class="Tangerines point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.745" cy="369.0685975609756"></circle><title>Tangerines
+Canned
+0 grams protein
+155 grams carbs</title></g><g class="Tartar Sauce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.884756097561"></circle><title>Tartar Sauce
+1 Tbsp
+0 grams protein
+1 grams carbs</title></g><g class="Tea point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="17.28333333333333" cy="358.67743902439025"></circle><title>Tea
+Brewed
+0 grams protein
+0 grams carbs</title></g><g class="Toaster Pastries point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="373.6207317073171"></circle><title>Toaster Pastries
+1 Pastry
+2 grams protein
+38 grams carbs</title></g><g class="Tofu point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.49" cy="377.65426829268296"></circle><title>Tofu
+1 Piece
+9 grams protein
+3 grams carbs</title></g><g class="Tomato Juice point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="378"></circle><title>Tomato Juice
+Canned W/O Salt
+10 grams protein
+0 grams carbs</title></g><g class="Tomato Paste point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="29.890000000000004" cy="377.76951219512193"></circle><title>Tomato Paste
+Canned W/O Salt
+49 grams protein
+2 grams carbs</title></g><g class="Tomato Puree point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="15.25" cy="378"></circle><title>Tomato Puree
+Canned W/O Salt
+25 grams protein
+0 grams carbs</title></g><g class="Tomato Sauce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.98" cy="378"></circle><title>Tomato Sauce
+Canned With Salt
+18 grams protein
+0 grams carbs</title></g><g class="Tomato Soup W/ Water point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.37" cy="377.76951219512193"></circle><title>Tomato Soup W/ Water
+Canned
+17 grams protein
+2 grams carbs</title></g><g class="Tomato Soup With Milk point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.420000000000002" cy="377.30853658536586"></circle><title>Tomato Soup With Milk
+Canned
+22 grams protein
+6 grams carbs</title></g><g class="Tomato Veg Soup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="373.390243902439"></circle><title>Tomato Veg Soup
+Dehyd
+1 grams protein
+40 grams carbs</title></g><g class="Tomatoes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="21.35" cy="359.5609756097561"></circle><title>Tomatoes
+Canned
+50 grams protein
+240 grams carbs</title></g><g class="Tortillas point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.930000000000001" cy="377.884756097561"></circle><title>Tortillas
+Corn
+13 grams protein
+1 grams carbs</title></g><g class="Total Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.46463414634144"></circle><title>Total Cereal
+1 oz
+3 grams protein
+22 grams carbs</title></g><g class="Trix Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="375.1189024390244"></circle><title>Trix Cereal
+1 oz
+2 grams protein
+25 grams carbs</title></g><g class="Trout point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="106.75" cy="368.2042682926829"></circle><title>Trout
+Broiled
+175 grams protein
+85 grams carbs</title></g><g class="Tuna Salad point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="20.130000000000003" cy="375.81036585365854"></circle><title>Tuna Salad
+1 Cup
+33 grams protein
+19 grams carbs</title></g><g class="Turkey Ham point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="377.65426829268296"></circle><title>Turkey Ham
+Cured Turkey Thigh
+0 grams protein
+3 grams carbs</title></g><g class="Turkey Loaf point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.305" cy="375.34939024390246"></circle><title>Turkey Loaf
+Breast Meat W/O C
+0 grams protein
+1 grams carbs</title></g><g class="Turkey Patties point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="109.79999999999998" cy="370.62439024390244"></circle><title>Turkey Patties
+Brd
+180 grams protein
+64 grams carbs</title></g><g class="Turkey Roast point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="79.3" cy="368.2042682926829"></circle><title>Turkey Roast
+Frzn
+130 grams protein
+85 grams carbs</title></g><g class="Turkey point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="358.4085365853658"></circle><title>Turkey
+Roasted
+6 grams protein
+160 grams carbs</title></g><g class="Turnip Greens point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="4.2700000000000005" cy="377.9423780487805"></circle><title>Turnip Greens
+Cked Frm Frozen
+8 grams protein
+1 grams carbs</title></g><g class="Turnips point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="374.5426829268293"></circle><title>Turnips
+Cooked
+0 grams protein
+30 grams carbs</title></g><g class="Vanilla Wafers point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="374.6579268292683"></circle><title>Vanilla Wafers
+10 Cooke
+2 grams protein
+29 grams carbs</title></g><g class="Veal Cutlet point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="112.85000000000001" cy="368.2042682926829"></circle><title>Veal Cutlet
+Med Fat
+185 grams protein
+85 grams carbs</title></g><g class="Veal Rib point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="8.540000000000001" cy="351.4939024390244"></circle><title>Veal Rib
+Med Fat
+14 grams protein
+230 grams carbs</title></g><g class="Vegetable Beef Soup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="377.76951219512193"></circle><title>Vegetable Beef Soup
+Canned
+10 grams protein
+2 grams carbs</title></g><g class="Vegetable Juice Cocktail point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.710000000000001" cy="378"></circle><title>Vegetable Juice Cocktail
+Cnnd
+11 grams protein
+0 grams carbs</title></g><g class="Vegetables point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="367.6280487804878"></circle><title>Vegetables
+Mixed
+0 grams protein
+75 grams carbs</title></g><g class="Vegetarian Soup point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="7.32" cy="377.76951219512193"></circle><title>Vegetarian Soup
+Canned
+12 grams protein
+2 grams carbs</title></g><g class="Vienna Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="376.5018292682927"></circle><title>Vienna Bread
+1 Slice
+2 grams protein
+13 grams carbs</title></g><g class="Vienna Sausage point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="378"></circle><title>Vienna Sausage
+1 Sausag
+2 grams protein
+0 grams carbs</title></g><g class="Vinegar And Oil Salad Dressing point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0" cy="378"></circle><title>Vinegar And Oil Salad Dressing
+1 Tbsp
+0 grams protein
+0 grams carbs</title></g><g class="Vinegar point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="378"></circle><title>Vinegar
+Cider
+1 grams protein
+0 grams carbs</title></g><g class="Waffles point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="16.165000000000003" cy="376.78993902439026"></circle><title>Waffles
+From Home Recipe
+26 grams protein
+13 grams carbs</title></g><g class="Walnuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="27.297500000000003" cy="323.8353658536585"></circle><title>Walnuts
+Black
+71 grams protein
+760 grams carbs</title></g><g class="Water Chestnuts point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.37" cy="378"></circle><title>Water Chestnuts
+Canned
+17 grams protein
+0 grams carbs</title></g><g class="Watermelon point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.98" cy="375.00365853658536"></circle><title>Watermelon
+Raw
+35 grams protein
+2 grams carbs</title></g><g class="Wheat Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="11.59" cy="369.3182926829268"></circle><title>Wheat Bread
+1 Loaf
+43 grams protein
+213 grams carbs</title></g><g class="Wheat Flour point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="0.61" cy="327.5807926829268"></circle><title>Wheat Flour
+All-Purpose
+1 grams protein
+420 grams carbs</title></g><g class="Wheat point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="377.884756097561"></circle><title>Wheat
+Thin Crackers
+5 grams protein
+1 grams carbs</title></g><g class="Wheaties Cereal point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.83" cy="375.34939024390246"></circle><title>Wheaties Cereal
+1 oz
+3 grams protein
+23 grams carbs</title></g><g class="Whipped Topping point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="2.1350000000000002" cy="377.1932926829268"></circle><title>Whipped Topping
+Pressurized
+7 grams protein
+13 grams carbs</title></g><g class="Whipping Cream point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="26.3825" cy="331.4702743902439"></circle><title>Whipping Cream
+Unwhiped
+88 grams protein
+820 grams carbs</title></g><g class="White Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="10.004" cy="372.7909756097561"></circle><title>White Bread
+1 Loaf
+38 grams protein
+222 grams carbs</title></g><g class="White Bread Crumbs point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="13.420000000000002" cy="377.76951219512193"></circle><title>White Bread Crumbs
+Soft
+22 grams protein
+2 grams carbs</title></g><g class="White Bread Cubes point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="376.2713414634147"></circle><title>White Bread Cubes
+1 Cup
+2 grams protein
+15 grams carbs</title></g><g class="White Cake W/ Wht Frstng point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="217.16" cy="368.95335365853657"></circle><title>White Cake W/ Wht Frstng
+Comml
+670 grams protein
+148 grams carbs</title></g><g class="White Sauce W/ Milk From Mix point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="375.57987804878053"></circle><title>White Sauce W/ Milk From Mix
+1 Cup
+10 grams protein
+21 grams carbs</title></g><g class="White Sauce point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="18.3" cy="332.4786585365854"></circle><title>White Sauce
+Medium
+30 grams protein
+395 grams carbs</title></g><g class="Whole-Wheat Bread point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="12.2" cy="369.5487804878049"></circle><title>Whole-Wheat Bread
+1 Loaf
+44 grams protein
+206 grams carbs</title></g><g class="Whole-Wheat Flour point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.22" cy="331.9024390243902"></circle><title>Whole-Wheat Flour
+Hrd Wht
+2 grams protein
+400 grams carbs</title></g><g class="Whole-Wheat Wafers point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="3.05" cy="377.76951219512193"></circle><title>Whole-Wheat Wafers
+Crackers
+5 grams protein
+2 grams carbs</title></g><g class="Wine point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="1.6266666666666667" cy="372.0457317073171"></circle><title>Wine
+Dessert
+8 grams protein
+0 grams carbs</title></g><g class="Yeast point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="6.1" cy="376.1560975609756"></circle><title>Yeast
+Bakers
+20 grams protein
+7 grams carbs</title></g><g class="Yellow Cake W/ Choc Frst point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="206.79" cy="370.33628048780486"></circle><title>Yellow Cake W/ Choc Frst
+Frmix
+638 grams protein
+125 grams carbs</title></g><g class="Yellowcake W/ Chocfrstng point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="200.995" cy="367.28231707317076"></circle><title>Yellowcake W/ Chocfrstng
+Comml
+620 grams protein
+175 grams carbs</title></g><g class="Yogurt point"><circle class="wc-data-mark" r="3" fill-opacity="0.6" fill="rgb(102,194,165)" stroke="rgb(102,194,165)" cx="5.185" cy="366.9942073170732"></circle><title>Yogurt
+W/ Lofat Milk
+4 grams protein
+145 grams carbs</title></g></g></g></svg>
