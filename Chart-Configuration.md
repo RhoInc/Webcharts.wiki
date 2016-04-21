@@ -169,6 +169,8 @@ determines what type of mark should be drawn; possible values are:
 
 `"bar"` marks are bars (rendered as `<rect>` elements), used for bar charts and histograms
 
+`"text"` marks are `<text>` nodes; useful for labeling values for other marks
+
 **default:** none
 
 
@@ -236,10 +238,25 @@ a string defining text that should appear in the tooltip that appears when a use
 **default**: none
 
 
+### mark.text
+`string`
+
+**applies only when mark.type is set to** `"text"`
+a string defining text that should appear in the text node
+
+`$x` will insert the mark's x-value
+
+`$y` will insert the mark's y-value
+
+`[COLUMN]` will insert the value of that dataset field associated with the current mark; if the mark represents grouped data, the value of `[COLUMN]` is the first value encountered in that group (and may therefore may be misleading if the value differs within the grouped data)
+
+**default**: none
+
+
 ### mark.attributes
 `object`
 
-a set of attributes that will be assigned to each mark using standard [d3.attr](https://github.com/mbostock/d3/wiki/Selections#attr) functionality; useful for tweaking specific element attributes like `"fill-opacity"`, `"stroke-width"`, etc.
+a set of attributes that will be assigned to each mark using standard [d3.attr](https://github.com/mbostock/d3/wiki/Selections#attr) functionality; useful for tweaking specific element attributes like `"fill-opacity"`, `"stroke-width"`, `"dx"`, etc.
 
 **default:** none
 
