@@ -16,7 +16,7 @@ Welcome to the Webcharts example gallery! Most examples are hosted using [Gists]
 * Small Multiples - _Coming Soon_
 
 # Advanced Examples
-* Dashboard ([Full Screen](http://bl.ocks.org/jwildfire/raw/80890e1ff7bdc7f43079/) or [With Code](http://bl.ocks.org/jwildfire/80890e1ff7bdc7f43079/)) - 6 panel study dashboard with customization.
+* [Dashboard](http://bl.ocks.org/jwildfire/80890e1ff7bdc7f43079/) - 6 panel study operations dashboard with customization.
 * [Lab Results Over Time with Interactive Normal Ranges](http://graphics.rhoworld.com/tools/labnormals) made with Webcharts [v0.1.3](https://github.com/RhoInc/Webcharts/releases/tag/v0.1.3)
 * [Immunologic Outcomes Explorer](http://bl.ocks.org/jwildfire/raw/893681c8f49470ee027a/) - Adapted from Figure 3 in the New England Journal of Medicine Article, [Randomized Trial of Peanut Consumption in Infants at Risk for Peanut Allergy](http://www.nejm.org/doi/pdf/10.1056/NEJMoa1414850). The chart is a highly customized webcharts object using custom controls and callbacks that create custom graphic elements (box plots and violin plots).
 * [Adverse Event Timeline](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/) - created using the [AE timeline wrapper](https://github.com/RhoInc/se-ae-timelines)
