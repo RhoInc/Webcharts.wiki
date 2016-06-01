@@ -9,7 +9,7 @@ Welcome to the Webcharts example gallery! Most examples are hosted using [Gists]
 * [Simple Table](http://bl.ocks.org/nbryant/3cb37460f05f15b4fe8d) - Basic "printout" of the same element data as above.
 
 # Intermediate Examples
-* [Custom Chart with Controls](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) - Adjust x- and y-values and filter data using dropdowns.
+* [Custom Chart with Controls](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) - Adjust y-values and filter data using dropdowns.
 * [Chart with Multiple Marks](http://bl.ocks.org/nbryant/2dc50b892378a6dc2813) - Points and lines on the same chart! And a control!
 * [Simple Histogram](http://bl.ocks.org/jwildfire/5316a6fe925c022fff14) - Simple Histogram created with [webcharts-tempalates](https://github.com/RhoInc/Webcharts-templates)
 * [Histogram with Linked Table](http://bl.ocks.org/jwildfire/449b369b3a1f12cd696f) - Histogram with linked table. Uses callbacks via chart.on() and tables via Webcharts.table(). Packaged together with [webcharts-tempalates](https://github.com/RhoInc/Webcharts-templates)
