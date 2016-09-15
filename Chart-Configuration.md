@@ -379,13 +379,26 @@ an array listing the color values used to color marks in the chart (i.e., these 
 'rgb(166,216,84)','rgb(255,217,47)','rgb(229,196,148)','rgb(179,179,179)']
 ```
 
+## config.colors
+`array`
 
-## config.legend
-`object`
+an array listing the color values used to color marks in the chart (i.e., these values are used in the output range of an ordinal scale used to assign colors); the default palette comes from [Color Brewer](http://colorbrewer2.org/)
 
-an object whose properties describe the chart's legend; this set of options is entirely optional, as a legend will automatically be generated using information about the chart's marks and colors  
-**if no value is provided to [color_by](#configcolor_by), no legend is necessary and a legend will not be rendered**
+**default:** 
+```javascript
+['rgb(102,194,165)','rgb(252,141,98)','rgb(141,160,203)','rgb(231,138,195)',
+'rgb(166,216,84)','rgb(255,217,47)','rgb(229,196,148)','rgb(179,179,179)']
+```
 
+
+## config.interpolate
+`character`
+
+**applies only when mark.type is set to** `"line"`
+
+interpolation method to be used by [d3.svg.line](https://github.com/d3/d3-3.x-api-reference/blob/master/SVG-Shapes.md)
+
+**default:** `"linear"`
 
 ### legend.mark
 `string`
