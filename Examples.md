@@ -15,7 +15,6 @@ Welcome to the Webcharts example gallery! Most examples are hosted using [Gists]
 * [Safety Results Over Time](http://bl.ocks.org/jwildfire/6387ba776f2f0d839e494db31775182a) - Box plot showing population averages over time for lab measures, vital signs and other related measures for a simulated clinical trial
 * [Safety Outlier Explorer](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f) - Line chart with linked small multiples showing participant-level values over time for lab measures, vital signs and other related measures for a simulated clinical trial
 * [Safety Shift Plot](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f) - Dot plot with linked table showing changes in lab measures, vital signs and other related measures between time points for a simulated clinical trial
-* Small Multiples - _Coming Soon_
 
 # Advanced Examples
 * [Dashboard](http://bl.ocks.org/jwildfire/80890e1ff7bdc7f43079/) - 6 panel study operations dashboard with customization.
