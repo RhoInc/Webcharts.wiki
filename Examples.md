@@ -7,6 +7,7 @@ Welcome to the Webcharts example gallery! Most examples are hosted using [Gists]
 * [Grouped Bar Chart](http://bl.ocks.org/nbryant/6666920f02bade11fe05) - Same as above, but with bars grouped instead of stacked (and given pretty colors!).
 * [Simple Line Chart](http://bl.ocks.org/nbryant/3727725a11938c1e3944) - Melting and boiling points for elements in the periodic table.
 * [Simple Table](http://bl.ocks.org/nbryant/3cb37460f05f15b4fe8d) - Basic "printout" of the same element data as above.
+* [Paneled Chart](http://bl.ocks.org/jwildfire/358aa7a7b233dc6e4a08931b527a60c9) - Simple paneled chart using [webCharts.multiply()](https://github.com/RhoInc/Webcharts/wiki/Webcharts-API#webchartsmultiplychart-data-split_by-order)
 
 # Intermediate Examples
 * [Custom Chart with Controls](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) - Adjust y-values and filter data using dropdowns
