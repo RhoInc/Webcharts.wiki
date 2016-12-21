@@ -206,7 +206,7 @@ determines text size for the chart automatically based on certain breakpoints
 | width | `number` | width of the chart container |
 
 ## chart.destroy()
-Removes all components of the chart from the DOM and deletes event listeners and, optionally, controls. Triggers the `destroy` callback method. 
+Removes all components of the chart from the DOM and deletes event listeners and, optionally, controls. Triggers the `destroy` callback method. *Added in version 1.7.0*
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
