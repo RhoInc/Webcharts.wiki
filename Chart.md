@@ -205,10 +205,10 @@ determines text size for the chart automatically based on certain breakpoints
 | --- | --- | --- |
 | width | `number` | width of the chart container |
 
-## chart.destroy(destroyControls)
+## chart.destroy()
 Removes all components of the chart from the DOM and deletes event listeners and, optionally, controls. Triggers the `destroy` callback method. 
 
-| Param | Type | Description |
-| --- | --- | --- |
-| destroyControls | `boolean` | specifies whether to remove any controls bound to the chart (default=`true`) |
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| destroyControls | `boolean` | true | specifies whether to remove any controls bound to the chart |
 
