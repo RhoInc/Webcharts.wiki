@@ -76,7 +76,7 @@ myChart.on('draw', function(){
 
 | Param | Type | Description |
 | --- | --- | --- |
-| event | `string` | point in the chart lifecycle at which to fire the associated callback; can be `"init"`, `"layout"`, `"preprocess"`, `"datatransform"`, `"draw"`, or `"resize"` |
+| event | `string` | point in the chart lifecycle at which to fire the associated callback; can be `"init"`, `"layout"`, `"preprocess"`, `"datatransform"`, `"draw"`, `"resize"` or `"destroy"` |
 | callback | `function` | function to run at the specified point in the chart lifecycle |
 
 
@@ -205,5 +205,10 @@ determines text size for the chart automatically based on certain breakpoints
 | --- | --- | --- |
 | width | `number` | width of the chart container |
 
+## chart.destroy(destroyControls)
+Removes all components of the chart from the DOM and deletes event listeners and, optionally, controls. Triggers the `destroy` callback method. 
 
+| Param | Type | Description |
+| --- | --- | --- |
+| destroyControls | `boolean` | specifies whether to remove any controls bound to the chart (default=`true`) |
 
