@@ -11,7 +11,7 @@ This page describes the life cycle of different Webcharts objects, with special 
 Details for the different Webcharts objects (`chart`, `table` and `controls`) are given below.
 
 #Chart
-Generally speaking, `chart` objects are created by calling [webcharts.createChart()](https://github.com/RhoInc/Webcharts/wiki/Webcharts-API#webchartscreatechartelement-config-controls), followed by [chart.init()](https://github.com/RhoInc/Webcharts/wiki/Chart#chartinitdata), and then updated via linked [`controls`](https://github.com/RhoInc/Webcharts/wiki/Controls) objects. Five insertion points (`"init"`, `"layout"`, `"preprocess"`, `"datatransform"`, `"draw"`, or `"resize"`) for custom code are provided via [callbacks](https://github.com/RhoInc/Webcharts/wiki/Chart#chartonevent-callback).
+Generally speaking, `chart` objects are created by calling [webcharts.createChart()](https://github.com/RhoInc/Webcharts/wiki/Webcharts-API#webchartscreatechartelement-config-controls), followed by [chart.init()](https://github.com/RhoInc/Webcharts/wiki/Chart#chartinitdata), and then updated via linked [`controls`](https://github.com/RhoInc/Webcharts/wiki/Controls) objects. Six insertion points (`"init"`, `"layout"`, `"preprocess"`, `"datatransform"`, `"draw"`, `"resize"` and `"destroy"`) for custom code are provided via [callbacks](https://github.com/RhoInc/Webcharts/wiki/Chart#chartonevent-callback).
 
 More detail about each part of this process is given below.
  
@@ -77,6 +77,9 @@ After the draw callback, this.draw() calls this.resize() as described below.
 9. **The "resize" callback is called.**
 
 **Callback Tip**: The chart is fully rendered when the "resize" callback is run. If you want to change the appearance or attach custom event listeners to any marks, do it in the "resize" callback. 
+
+## Destroying a chart
+To fully remove a chart from a webpage call `chart.destroy()`. This method will trigger the `destroy` callback. 
 
 # Controls
 When a `control` object is modified, the chart data and config options are changed as described in the [controls API](Controls), and then chart.draw() is called and Phases [4](#phase-4---draw) and [5](#phase-5---resize) are re-run as described above. 
