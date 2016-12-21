@@ -8,6 +8,8 @@ Welcome to the Webcharts example gallery! Most examples are hosted using [Gists]
 * [Simple Line Chart](http://bl.ocks.org/nbryant/3727725a11938c1e3944) - Melting and boiling points for elements in the periodic table.
 * [Simple Table](http://bl.ocks.org/nbryant/3cb37460f05f15b4fe8d) - Basic "printout" of the same element data as above.
 * [Paneled Chart](http://bl.ocks.org/jwildfire/358aa7a7b233dc6e4a08931b527a60c9) - Simple multi-panel (faceted) chart using [webCharts.multiply()](https://github.com/RhoInc/Webcharts/wiki/Webcharts-API#webchartsmultiplychart-data-split_by-order)
+* [Destroy a chart with controls](http://bl.ocks.org/jwildfire/3cf9dea34afecd477c43db2471df6d6c)
+* [Destroy a table](http://bl.ocks.org/jwildfire/ff4fa1dbed7ca62e38dbe0d085e9a812)
 
 # Intermediate Examples
 * [Custom Chart with Controls](http://bl.ocks.org/nbryant/5d973a0dd9965fcf5026) - Adjust y-values and filter data using dropdowns
@@ -24,3 +26,4 @@ Welcome to the Webcharts example gallery! Most examples are hosted using [Gists]
 * [Adverse Event Timeline](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/) - created using the [AE timeline wrapper](https://github.com/RhoInc/se-ae-timelines)
 * [Hexagonal Binning with Linked Table](https://bl.ocks.org/jwildfire/e1a561137c54771dcf8356fc9d4f4a76) 
 * [Movie Histogram](http://bl.ocks.org/jwildfire/raw/b7d6d39778d6a5f396490d31fbc1015d/) - Movie Histogram with linked table and custom controls. Created using data saved in a google spreadsheet. 
+* [Destroy and Recreate a chart with callbacks](http://bl.ocks.org/jwildfire/fd5bb35a6e1a5307b9e0ac83ab4a6384)
