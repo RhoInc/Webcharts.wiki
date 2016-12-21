@@ -183,3 +183,5 @@ renders a `<input type="text">` element whose value is assigned to a given optio
 | control | `object` | an object describing the input from the `inputs` array from the config object |
 | control_wrap | `d3.selection` | the selected element in which to append the rendered input |
 
+## controls.destroy()
+Removes all components of the controls from the DOM. *Added in version 1.7.0*
