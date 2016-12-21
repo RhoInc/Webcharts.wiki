@@ -26,4 +26,4 @@ Welcome to the Webcharts example gallery! Most examples are hosted using [Gists]
 * [Adverse Event Timeline](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/) - created using the [AE timeline wrapper](https://github.com/RhoInc/se-ae-timelines)
 * [Hexagonal Binning with Linked Table](https://bl.ocks.org/jwildfire/e1a561137c54771dcf8356fc9d4f4a76) 
 * [Movie Histogram](http://bl.ocks.org/jwildfire/raw/b7d6d39778d6a5f396490d31fbc1015d/) - Movie Histogram with linked table and custom controls. Created using data saved in a google spreadsheet. 
-* [Destroy and Recreate a chart with callbacks](http://bl.ocks.org/jwildfire/fd5bb35a6e1a5307b9e0ac83ab4a6384)
+* [Destroy and Recreate a chart using callbacks](http://bl.ocks.org/jwildfire/fd5bb35a6e1a5307b9e0ac83ab4a6384)
