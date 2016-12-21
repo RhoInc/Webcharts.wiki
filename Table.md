@@ -16,3 +16,5 @@ renders the table; if no arguments are passed, the table is drawn using the same
 | --- | --- | --- | --- |
 | [raw_data] | `Array` | table.raw_data | raw data to be consumed by later table functions |
 
+## table.destroy()
+Removes all components of the table from the DOM, and triggers the `destroy` callback method. *Added in version 1.7.0*
