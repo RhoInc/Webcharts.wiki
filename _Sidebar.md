@@ -2,8 +2,9 @@
 
 [**Examples**](Examples)
 
-<br>
+
 **Documentation**
+
 
 [Webcharts API](Webcharts-API)
 
