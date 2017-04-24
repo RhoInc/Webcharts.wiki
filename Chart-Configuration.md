@@ -379,17 +379,12 @@ an array listing the color values used to color marks in the chart (i.e., these 
 'rgb(166,216,84)','rgb(255,217,47)','rgb(229,196,148)','rgb(179,179,179)']
 ```
 
-## config.colors
+## config.color_dom
 `array`
 
-an array listing the color values used to color marks in the chart (i.e., these values are used in the output range of an ordinal scale used to assign colors); the default palette comes from [Color Brewer](http://colorbrewer2.org/)
+an array listing the unique values of `config.color_by`; useful when not all values are represented in the data
 
-**default:** 
-```javascript
-['rgb(102,194,165)','rgb(252,141,98)','rgb(141,160,203)','rgb(231,138,195)',
-'rgb(166,216,84)','rgb(255,217,47)','rgb(229,196,148)','rgb(179,179,179)']
-```
-
+**default:** unique values of `config.color_by`
 
 ## config.interpolate
 `character`
