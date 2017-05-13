@@ -284,6 +284,12 @@ determines how the chunks of a bar should appear; possible values are:
 
 **default:** `"grouped"`
 
+## config.date_format
+`string`
+
+A standard format used by `d3.format()` used to convert date variables from `string` (the expected input type) to `date` objects before plotting. **applies only when x.type  or y.type is set to** `"time"`
+
+**default:** `"%x"`
 
 ## config.transitions
 `boolean`
