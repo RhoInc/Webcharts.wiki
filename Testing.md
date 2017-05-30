@@ -1,4 +1,4 @@
-#Testing
+# Testing
 
 Starting with version 1.8, webcharts includes a series of automated unit tests (saved in the `\test` folder) implemented with [mocha](https://github.com/mochajs/mocha), [expect](https://github.com/mjackson/expect) and [jsdom](https://github.com/tmpvar/jsdom). You can also view charts generated using the test data for chart configuration of the test cases using our [visual test sheet](). Developers can run the tests via `npm test`. The tests are also implemented automatically using `travis CI`. Instructions on how to add new tests are below. 
 
