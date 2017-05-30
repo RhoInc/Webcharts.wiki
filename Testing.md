@@ -1,8 +1,14 @@
 # Testing
 
-Starting with version 1.8, webcharts includes a series of automated unit tests (saved in the `\test` folder) implemented with [mocha](https://github.com/mochajs/mocha), [expect](https://github.com/mjackson/expect) and [jsdom](https://github.com/tmpvar/jsdom). You can also view charts generated using the test data for chart configuration of the test cases using our [visual test sheet](). Developers can run the tests via `npm test`. The tests are also implemented automatically using `travis CI`. Instructions on how to add new tests are below. 
+Starting with version 1.8, webcharts includes a series of automated unit tests (saved in the `\test` folder) implemented with [mocha](https://github.com/mochajs/mocha), [expect](https://github.com/mjackson/expect) and [jsdom](https://github.com/tmpvar/jsdom). Developers can run the tests via `npm test`. The tests are also run using [TravisCI](https://travis-ci.org/RhoInc/Webcharts) whenever code is pushed to github. 
 
-# Unit tests
+A subset of the tests are renderer [here]() as visual tests to facilitate user testing. (Inspired by [this](https://planet-os.github.io/ui-components/datahub-ui/example/index.html) nice implementation from [datahub-ui](https://medium.com/planet-os/insights-from-designing-datahub-ui-in-d3-js-d8f0f5da0b82).)
+
+Instructions on how to add new tests are below. 
+
+# Creating Tests
+
+All tests are saved in the `\test` folder. Functional tests use a standard mocha/expect workflow, while visual tests have a custom framework. 
 
 ## Functional Tests
 Tests for core webcharts functionality can be added by creating a new javascript file (or updating an existing file) in the subfolder under `/test`. See the existing examples and/or the [mocha](https://github.com/mochajs/mocha), [expect](https://github.com/mjackson/expect) and [jsdom](https://github.com/tmpvar/jsdom) for more details. 
