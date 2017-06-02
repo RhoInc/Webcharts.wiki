@@ -438,3 +438,15 @@ a string that determines where the legend will be draw in relation to the chart;
 `"left"` legend will appear to the left of the chart, if there is sufficient room; legend items are stacked vertically
 
 **default:** `"bottom"`
+
+
+### legend.behavior
+`string`
+
+determines how the legend should behave when the chart's data is filtered; possible values are:
+
+`"raw"` the axis represents the full range of values in the raw dataset
+
+`"flex"` the axis represents only those values found in the current (filtered) dataset
+
+**default:** `"raw"`
