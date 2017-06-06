@@ -1,4 +1,9 @@
-The most straightforward way to customize a chart is by using a configuration object whose properties describe the chart's behavior and appearance. The object is passed to the [Webcharts.createChart()](Webcharts-API#webchartscreatechartelement-config-controls) factory function and is attached to the returned chart object. A fairly simple config object might look like this one for [a grouped bar chart](http://bl.ocks.org/nbryant/6666920f02bade11fe05):
+# Overview 
+The most straightforward way to customize a chart is by using a configuration object whose properties describe the chart's behavior and appearance. The object is passed to the [Webcharts.createChart()](Webcharts-API#webchartscreatechartelement-config-controls) factory function and is attached to the returned chart object. 
+
+## Example
+
+A fairly simple config object might look like this one for [a grouped bar chart](http://bl.ocks.org/nbryant/6666920f02bade11fe05):
 
 ```javascript
 var config = {
@@ -33,7 +38,17 @@ var config = {
 };
 ```
 
-The object's properties are explained below.
+## Data Mapping
+
+A major role of the config object is to specify the visual encodings for the various columns in the data set specified in the [`chart.init(data)`](https://github.com/RhoInc/Webcharts/wiki/Chart#chartinitdata) function. The following settings (described in detail below) all expect column names from the raw data: 
+
+- [`config.x.column`](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration#xcolumn) & [`config.y.column`](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration#configy) - specifies the variables visualized on the x and y axis
+- [`config.marks.per`](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration#markper) & [`config.marks.split`](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration#marksplit) - specifies how data should be nested for a given mark
+- [`config.color_by`](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration#configcolor_by) - specifies a variable to use for color coding
+
+Additional data mappings are possible using built in functions such as [controls](https://github.com/RhoInc/Webcharts/wiki/Controls), [tables](https://github.com/RhoInc/Webcharts/wiki/Table), and [webcharts.multiply](https://github.com/RhoInc/Webcharts/wiki/Webcharts-API#webchartsmultiplychart-data-split_by-order) and via [custom callbacks](https://github.com/RhoInc/Webcharts/wiki/Webcharts-Life-Cycle)
+
+Detailed descriptions of the object's properties are found below.
 
 # config
 `object`
