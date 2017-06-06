@@ -1,5 +1,3 @@
-#Overview
-
 This page describes the life cycle of different Webcharts objects, with special focus on when [callbacks](https://github.com/RhoInc/Webcharts/wiki/Chart#chartonevent-callback) are inserted in to the charting process. Broadly, there are **5** key phases in Webcharts. 
 
 1. Chart Creation
