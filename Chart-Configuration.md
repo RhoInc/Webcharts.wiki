@@ -295,7 +295,7 @@ determines how the chunks of a bar should appear; possible values are:
 
 `"grouped"` chunks share the same baseline and their width is scaled to fit into the space occupied by a single, unsplit bar
 
-`"nested"` chunks share the same baseline and their width is scaled progressively so that each chunk appears "inside" another chunk; this is only sensible for certain types of data where certain categories are always inclusive of others
+`"nested"` (**Experimental**) chunks share the same baseline and their width is scaled progressively so that each chunk appears "inside" another chunk; this is only sensible for certain types of data where certain categories are always inclusive of others
 
 **default:** `"grouped"`
 
