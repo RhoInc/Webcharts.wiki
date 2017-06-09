@@ -2,7 +2,7 @@
 
 Starting with version 1.8, webcharts includes a series of automated unit tests (saved in the `\test` folder) implemented with [mocha](https://github.com/mochajs/mocha), [expect](https://github.com/mjackson/expect) and [jsdom](https://github.com/tmpvar/jsdom). Developers can run the tests via `npm test`. The tests are also run using [TravisCI](https://travis-ci.org/RhoInc/Webcharts) whenever code is pushed to github. 
 
-A subset of the tests are renderer [here]() as visual tests to facilitate user testing. (Inspired by [this](https://planet-os.github.io/ui-components/datahub-ui/example/index.html) nice implementation from [datahub-ui](https://medium.com/planet-os/insights-from-designing-datahub-ui-in-d3-js-d8f0f5da0b82).)
+A subset of the tests are rendered [here]() as visual tests to facilitate user testing. (Inspired by [this](https://planet-os.github.io/ui-components/datahub-ui/example/index.html) nice implementation from [datahub-ui](https://medium.com/planet-os/insights-from-designing-datahub-ui-in-d3-js-d8f0f5da0b82).)
 
 Instructions on how to add new tests are below. 
 
