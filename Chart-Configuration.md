@@ -69,14 +69,13 @@ the type of scale to use; possible values are:
 
 `"linear"` defines a straightforward numeric scale
 
-`"log"` defines a logarithmic numeric scale
-
 `"ordinal"` defines a non-numeric scale, such as the one used for the x-axis on traditional bar charts
 
 `"time"` defines a scale based on dates that are treated similarly to a linear numeric scale
 
-**default:** `"linear"`
+`"log"` (_experimental_) defines a logarithmic numeric scale
 
+**default:** `"linear"`
 
 ### x.column
 `string` _required_
