@@ -101,6 +101,12 @@ a manually-defined domain that overwrites the domain derived from the extent of 
 
 **default:** automatic
 
+### x.ticks
+`array`
+
+a manually-defined array of points for which to draw tick marks on the x axis (overwriting the default values from d3 scales and axis objects)
+
+**default:** automatic
 
 ### x.sort
 `string`
