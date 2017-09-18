@@ -8,11 +8,13 @@
 
 [Webcharts API](Webcharts-API)
 
+[Chart Object](Chart)
+
 [Chart Configuration](Chart-Configuration)
 
-[Object Lifecycle](Webcharts-Life-Cycle)
+[Chart Lifecycle](Webcharts-Life-Cycle)
 
-[Chart Object](Chart)
+[Table Configuration](Table-Configuration)
 
 [Table Object](Table)
 
