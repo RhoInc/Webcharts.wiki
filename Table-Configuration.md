@@ -2,8 +2,10 @@
 
 Full documentation coming soon. 
 
-## config.cols - array of columns to show in the table
-## config.headers - array of labels for table headers
+## config.cols
+array of columns to show in the table
+
+## config.headers array of labels for table headers
 ## config.bootstrap - add table class for bootstrappyness?
 ## config.data_tables - enable jquery data_tables library (if it is loaded)?
 ## config.searchable - enable data_tables search? (ignored if data_tables=false)
