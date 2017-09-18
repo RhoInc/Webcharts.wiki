@@ -35,6 +35,12 @@ row sort order
 ## config.as_html
 insert cell content as html? (plain text otherwise)
 
+## config.keep
+Alternative to cols used in transformData. Delete? 
+
+## config.dataManipulate
+used in the d3.nest.rollup in transformData
+
 ## config.margin 
 ## config.padding
 ## config.outer_pad
