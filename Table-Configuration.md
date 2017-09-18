@@ -1,6 +1,6 @@
 # Table Configuration
 
-Full documentation with v1.9. 
+**Under Development. Full documentation with v1.9**
 
 ## config.cols
 array of columns to show in the table
