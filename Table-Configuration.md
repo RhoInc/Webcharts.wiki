@@ -36,15 +36,12 @@ row sort order
 insert cell content as html? (plain text otherwise)
 
 ## config.margin 
-## this.config.padding
+## config.padding
 ## config.outer_pad
 ## config.resizable
 ## config.aspect
 ## config.scale_text
 ## config.transitions
-
- +        : this.config.transitions;
-
 
 # Events
 The following events are supported via `table.on("event", function(){})`: 
