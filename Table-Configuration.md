@@ -20,6 +20,9 @@ enable data_tables search? (ignored if data_tables=false)
 ## config.pagination
 activate pagination?
 
+## config.nRowsPerPage
+number of rows per page (ignored if pagination=false)
+
 ## config.row_per
 groups rows by specified columns
 
@@ -28,3 +31,10 @@ row sort order
 
 ## config.as_html
 insert cell content as html? (plain text otherwise)
+
+# Events
+The following events are supported via `table.on("event", function(){})`: 
+- `init`
+- `layout`
+- `draw`
+ 
