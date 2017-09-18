@@ -1,0 +1,13 @@
+# Table Configuration
+
+Full documentation coming soon. 
+
+## config.cols - array of columns to show in the table
+## config.headers - array of labels for table headers
+## config.bootstrap - add table class for bootstrappyness?
+## config.data_tables - enable jquery data_tables library (if it is loaded)?
+## config.searchable - enable data_tables search? (ignored if data_tables=false)
+## config.pagination - activate pagination?
+## config.row_per - groups rows by specified columns
+## config.sort_rows -  row sort order
+## config.as_html - insert cell content as html? (plain text otherwise)
