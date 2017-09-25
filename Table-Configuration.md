@@ -41,6 +41,12 @@ Alternative to cols used in transformData. Delete?
 ## config.dataManipulate
 used in the d3.nest.rollup in transformData
 
+## config.applyCSS
+Uses the default webcharts css to style the table if `true`
+
+## config.searchable 
+add a search bar to the table if `true` 
+
 ## config.margin 
 ## config.padding
 ## config.outer_pad
