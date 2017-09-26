@@ -273,6 +273,14 @@ a string defining text that should appear in the text node
 **default**: none
 
 
+### mark.radius
+`number`
+
+sets the post-transition radius of marks with type="circle". Note that `mark.attributes.r` sets the radius before transition, but is rarely used. 
+
+**default:** 4
+
+
 ### mark.attributes
 `object`
 
