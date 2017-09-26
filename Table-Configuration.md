@@ -47,6 +47,9 @@ Uses the default webcharts css to style the table if `true`
 ## config.searchable 
 add a search bar to the table if `true` 
 
+## config.sort
+enable sort via clickable column headers if `true` 
+
 ## config.margin 
 ## config.padding
 ## config.outer_pad
