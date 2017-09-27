@@ -2,65 +2,81 @@
 
 **Under Development. Full documentation with v1.9**
 
-## config.cols
-array of columns to show in the table
+## Settings object
 
-## config.headers 
-array of labels for table headers
+### cols
+`array`
 
-## config.bootstrap
-add table class for bootstrappyness?
+list of columns to display in table
 
-## config.data_tables
-enable jquery data_tables library (if it is loaded)?
+**default:** all properties in data array
 
-## config.searchable
-enable data_tables search? (ignored if data_tables=false)
+### headers
+`array`
 
-## config.pagination
-activate pagination?
+list of column headers to display in table
 
-## config.nRowsPerPage
-number of rows per page (ignored if pagination=false)
+**default:** property names of data array
 
-## config.nPageLinksDisplayed
-number of page links shown (ignored if pagination=false)
+### sortable
+`boolean`
 
-## config.row_per
-groups rows by specified columns
+add ability to click column headers to sort table?
 
-## config.sort_rows
-row sort order
+**default:** `true`
 
-## config.as_html
-insert cell content as html? (plain text otherwise)
+### searchable
+`boolean`
 
-## config.keep
-Alternative to cols used in transformData. Delete? 
+add search box to filter table?
 
-## config.dataManipulate
-used in the d3.nest.rollup in transformData
+**default:** `true`
 
-## config.applyCSS
-Uses the default webcharts css to style the table if `true`
+### exportable
+`boolean`
 
-## config.searchable 
-add a search bar to the table if `true` 
+add data export?
 
-## config.sort
-enable sort via clickable column headers if `true` 
+**default:** `true`
 
-## config.margin 
-## config.padding
-## config.outer_pad
-## config.resizable
-## config.aspect
-## config.scale_text
-## config.transitions
+### exports
+`array`
 
-# Events
+list of data export formats, currently limited to .csv, and .xlsx and the latter requires the [js-xlsx library](https://github.com/SheetJS/js-xlsx)
+
+**default:** `['csv']`
+
+### pagination
+`boolean`
+
+add pagination?
+
+**default:** `true`
+
+### nRowsPerPage
+`number`
+
+number of rows displayed per page
+
+**default:** `10`
+
+### nPageLinksDisplayed
+`number`
+
+number of page links displayed at once
+
+**default:** `5`
+
+### applyCSS
+`boolean`
+
+apply Webcharts table styles?
+
+**default:** `true`
+
+## Events
 The following events are supported via `table.on("event", function(){})`: 
 - `init`
 - `layout`
+- `datatransform`
 - `draw`
- 
