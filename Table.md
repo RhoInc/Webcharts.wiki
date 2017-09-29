@@ -31,6 +31,6 @@ Removes all components of the table from the DOM, and triggers the `destroy` cal
 
 Once the table is initialized, several data objects are bound to the table object. These include: 
 - `table.data.raw` - all data rows passed to the table in `table.init()`
-- `table.data.filtered` - `table.data.raw` with filters applied 
+- `table.data.filtered` - `table.data.raw` with filters applied (if any)
 - `table.data.searched` - `table.data.filtered` with search applied (if any)
 
