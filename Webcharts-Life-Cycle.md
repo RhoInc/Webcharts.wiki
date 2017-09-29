@@ -8,7 +8,8 @@ This page describes the life cycle of different Webcharts objects, with special 
 
 Details for the different Webcharts objects (`chart`, `table` and `controls`) are given below.
 
-#Chart
+# Chart
+
 Generally speaking, `chart` objects are created by calling [webcharts.createChart()](https://github.com/RhoInc/Webcharts/wiki/Webcharts-API#webchartscreatechartelement-config-controls), followed by [chart.init()](https://github.com/RhoInc/Webcharts/wiki/Chart#chartinitdata), and then updated via linked [`controls`](https://github.com/RhoInc/Webcharts/wiki/Controls) objects. Six insertion points (`"init"`, `"layout"`, `"preprocess"`, `"datatransform"`, `"draw"`, `"resize"` and `"destroy"`) for custom code are provided via [callbacks](https://github.com/RhoInc/Webcharts/wiki/Chart#chartonevent-callback).
 
 More detail about each part of this process is given below.
@@ -83,4 +84,8 @@ To fully remove a chart from a webpage call `chart.destroy()`. This method will 
 When a `control` object is modified, the chart data and config options are changed as described in the [controls API](Controls), and then chart.draw() is called and Phases [4](#phase-4---draw) and [5](#phase-5---resize) are re-run as described above. 
 
 # Table
-A `table` life cycle has parallels with `chart`, but is considerably less complicated... 
+Events for `table` objects are implemented using a process similar to the one described above.  The following events are supported via `table.on("event", function(){})`: 
+- `init`
+- `layout`
+- `datatransform`
+- `draw`
