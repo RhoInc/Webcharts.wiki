@@ -1,10 +1,10 @@
-[Home](Home)
+[**Home**](Home)
 
-[Examples](Examples)
+[**Examples**](Examples)
 
-[Webcharts API](Webcharts-API)
+[**Webcharts API**](Webcharts-API)
 
-[Testing](Testing)
+[**Testing**](Testing)
 
 **Charts**
 
@@ -16,7 +16,7 @@
 
 **Tables**
 
-[Table Object](Table Object)
+[Table Object](Table)
 
 [Table Configuration](Table-Configuration)
 
