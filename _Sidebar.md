@@ -1,12 +1,12 @@
-[**Home**](Home)
+[Home](Home)
 
-[**Examples**](Examples)
-
-
-**Documentation**
-
+[Examples](Examples)
 
 [Webcharts API](Webcharts-API)
+
+[Testing](Testing)
+
+**Charts**
 
 [Chart Object](Chart)
 
@@ -14,10 +14,14 @@
 
 [Chart Lifecycle](Webcharts-Life-Cycle)
 
+**Tables**
+
+[Table Object](Table Object)
+
 [Table Configuration](Table-Configuration)
 
-[Table Object](Table)
+**Controls**
 
 [Controls Object](Controls)
 
-[Testing](Testing)
+
