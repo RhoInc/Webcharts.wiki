@@ -1,81 +1,92 @@
 # Table Configuration
 
-**Under Development. Full documentation with v1.9**
+Webcharts tables are configured using a process similar to the one described for [chart objects](Chart-Configuration). Full details of the settings object are provided below. Note that much of this functionality was added in version 1.9 and is not available in earlier versions. 
 
 ## Settings object
 
 ### cols
 `array`
 
-list of columns to display in table
+List of columns to display in table
 
 **default:** all properties in data array
 
 ### headers
 `array`
 
-list of column headers to display in table
+List of column headers to display in table
 
 **default:** property names of data array
 
 ### sortable
 `boolean`
 
-add ability to click column headers to sort table?
+Add ability to click column headers to sort table?
 
 **default:** `true`
 
 ### searchable
 `boolean`
 
-add search box to filter table?
+Add search box to filter table?
 
 **default:** `true`
 
 ### exportable
 `boolean`
 
-add data export?
+Add data export?
 
 **default:** `true`
 
 ### exports
 `array`
 
-list of data export formats, currently limited to .csv, and .xlsx and the latter requires the [js-xlsx library](https://github.com/SheetJS/js-xlsx)
+Array of data export formats. Valid options are currently limited to "csv" and "xlsx" (others are ignored). "xlsx" export requires the [js-xlsx library](https://github.com/SheetJS/js-xlsx).
 
 **default:** `['csv']`
 
 ### pagination
 `boolean`
 
-add pagination?
+Add pagination?
 
 **default:** `true`
 
 ### nRowsPerPage
 `number`
 
-number of rows displayed per page
+Number of rows displayed per page. Ignored if `config.pagination` is `false`.
 
 **default:** `10`
 
 ### nPageLinksDisplayed
 `number`
 
-number of page links displayed at once
+Number of page links displayed at once. Ignored if `config.pagination` is `false`.
 
 **default:** `5`
 
 ### applyCSS
 `boolean`
 
-apply Webcharts table styles?
+Apply Webcharts table styles? User will almost certainly want to apply their own css rules (or use `config.bootstrap`) if set to `false`.
 
 **default:** `true`
 
+### bootstrap 
+`boolean`
+
+Gives the table class `table`, which activates a wide range of [bootstrap](http://getbootstrap.com/) styling if the library is loaded. 
+
+**default:** `false`
+
+## Deprecated Table Config options
+
+Configuration options for `row_per`, `data_manipulate` and `keep` were never fully tested and are used rarely, if ever. They are being deprecated in v1.9.0 and will likely be removed entirely in v2.0. 
+ 
 ## Events
-The following events are supported via `table.on("event", function(){})`: 
+Events are implemented using a process similar to [the one used for chart objects]().  The following events are supported via `table.on("event", function(){})`: 
 - `init`
 - `layout`
 - `datatransform`
