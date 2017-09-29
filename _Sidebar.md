@@ -8,20 +8,20 @@
 
 **Charts**
 
-[Chart Object](Chart)
+- [Object](Chart)
 
-[Chart Configuration](Chart-Configuration)
+- [Configuration](Chart-Configuration)
 
-[Chart Lifecycle](Webcharts-Life-Cycle)
+- [Lifecycle](Webcharts-Life-Cycle)
 
 **Tables**
 
-[Table Object](Table)
+- [Object](Table)
 
-[Table Configuration](Table-Configuration)
+- [Configuration](Table-Configuration)
 
 **Controls**
 
-[Controls Object](Controls)
+- [Object](Controls)
 
 
