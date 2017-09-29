@@ -4,7 +4,7 @@
 
 The table object represents a simple table rendered as, you guessed it, a `<table>` element with a `<thead>` and `<tbody>`. Such a table is useful for creating listings of raw data associated with a [chart](Chart) or certain of its marks (for instance, clicking a bar in a bar chart renders a table of those values represented in that bar).
 
-#table.init(data)
+## table.init(data)
 Binds data to the table object that was created using `webCharts.createTable()` and then renders the table using the methods described below. 
 
 | Param | Type | Default | Description |
