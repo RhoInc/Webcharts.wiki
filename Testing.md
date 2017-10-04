@@ -22,6 +22,6 @@ Our visual test sheet provides an easy way to visually examine a wide range of w
 - `filename` **required** - path of the csv (string)
 - `notes` - More details about the test case (string)
 - `tests` - Describe the tests that should be performed (array of string)
-3. If you created a new json file for your tests in step 2, add it to `\test\samples\chart-config\testSettingsList.json`, otherwise skip this step. 
+3. If you created a new json file for your tests in step 2, add it to `\test\samples\chart-config\testSettingsList.json`, otherwise skip this step. Make sure to specify a `type` of "table" or "chart".
 4. Open up the [visual test sheet](https://jwildfire.github.io/CAT/webchartsTests/), select the appropriate branch and make sure the chart rendered as expected. 
 5. Run `npm test` to make sure the new config-object passes the standard set of unit tests for chart configuration. 
