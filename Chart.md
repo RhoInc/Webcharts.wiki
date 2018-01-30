@@ -23,10 +23,27 @@ a reference to the [config](Chart-Configuration) object that specifies chart set
 a [controls](Controls) object associated with this chart
 
 
+## chart.initial_data
+`array`  
+
+initial dataset (unfiltered, untransformed, unchanged by callbacks) stored by the chart; this dataset is provided directly as an argument to [chart.init](#chartinitdata).
+
+
 ## chart.raw_data
 `array`  
 
-raw (unfiltered, untransformed) dataset stored by the chart; this dataset is provided directly as an argument to [chart.init](#chartinitdata)
+raw dataset stored by the chart; this dataset is provided directly as an argument to [chart.init](#chartinitdata), but can be modified by the user using callbacks before being processed in `chart.draw()`. 
+
+
+## chart.filtered_data
+`array`
+
+`chart.raw_data` with any data removed as specified by control objects with `control.type == "subsetter"`
+
+## chart.current_data
+`array`
+
+fully processed data for the last mark specified in `config.marks`. Relying on `chart.current_data` in charts with multiple marks specified is likely to cause unexpected behavior and is *not* recommended. When in doubt, avoid `chart.current_data` in callbacks.
 
 
 ## chart.filters
@@ -38,8 +55,37 @@ a list of objects describing the state of any data filters currently associated 
 ## chart.marks
 `array`  
 
-a list of objects describing each set of marks rendered by the chart; essentially a copy of the [marks](Chart-Configuration#configmarks) property of the configuration object, but with the mark-specfic transformed data attached
+a list of objects describing each set of marks rendered by the chart; essentially a copy of the [marks](Chart-Configuration#configmarks) property of the configuration object, but with the mark-specfic properties listed below added.
 
+### chart.marks[].data
+`array`
+
+mark-specfic transformed data
+
+### chart.marks[].supergroup
+`d3.selection`
+
+d3 `selection` for the supergroup (e.g. `g.point-supergroup`) containing all of the point groups. 
+
+### chart.marks[].groups
+`d3.selection`
+
+d3 `selection` for the groups (e.g. `g.group`) containing the marks.
+
+### chart.marks[].points
+`d3.selection`
+
+*when mark.type == "points" only* d3 `selection of the `circle` marks 
+
+### chart.marks[].paths
+`d3.selection`
+
+*when mark.type == "lines" only* d3 `selection of the `path` marks 
+
+### chart.marks[].text
+`d3.selection`
+
+*when mark.type == "text" only* d3 `selection of the `text` marks 
 
 ## chart.wrap
 `d3.selection`  
