@@ -72,20 +72,20 @@ d3 `selection` for the supergroup (e.g. `g.point-supergroup`) containing all of 
 
 d3 `selection` for the groups (e.g. `g.group`) containing the marks.
 
-### chart.marks[].points
+### chart.marks[].cirlces`
 `d3.selection`
 
-*when mark.type == "points" only* d3 `selection of the `circle` marks 
+*when mark.type == "points" only* d3 `selection` of the `circle` marks 
 
 ### chart.marks[].paths
 `d3.selection`
 
-*when mark.type == "lines" only* d3 `selection of the `path` marks 
+*when mark.type == "lines" only* d3 `selection` of the `path` marks 
 
-### chart.marks[].text
+### chart.marks[].texts
 `d3.selection`
 
-*when mark.type == "text" only* d3 `selection of the `text` marks 
+*when mark.type == "text" only* d3 `selection` of the `text` marks 
 
 ## chart.wrap
 `d3.selection`  
