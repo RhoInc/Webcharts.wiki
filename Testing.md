@@ -2,7 +2,7 @@
 
 Starting with version 1.8, webcharts includes a series of automated unit tests (saved in the `\test` folder) implemented with [mocha](https://github.com/mochajs/mocha), [expect](https://github.com/mjackson/expect) and [jsdom](https://github.com/tmpvar/jsdom). Developers can run the tests via `npm test`. The tests are also run using [TravisCI](https://travis-ci.org/RhoInc/Webcharts) whenever code is pushed to github. 
 
-A subset of the tests are rendered [here](https://jwildfire.github.io/webcharts-tests/) as visual tests to facilitate user testing. (Inspired by [this](https://planet-os.github.io/ui-components/datahub-ui/example/index.html) nice implementation from [datahub-ui](https://medium.com/planet-os/insights-from-designing-datahub-ui-in-d3-js-d8f0f5da0b82).)
+A subset of the tests are rendered [here](https://rhoinc.github.io/webcharts-tests/) as visual tests to facilitate user testing. (Inspired by [this](https://planet-os.github.io/ui-components/datahub-ui/example/index.html) nice implementation from [datahub-ui](https://medium.com/planet-os/insights-from-designing-datahub-ui-in-d3-js-d8f0f5da0b82).)
 
 Instructions on how to add new tests are below. 
 
@@ -23,5 +23,5 @@ Our visual test sheet provides an easy way to visually examine a wide range of w
 - `notes` - More details about the test case (string)
 - `tests` - Describe the tests that should be performed (array of string)
 3. If you created a new json file for your tests in step 2, add it to `\test\samples\chart-config\testSettingsList.json`, otherwise skip this step. Make sure to specify a `type` of "table" or "chart".
-4. Open up the [visual test sheet](https://jwildfire.github.io/webcharts-tests/), select the appropriate branch and make sure the chart rendered as expected. 
+4. Open up the [visual test sheet](https://rhoinc.github.io/webcharts-tests/), select the appropriate branch and make sure the chart rendered as expected. 
 5. Run `npm test` to make sure the new config-object passes the standard set of unit tests for chart configuration. 
