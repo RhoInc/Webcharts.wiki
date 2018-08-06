@@ -25,3 +25,6 @@ Our visual test sheet provides an easy way to visually examine a wide range of w
 3. If you created a new json file for your tests in step 2, add it to `\test\samples\chart-config\testSettingsList.json`, otherwise skip this step. Make sure to specify a `type` of "table" or "chart".
 4. Open up the [visual test sheet](https://rhoinc.github.io/webcharts-tests/), select the appropriate branch and make sure the chart rendered as expected. 
 5. Run `npm test` to make sure the new config-object passes the standard set of unit tests for chart configuration. 
+
+## Chart Configuration Tests
+The [webcharts-tests library](https://github.com/RhoInc/webcharts-tests) contains a [chart configuration application](https://cdn.rawgit.com/RhoInc/webcharts-tests/master/config-tester/test-page/index.html) that allows the user to compare different versions of Webcharts and how new and updated chart settings affect the chart.
