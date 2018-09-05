@@ -74,15 +74,28 @@ an array of values to populate the input; these values are typically strings tha
 #### input.value_col
 `string`
 
-**applies only when [input.type](#inputtype) is set to** `"subsetter"`  
+**applies only when [input.type](#inputtype) is set to** `"subsetter"`
 a column from the dataset that will be used to filter any target charts
+
+
+#### input.require
+`boolean`
+
+**applies only when [input.type](#inputtype) is set to** `"dropdown"`
+dictates whether option underlying the control _must_ be selected or not; when set to `true`, a _None_ `option` appears in the `select` element
+
+
+#### input.none
+`boolean`
+
+**applies only when [input.type](#inputtype) is set to** `"dropdown"`
+dictates whether option underlying the control _must_ be selected or not; when set to `true`, a _None_ `option` appears in the `select` element
 
 
 #### input.required
 `boolean`
 
-**applies only when [input.type](#inputtype) is set to** `"subsetter"`
-specifies whether one value of the subsetter value must be selected or whether Webcharts imputes an _All_ option
+adds a span that indicates that the control requires an option
 
 
 #### input.callback
