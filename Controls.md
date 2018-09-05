@@ -78,6 +78,13 @@ an array of values to populate the input; these values are typically strings tha
 a column from the dataset that will be used to filter any target charts
 
 
+#### input.required
+`boolean`
+
+**applies only when [input.type](#inputtype) is set to** `"subsetter"`
+specifies whether one value of the subsetter value must be selected or whether Webcharts imputes an _All_ option
+
+
 #### input.callback
 `function`
  
