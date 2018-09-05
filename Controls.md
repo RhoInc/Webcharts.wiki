@@ -78,18 +78,25 @@ an array of values to populate the input; these values are typically strings tha
 a column from the dataset that will be used to filter any target charts
 
 
+#### input.start
+`string`
+
+**applies only when [input.type](#inputtype) is set to** `"subsetter"`
+specifies the initial value the subsetter is set to; if specified, the subsetter will *not* contain the _All_ option
+
+
 #### input.require
 `boolean`
 
 **applies only when [input.type](#inputtype) is set to** `"dropdown"`
-dictates whether option underlying the control _must_ be selected or not; when set to `true`, a _None_ `option` appears in the `select` element
+dictates whether option underlying the control *must* be selected or not; when set to `true`, a _None_ `option` appears in the `select` element
 
 
 #### input.none
 `boolean`
 
 **applies only when [input.type](#inputtype) is set to** `"dropdown"`
-dictates whether option underlying the control _must_ be selected or not; when set to `true`, a _None_ `option` appears in the `select` element
+dictates whether option underlying the control *must* be selected or not; when set to `true`, a _None_ `option` appears in the `select` element
 
 
 #### input.required
