@@ -33,21 +33,15 @@ an array of objects, each of which defines an input that controls some aspect of
 
 determines what type of input is rendered; types can be:
 
-`"text"` renders a `<input type="text">` element whose value is assigned to a given option
+- `"text"` renders a `<input type="text">` element whose value is assigned to a given option
+- `"number"` renders a `<input type="number">` element whose value is assigned to a given option
+- `"list"` renders a `<input type="text">` element whose comma-separated values are parsed into an `array` that is assigned to a given option
+- `"dropdown"` renders a `<select>` element whose value is assigned to a given option
+- `"btngroup"` renders a set of `<button>` elements; the value for the active button is assigned to a given option
+- `"checkbox"` renders a `<input type="checkbox">` element that toggles the value assigned to a given option
+- `"radio"` renders a set of `<input type="radio">` elements that toggle the value assigned to a given option
+- `"subsetter"` renders a `<select>` element whose value is used to **filter** the data displayed in associated charts
 
-`"number"` renders a `<input type="number">` element whose value is assigned to a given option
-
-`"list"` renders a `<input type="text">` element whose comma-separated values are parsed into an `array` that is assigned to a given option
-
-`"dropdown"` renders a `<select>` element whose value is assigned to a given option
-
-`"btngroup"` renders a set of `<button>` elements; the value for the active button is assigned to a given option
-
-`"checkbox"` renders a `<input type="checkbox">` element that toggles the value assigned to a given option
-
-`"radio"` renders a set of `<input type="radio">` elements that toggle the value assigned to a given option
-
-`"subsetter"` renders a `<select>` element whose value is used to **filter** the data displayed in associated charts
 
 #### input.label
 `string`
