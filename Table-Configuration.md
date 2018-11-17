@@ -1,4 +1,4 @@
-# Table Configuration
+# Overview
 
 Webcharts tables are configured using a process similar to the one described for [chart objects](Chart-Configuration). Full details of the settings object are provided below. Note that much of this functionality was added in version 1.9 and is not available in earlier versions. 
 
