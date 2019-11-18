@@ -70,7 +70,7 @@ Number of page links displayed at once. Ignored if `config.pagination` is `false
 ### applyCSS
 `boolean`
 
-Apply Webcharts table styles? User will almost certainly want to apply their own css rules (or use `config.bootstrap`) if set to `false`.
+Apply Webcharts table styles? User will almost certainly want to apply their own css rules (or use `config.bootstrap`) if set to `false`. Note that this also effects the controls for `sortable`, `searchable` and so on, so user will likely want to either disable those controls or style them in their custom css rules. 
 
 **default:** `true`
 
