@@ -100,8 +100,7 @@ dictates whether option underlying the control **must** be selected or not; when
 #### input.required
 `boolean`
 
-adds a span that indicates that the control requires an option
-
+indicates that the control requires an option; adds an outlined, red span to the control group with the text _Required_
 
 #### input.callback
 `function`
